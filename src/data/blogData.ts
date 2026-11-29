@@ -229,6 +229,10 @@ export const blogPosts = [
             <summary>Can a store audit really change my results?</summary>
             <p>An audit does not sell anything by itself. What it does is show you exactly where visitors lose trust or get stuck, in order of impact. Fixing the top items on that list is what changes results, and it beats guessing or redesigning at random.</p>
           </details>
+          <details>
+            <summary>Why is my Shopify store not making sales?</summary>
+            <p>Usually because of a leak after the click, not a lack of traffic. The causes we find most often are the ones this article works through: visitors do not trust the store enough to pay, the product looks like every other listing, the mobile design or speed makes buying hard, or the margins leave nothing for ads once fees are counted. Find out which one is yours before spending more. Check where visitors leave, read your own product page as a stranger, and fix the biggest leak first instead of rebuilding everything.</p>
+          </details>
         </div>
 
 <style>
@@ -1364,6 +1368,10 @@ export const blogPosts = [
       Import apps move basic data well for small, simple catalogs. Stores with custom attributes, extensions and real traffic usually need a developer for the mapping, the feature decisions and the redirect work. The checklist above is a fair test: if every item feels easy for your store, an app may genuinely be enough.</p>
       <p><strong>What should a complete Shopify migration checklist include?</strong>
       Four phases, in order: preparation (backups, an honest audit of what you have, extension decisions, attribute mapping and an SEO baseline), the build (a development store with real data, a native theme rebuild, feature rebuilds and a redirect map), testing (full test orders, data checks against the old store and a speed comparison), and launch (a quiet window, the switch, redirect spot checks and two weeks of daily monitoring). A checklist missing the redirect map or the SEO baseline is not complete, because those two items protect the rankings you already have.</p>
+      <p><strong>What data can you migrate from Magento to Shopify?</strong>
+      Almost everything that matters: products and variants, images and media, customer accounts, order history, CMS pages and blog content. Custom Magento attributes move too, mapped to Shopify metafields, tags or variants, which is why the mapping is decided before any data moves. The one thing that never migrates is customer passwords. They cannot be transferred between platforms for security reasons, so the launch plan includes a friendly account activation email for the new store.</p>
+      <p><strong>How much does it cost to migrate from Magento to Shopify?</strong>
+      There is no honest fixed price, because the cost follows the work your store needs: the size of the catalog, how much custom attribute mapping is involved, how many Magento extensions need a Shopify replacement or a rebuild, and whether the design is recreated as it is or freshened during the move. A small, clean catalog is a modest project. A store with years of custom data and features is a bigger one. Anyone quoting an exact figure before auditing your data is guessing, and the guess usually grows later. The checklist above is how you find out what your move actually involves before you ask for quotes.</p>
       `
     },
     {
