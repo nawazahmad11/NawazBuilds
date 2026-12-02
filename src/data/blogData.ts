@@ -3958,5 +3958,1291 @@ export const blogPosts = [
       <h2 id=\"ready-to-find-out-what-is-slowing-your-store-down\">Ready to find out what is slowing your store down?</h2>
       <p>Start with our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a> and we will show you the specific speed problems in your store, in plain language, before you spend anything. If the fixes need development work, we handle speed optimization inside our development and <a href=\"/services/shopify-maintenance-services\">maintenance services</a>, tested on a theme copy first, with a before and after report you can check yourself.</p>
       `
+    },
+    {
+      id: "how-to-add-reviews-to-shopify",
+      title: "How to Add Reviews to Your Shopify Product Pages (and Import the Ones You Already Have)",
+      date: "December 13, 2026",
+      author: "Nawaz Ahmad",
+      category: "CONVERSION",
+      readTime: "10 min read",
+      image: "/blog/how-to-add-reviews-to-shopify-cover.webp",
+      toc: [
+        { id: "how-do-i-add-product-reviews-to-my-shopify-store", title: "How do I add product reviews to my Shopify store?" },
+        { id: "which-review-app-suits-a-small-store", title: "Which review app suits a small store?" },
+        { id: "why-are-my-reviews-not-showing-up-on-my-product-page", title: "Why are my reviews not showing up on my product page?" },
+        { id: "can-i-import-reviews-from-etsy-or-amazon", title: "Can I import reviews from Etsy or Amazon?" },
+        { id: "do-reviews-help-sales-and-search-visibility", title: "Do reviews help sales and search visibility?" },
+        { id: "how-many-reviews-does-a-product-actually-need", title: "How many reviews does a product actually need?" },
+        { id: "where-should-reviews-appear-on-the-product-page", title: "Where should reviews appear on the product page?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "want-reviews-that-look-like-they-belong-on-your-pages", title: "Want reviews that look like they belong on your pages?" }
+      ],
+      content: `
+      <h2 id=\"how-do-i-add-product-reviews-to-my-shopify-store\">How do I add product reviews to my Shopify store?</h2>
+      <p>You add reviews to a Shopify store by installing a reviews app, placing its star rating and review sections on your product page template, and then collecting reviews through automatic post delivery requests. Shopify no longer provides its own reviews app, so nearly every store uses a third party app for this. The setup itself takes under an hour; the part most stores get wrong is placement and the follow up system that keeps new reviews coming.</p>
+      <p>Here is the basic setup, step by step:</p>
+      <ol>
+        <li>Choose a review app that fits your store size and budget (the next section explains how to choose).</li>
+        <li>Install it and connect it to your theme. Most apps add their blocks through the theme editor, so you can drag the star rating under your product title and the full review section lower on the page.</li>
+        <li>Turn on photo reviews if your products benefit from customer pictures, which most physical products do.</li>
+        <li>Set up the automatic review request email that goes out after delivery, not after purchase. A customer cannot review a product they have not received yet.</li>
+        <li>Test the full flow yourself: place a test order, receive the request, leave a review, and check how it displays on desktop and mobile.</li>
+      </ol>
+      <p>If your theme is heavily customized, the app blocks may not sit neatly where you want them, and some older themes need a small code placement instead. That is normal, and a quick development job rather than a reason to change themes.</p>
+      <h2 id=\"which-review-app-suits-a-small-store\">Which review app suits a small store?</h2>
+      <p>For a small store, the right review app is the one you will still be happy with at your current order volume. Judge apps on these points rather than feature lists:</p>
+      <ul>
+        <li>Import support. Can it bring in reviews from a CSV file or from the platforms you already sell on? This matters on day one if you have history elsewhere.</li>
+        <li>Display control. Can you show stars under the title, a review summary near the top, and the full list lower down, without the widget clashing with your design?</li>
+        <li>Photo and video reviews. Customer photos do more for trust than text alone, especially for clothing, home goods and anything bought on looks.</li>
+        <li>Moderation. You need to approve, hide and reply to reviews from one dashboard, with notifications for new ones.</li>
+        <li>Honest pricing at your volume. Some apps are cheap until your order count grows, then jump sharply. Check the tier you will land in six months from now, not just today's price.</li>
+        <li>Rich results eligibility. Reviews collected properly can make your products eligible to show star ratings in Google results, which is free visibility, so check the app adds the structured data search engines need.</li>
+      </ul>
+      <p>Avoid apps that pressure you into displaying reviews in popups all over the store. Social proof placed calmly in the right spots outperforms noise, and keeps your product pages fast and clean.</p>
+      <h2 id=\"why-are-my-reviews-not-showing-up-on-my-product-page\">Why are my reviews not showing up on my product page?</h2>
+      <p>This is one of the most common questions in the Shopify Community, and the cause is usually one of five fixable things:</p>
+      <ol>
+        <li><strong>The app embed is not switched on.</strong> Most review apps need their app embed enabled in your theme settings before anything displays. Installing the app alone is not enough.</li>
+        <li><strong>The block is on the wrong template.</strong> If some products use a different product template, the review block has to be added to that template too, or those products will show nothing.</li>
+        <li><strong>Your reviews are waiting in moderation.</strong> If you set reviews to approve before publishing, new ones sit in the app dashboard until you approve them.</li>
+        <li><strong>You are checking a preview of a different theme.</strong> Blocks added to an unpublished theme will not appear on your live store until that theme is published.</li>
+        <li><strong>A theme change removed the placement.</strong> Switching themes, or a major theme update, can drop app blocks. The reviews are still safe inside the app; only the display needs re-adding.</li>
+      </ol>
+      <p>Work through that list in order and you will find the cause in most cases. If the blocks are placed, the embed is on, and approved reviews still do not render, that is usually a theme code conflict, which is a small development fix rather than a reason to start again with a new app.</p>
+      <h2 id=\"can-i-import-reviews-from-etsy-or-amazon\">Can I import reviews from Etsy or Amazon?</h2>
+      <p>You can usually import reviews that belong to your own shop. If you sell on Etsy and are moving or expanding to Shopify, your Etsy reviews can typically be exported or pulled in by importer tools and review apps, matched to the right products, and displayed on your new store. The same applies to reviews in a spreadsheet, an old website, or a previous reviews platform. A CSV import with product handles, reviewer names, ratings, dates and review text covers most cases.</p>
+      <p>Amazon is the exception, and it is worth being straight about this. Reviews left on Amazon are part of Amazon's platform, and simply copying them onto your own store is not something Amazon's terms allow, and good review apps will not do it for you. The honest route is to invite your past customers, the ones you have a real relationship with through your own email list, to review their purchase again on your store. Many will, if you ask once, politely, shortly after launch.</p>
+      <p>Whichever route you take, never display reviews you cannot stand behind. Imported reviews should be real, matched to the correct product, and shown with their real dates. Shoppers can smell manufactured praise, and a few genuine reviews beat a wall of suspicious ones. If you are working through <a href=\"/blog/how-to-get-sales-on-shopify\">how to get sales on shopify</a> generally, reviews are one of the first trust upgrades because they answer the question every new visitor is asking: has anyone actually bought this and been happy?</p>
+      <h2 id=\"do-reviews-help-sales-and-search-visibility\">Do reviews help sales and search visibility?</h2>
+      <p>Yes, in two separate ways. For sales, reviews reduce the risk a first time buyer feels. A product page with a visible star rating, a handful of specific reviews mentioning real details, and a customer photo or two converts hesitant visitors in a way polished marketing copy cannot, because it is evidence rather than claims. Specific reviews also answer objections you did not know buyers had, about sizing, quality, delivery or durability.</p>
+      <p>For search visibility, reviews help in two places. Product pages with proper review structured data can show star ratings directly in Google results, which makes your listing stand out next to plain results and tends to earn more clicks. And the review text itself adds natural, customer language to your page, the exact words future buyers type into search. This is why the best shopify product pages treat reviews as content, not decoration.</p>
+      <p>A realistic expectation helps here. Reviews compound. The first ten reviews change how your page feels. After that, a steady flow from automatic requests keeps your ratings fresh, which matters because buyers weigh recent reviews more heavily than old ones.</p>
+      <h2 id=\"how-many-reviews-does-a-product-actually-need\">How many reviews does a product actually need?</h2>
+      <p>Store owners ask this in the Shopify Community all the time, usually while deciding how many reviews to import or how hard to push requests. The honest answer is that the first few do most of the work. A product with no reviews asks the buyer to take a leap of faith. A product with even five genuine reviews, including the odd four star one with a small complaint, looks like something real people buy and mostly enjoy. Perfection looks manufactured; a wall of identical five star praise makes shoppers suspicious rather than reassured.</p>
+      <p>A sensible way to prioritise:</p>
+      <ul>
+        <li>Get every product that actually receives traffic to its first handful of reviews, starting with the products you advertise and your best sellers.</li>
+        <li>Keep new reviews arriving on your best sellers, because a product whose newest review is eight months old looks like it stopped selling.</li>
+        <li>Grow photo reviews over time. They take longer to collect but carry the most weight with hesitant buyers.</li>
+      </ul>
+      <p>Do not hold back a launch waiting for a magic number, and do not flood a new page with dozens of imported reviews in one day. A steady, believable build beats a sudden wall.</p>
+      <h2 id=\"where-should-reviews-appear-on-the-product-page\">Where should reviews appear on the product page?</h2>
+      <p>Place the star rating summary directly under the product title, where every shopper sees it without scrolling. Place the full review section below the product description and key details, but above any unrelated content like recommended products or blog links. Reviews buried at the bottom of a long page, after cross sells and newsletters, might as well not exist.</p>
+      <p>A few placement details that make a real difference:</p>
+      <ul>
+        <li>Show the review count next to the stars, and make clicking it jump to the review section. Buyers use that shortcut constantly.</li>
+        <li>Put one or two of your strongest reviews, ideally with photos, where they support the buy decision.</li>
+        <li>Keep the question and answer section, if your app offers one, near the reviews. Questions answered publicly stop the same questions landing in your inbox.</li>
+        <li>On mobile, check that the review widget does not push the buy button far down the page. If it does, move the summary, not the button.</li>
+      </ul>
+      <p>If you are working from a shopify product page template, treat review placement as part of the template design rather than an afterthought. In our own builds, following shopify product page best practices 2026 means the rating summary, the review list and the Q and A block are planned into the page layout from the start, styled to match the store, and checked on mobile before launch.</p>
+      <h2 id=\"faqs\">Frequently asked questions</h2>
+      <p><strong>Does Shopify have a built in reviews feature?</strong>
+      Not anymore. Shopify retired its own Product Reviews app, so stores use a third party reviews app from the Shopify App Store. The app adds the star rating and review sections to your product template and handles collecting and displaying reviews.</p>
+      <p><strong>How do I add product reviews to my Shopify store?</strong>
+      Install a reviews app, enable its app embed, add its star rating block under your product title and its review section to your product template in the theme editor, then switch on automatic review requests that send after delivery.</p>
+      <p><strong>Why are my reviews not showing on my product page?</strong>
+      Usually one of five causes: the app embed is not enabled, the review block was added to a different product template, your reviews are waiting in moderation, you are previewing an unpublished theme, or a theme change dropped the placement. The reviews themselves sit safely in the app.</p>
+      <p><strong>How many reviews does a product need?</strong>
+      There is no magic number, but the first few do most of the work. Aim to get every product with real traffic to a first handful of genuine reviews, keep fresh ones arriving on your best sellers, and let the count grow steadily.</p>
+      <p><strong>Can I import reviews from Etsy or Amazon?</strong>
+      Reviews from your own Etsy shop or a spreadsheet can usually be imported by CSV or an importer tool. Amazon reviews belong to Amazon's platform and should not be copied; invite your own past customers to review again instead.</p>
+      <p><strong>How do I get customers to actually leave reviews?</strong>
+      Ask automatically, a few days after delivery rather than after purchase, with a short email and a one tap path to the review form. Ask once, send a single polite reminder, and make photo reviews easy to add.</p>
+      <h2 id=\"want-reviews-that-look-like-they-belong-on-your-pages\">Want reviews that look like they belong on your pages?</h2>
+      <p>If your review widgets clash with your design, sit in the wrong place, or need code placement in a custom theme, we can fold them into your product pages properly as part of our <a href=\"/blog/shopify-store-design-service\">store design and redesign work</a>. And if you are not sure what else on your product pages is costing you sales, start with the <a href=\"/services/shopify-store-audit\">free store audit</a> and we will go through them with you.</p>
+      `
+    },
+    {
+      id: "shopify-maintenance-packages",
+      title: "Shopify Maintenance Packages Compared: What Your Store Should Get Every Month",
+      date: "December 14, 2026",
+      author: "Nawaz Ahmad",
+      category: "MAINTENANCE",
+      readTime: "10 min read",
+      image: "/blog/shopify-maintenance-packages-cover.webp",
+      toc: [
+        { id: "what-should-a-shopify-maintenance-package-include", title: "What should a Shopify maintenance package include?" },
+        { id: "what-does-shopify-itself-look-after-and-what-is-left-to-you", title: "What does Shopify itself look after, and what is left to you?" },
+        { id: "how-much-does-shopify-maintenance-cost-per-month", title: "How much does Shopify maintenance cost per month?" },
+        { id: "what-is-the-difference-between-support-and-maintenance", title: "What is the difference between support and maintenance?" },
+        { id: "what-should-i-ask-before-signing-up-for-a-maintenance-package", title: "What should I ask before signing up for a maintenance package?" },
+        { id: "do-i-need-maintenance-if-my-store-is-small", title: "Do I need maintenance if my store is small?" },
+        { id: "what-happens-if-i-skip-theme-updates-for-a-year", title: "What happens if I skip theme updates for a year?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "hand-the-monthly-routine-over", title: "Hand the monthly routine over" }
+      ],
+      content: `
+      <h2 id=\"what-should-a-shopify-maintenance-package-include\">What should a Shopify maintenance package include?</h2>
+      <p>A good Shopify maintenance package covers the recurring jobs that keep a store safe, current and selling: theme and app updates applied carefully, regular backups, uptime and health checks, security reviews, a set amount of small change work, and a plain language report at the end of the month. If a package cannot tell you exactly which of these it includes, it is not a package, it is a retainer with a friendly name.</p>
+      <p>Use this checklist when comparing any shopify maintenance services offer, ours included:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Monthly task</th>
+            <th>Why it matters</th>
+            <th>Included in a good package?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Theme updates, tested first</td><td>New theme versions fix bugs and add features, but a careless update can break customizations</td><td>Yes, on a copy first</td></tr>
+          <tr><td>App updates and app review</td><td>Outdated apps break and slow stores; unused apps add cost and code</td><td>Yes</td></tr>
+          <tr><td>Full store backup</td><td>Your recovery option if an update, app or edit goes wrong</td><td>Yes, before changes</td></tr>
+          <tr><td>Uptime monitoring</td><td>You should hear about downtime from your provider, not from a customer</td><td>Yes</td></tr>
+          <tr><td>Security and access check</td><td>Old staff accounts and over powered app permissions are quiet risks</td><td>Yes</td></tr>
+          <tr><td>Small change requests</td><td>Text swaps, banner updates, small fixes you should not need a project for</td><td>Yes, a fair monthly allowance</td></tr>
+          <tr><td>Speed and health check</td><td>Catches slowdowns and errors while they are still small</td><td>Yes</td></tr>
+          <tr><td>Plain language monthly report</td><td>Proof the work happened and a record of your store's health</td><td>Yes</td></tr>
+        </tbody>
+      </table>
+      <p>Anything beyond this list, like new page builds, redesign work or custom features, is project work and should be quoted separately. A provider who bundles everything into one vague promise will usually deliver the small things slowly and the big things badly.</p>
+      <h2 id=\"what-does-shopify-itself-look-after-and-what-is-left-to-you\">What does Shopify itself look after, and what is left to you?</h2>
+      <p>A common point of confusion, and a fair question, is why a store on Shopify needs maintenance at all when Shopify runs the platform. The split is simpler than most owners expect. Shopify looks after the platform: hosting, servers, the security of its own systems, checkout infrastructure and updates to the core software. You never have to patch a server or update Shopify itself, which is a genuine advantage over self hosted platforms.</p>
+      <p>What Shopify does not look after is your particular store. Your theme and its customizations, the apps you installed and the permissions they hold, your product data, your staff accounts and whether anyone could restore your store after a bad edit all belong to you. Shopify will not roll back a product you deleted by mistake, remove the leftover code of an app you uninstalled, or notice that a former freelancer still has full access to your admin. That gap between the platform and your store is exactly what a maintenance package pays for. When a provider describes their service, check that they are selling you the second list, not charging you to watch Shopify do the first one.</p>
+      <h2 id=\"how-much-does-shopify-maintenance-cost-per-month\">How much does Shopify maintenance cost per month?</h2>
+      <p>Prices for shopify maintenance vary with the size of the store and how much hands on time is included, but the structure matters more than the number. Most packages are priced one of three ways: a fixed monthly fee for a defined task list, a bank of support hours, or a hybrid with tasks included and hours for changes. Fixed fee packages suit most small and mid sized stores because the cost is predictable and the routine work is guaranteed to happen. Published packages across the market range from under a hundred dollars a month for a basic task list to several thousand for large stores with development time included, which is why comparing task lists matters more than comparing headline prices.</p>
+      <p>For a fair comparison, our own maintenance plan is published openly: $99 per month, covering the monthly care tasks in the table above, small fixes, and a plain language report each month. Whatever provider you compare, ask them to put their task list next to their price the same way. A cheaper package that skips backups and testing is not cheaper the first time an update breaks your checkout during a sale. A more expensive one should be able to show you what the extra money buys in hours, response times or included work.</p>
+      <p>Also check what is not included. Emergency work outside hours, major redesigns and new feature builds are commonly excluded, which is fair, as long as it is written down before you sign rather than discovered during your busiest week.</p>
+      <h2 id=\"what-is-the-difference-between-support-and-maintenance\">What is the difference between support and maintenance?</h2>
+      <p>Maintenance is the scheduled work that stops problems happening. Support is help when something has already gone wrong or when you need a change made. A shopify maintenance service keeps your theme updated, your backups current and your store checked. Support answers the message that says the discount code is not working an hour before your launch email goes out.</p>
+      <p>You need both, but they are not interchangeable. Stores that only buy support live in a cycle of small emergencies, each one costing time and sometimes sales. Stores with proper maintenance have fewer emergencies, and when support is needed it starts from a healthy store with a recent backup, which makes fixes faster and safer. When comparing packages, check that the shopify support and maintenance services are described separately, with a stated response time for support requests. \"We are here when you need us\" is not a response time.</p>
+      <h2 id=\"what-should-i-ask-before-signing-up-for-a-maintenance-package\">What should I ask before signing up for a maintenance package?</h2>
+      <p>These are the questions experienced owners and comparison guides keep coming back to, because the answers separate a real service from a monthly invoice:</p>
+      <ul>
+        <li><strong>Is it a block of hours or a list of checks?</strong> An hours based package suits a store with a steady flow of requests. A checks based package guarantees the routine happens whether or not you ask for anything. Either can work, but you should know which one you are buying.</li>
+        <li><strong>What happens to hours I do not use?</strong> Providers differ. Some let unused hours roll over, others let them lapse at the end of the month. Ask before you sign, not after a quiet month.</li>
+        <li><strong>Is there a minimum term, and what is the notice period?</strong> A fair package lets you leave with reasonable notice. A long lock in with no reporting is a warning sign.</li>
+        <li><strong>How do you access my store?</strong> The right answer is a collaborator account with limited permissions, which keeps the provider's access separate from your staff accounts and easy to remove. Never hand over your own login password.</li>
+        <li><strong>How fast do you respond if checkout stops working?</strong> Get the emergency response time in writing, and ask what counts as an emergency.</li>
+        <li><strong>What does the monthly report show?</strong> Ask to see an example. It should list what was checked, what was changed and what needs your attention, in language you can act on.</li>
+      </ul>
+      <p>A provider who answers all six clearly, in writing, before you pay is showing you how they will behave after you pay.</p>
+      <h2 id=\"do-i-need-maintenance-if-my-store-is-small\">Do I need maintenance if my store is small?</h2>
+      <p>If your store takes orders, yes, at least the basics. Small stores are not exempt from updates, app changes or Shopify platform changes, and they are the least able to absorb a broken store because there is no team to notice and fix it. The honest question is not whether the work is needed but who does it: you, on a disciplined monthly rhythm, or a provider.</p>
+      <p>Doing it yourself is a legitimate option if you will actually do it. That means a monthly session where you back up the store, review apps, apply theme updates to a copy and test before publishing, check your key pages on mobile, and review who has access to your store. Most owners intend to do this and then get busy, which is exactly the gap a shopify maintenance agency exists to fill. If three months have passed without anyone opening your theme settings, the decision has effectively been made for you.</p>
+      <h2 id=\"what-happens-if-i-skip-theme-updates-for-a-year\">What happens if I skip theme updates for a year?</h2>
+      <p>Nothing dramatic at first, which is why people do it. Then the problems arrive together. Your theme falls behind Shopify's platform changes, so new features and checkout improvements do not reach your store. Apps update themselves against newer theme versions and start behaving oddly against your old one. Small bugs that were fixed in later versions stay in yours. And when you finally do update, you are not applying one tested step, you are jumping a year of changes at once, which is when customizations break and the job turns into a rescue project instead of routine care.</p>
+      <p>There is also a quieter cost. Theme updates often include performance and accessibility improvements. A year of skipping them leaves your store slower and harder to use than competitors who stayed current, and none of that shows up as an error message. It shows up as slightly worse results every month. Regular small updates, tested on a copy first, are the cheapest insurance a store can buy, and they are the core of every serious shopify website maintenance services offer.</p>
+      <h2 id=\"faqs\">Frequently asked questions</h2>
+      <p><strong>What should a Shopify maintenance package include?</strong>
+      Theme and app updates tested before publishing, backups, uptime monitoring, security and access checks, a small changes allowance, speed and health checks, and a plain language monthly report.</p>
+      <p><strong>How much does Shopify maintenance cost per month?</strong>
+      It depends on store size and included time. Published packages range from under a hundred dollars a month for a basic task list to several thousand for large stores with development included. Our published plan is $99 per month. Judge any package by its written task list next to the price, not by price alone.</p>
+      <p><strong>Does Shopify not maintain my store for me already?</strong>
+      Shopify maintains the platform: hosting, its own security and core updates. It does not maintain your store. Your theme, apps, product data, staff access and backups are your responsibility, and that is the part a maintenance package covers.</p>
+      <p><strong>Do I need maintenance if my store is small?</strong>
+      Yes, the basics at least. Updates, backups and access checks apply to every store that takes orders. The choice is doing them yourself monthly or handing them over.</p>
+      <p><strong>What is the difference between support and maintenance?</strong>
+      Maintenance is scheduled prevention: updates, backups and checks. Support is help when something breaks or needs changing. Healthy stores have both, described separately.</p>
+      <p><strong>What happens to unused hours in a maintenance package?</strong>
+      It depends on the provider. Some roll unused hours into the next month, others let them lapse. It is one of the first things to ask before signing, along with the minimum term and how the provider accesses your store.</p>
+      <h2 id=\"hand-the-monthly-routine-over\">Hand the monthly routine over</h2>
+      <p>If your store has gone months without a backup, an update check or an access review, start with our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a> and we will tell you where your store stands. If it needs ongoing care, our <a href=\"/services/shopify-maintenance-services\">maintenance plan</a> covers the full monthly routine for $99 per month, with a plain language report so you always know what was done.</p>
+      `
+    },
+    {
+      id: "evaluate-shopify-on-maintenance-for-non-technical-owners",
+      title: "Not Technical? Here Is Who Should Look After Your Shopify Store",
+      date: "December 15, 2026",
+      author: "Nawaz Ahmad",
+      category: "MAINTENANCE",
+      readTime: "10 min read",
+      image: "/blog/evaluate-shopify-on-maintenance-for-non-technical-owners-cover.webp",
+      toc: [
+        { id: "i-am-not-technical-who-should-look-after-my-shopify-store", title: "I am not technical, who should look after my Shopify store?" },
+        { id: "what-does-shopify-already-look-after-for-me", title: "What does Shopify already look after for me?" },
+        { id: "what-maintenance-tasks-can-i-safely-do-myself", title: "What maintenance tasks can I safely do myself?" },
+        { id: "how-do-i-know-if-my-store-is-healthy", title: "How do I know if my store is healthy?" },
+        { id: "what-happens-if-nobody-looks-after-my-store", title: "What happens if nobody looks after my store?" },
+        { id: "what-should-i-ask-a-maintenance-provider-before-hiring-one", title: "What should I ask a maintenance provider before hiring one?" },
+        { id: "how-often-should-someone-check-my-store", title: "How often should someone check my store?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "let-someone-else-carry-the-technical-routine", title: "Let someone else carry the technical routine" }
+      ],
+      content: `
+      <h2 id=\"i-am-not-technical-who-should-look-after-my-shopify-store\">I am not technical, who should look after my Shopify store?</h2>
+      <p>If you are not technical, your Shopify store should be looked after by someone who does the routine technical jobs on a schedule, either a maintenance provider or a developer you trust, while you keep the simple day to day tasks yourself. You do not need to become a developer. You need a clear split between the jobs that are safe in your hands and the jobs that can quietly damage your store if they go wrong, plus a regular health check so problems surface early.</p>
+      <p>Think of it like owning a shop on a high street. You would happily change the window display and sweep the floor yourself. You would not rewire the building. Your online store works the same way, and this guide draws that line in plain language.</p>
+      <h2 id=\"what-does-shopify-already-look-after-for-me\">What does Shopify already look after for me?</h2>
+      <p>More than you might fear, which is the good news for a non technical owner. Shopify runs the platform itself: the hosting your store sits on, the security of its own systems, the checkout infrastructure and updates to the core software all happen without you lifting a finger. There is no server to patch and no platform update waiting for you to apply it. That is a large part of why Shopify suits owners who do not want to be technical.</p>
+      <p>What Shopify does not do is look after your individual store. It will not restore a product you deleted by accident, tidy up the code an uninstalled app left behind, update your theme's customizations, or warn you that a staff account from two years ago still has full access. Those jobs belong to the store owner, which is why the only real question is whether you do them yourself, carefully, or hand them to someone who does them every week. The next section draws that line.</p>
+      <h2 id=\"what-maintenance-tasks-can-i-safely-do-myself\">What maintenance tasks can I safely do myself?</h2>
+      <p>These jobs are designed for store owners and carry little risk when you take your time:</p>
+      <ul>
+        <li>Adding and editing products, prices, photos and descriptions.</li>
+        <li>Creating discount codes and simple promotions.</li>
+        <li>Updating text and images on your pages and banners through the theme editor.</li>
+        <li>Reading your orders, customer messages and basic sales reports.</li>
+        <li>Adding blog posts and updating page content.</li>
+        <li>Checking how your store looks on your own phone after any change you make.</li>
+      </ul>
+      <p>And these jobs look simple but belong with someone technical:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Why it is risky for a non technical owner</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Applying theme updates</td><td>An update can overwrite or break customizations; it should be tested on a copy first</td></tr>
+          <tr><td>Removing apps</td><td>Deleted apps often leave code behind that slows the store or breaks layouts</td></tr>
+          <tr><td>Editing theme code</td><td>One wrong line can remove your add to cart button or break checkout</td></tr>
+          <tr><td>Changing checkout or payment settings</td><td>Mistakes here stop customers paying you, sometimes silently</td></tr>
+          <tr><td>Managing staff and app permissions</td><td>Old accounts and over powered apps are a real security risk</td></tr>
+          <tr><td>Restoring from a backup</td><td>Backups only help if someone knows how to restore them correctly</td></tr>
+        </tbody>
+      </table>
+      <p>This split is the heart of sensible shopify maintenance and support. You stay in control of your products and content. The technical routine runs in the background, done by someone who does it every week.</p>
+      <h2 id=\"how-do-i-know-if-my-store-is-healthy\">How do I know if my store is healthy?</h2>
+      <p>You do not need tools or dashboards to get a first answer. Once a month, run this five minute check from your phone:</p>
+      <ol>
+        <li>Open your store and time how long your best selling product page takes to feel fully loaded. If it feels slower than it used to, note it.</li>
+        <li>Add that product to the cart and go to checkout. Do not buy it, just confirm every step works and the totals look right.</li>
+        <li>Check that your contact details, delivery information and returns policy are still accurate.</li>
+        <li>Look at your apps list in Shopify. If you see apps you no longer recognize or use, write them down rather than deleting them yourself.</li>
+        <li>Think back over the month. Did any customer mention something not working? Those messages are your early warning system.</li>
+      </ol>
+      <p>If everything passes, your store is probably in decent shape. If two or more checks feel off, that is a store asking for a proper look. A structured shopify store maintenance review goes deeper than this checklist, covering updates, backups, access, speed and errors, but your five minute version catches the problems customers would otherwise find first.</p>
+      <p>One habit makes this check far more powerful: write the results down. A single note on your phone, dated, with one line per check, takes a minute and gives you something memory never will, a comparison. \"Slower than last month\" is a guess. A note that says the product page felt slow in October and slower in November is evidence, and it is exactly what a provider needs to hear when you hand the store over. Three months of these notes will also tell you honestly whether the routine is happening at all, which for most owners is the real question.</p>
+      <h2 id=\"what-happens-if-nobody-looks-after-my-store\">What happens if nobody looks after my store?</h2>
+      <p>Usually nothing you can see, at first, and that is exactly the problem. The failures that hurt small stores rarely announce themselves. An old staff account keeps full access long after the person left. A backup you assumed existed was never actually made. An app you removed months ago left code that slows every page a little more. A theme falls further behind with each missed update until fixing it becomes a project instead of a routine. And the first person to discover that checkout has a problem is a customer, at the moment they were trying to pay you.</p>
+      <p>None of this requires a dramatic hack or a major crash. It is ordinary neglect, and it is why stores with a quiet monthly routine behind them have calmer years than stores running on hope. If you take one idea from this guide, take this one: the goal is not fixing things quickly when they break, it is having someone whose job is to notice before they do.</p>
+      <h2 id=\"what-should-i-ask-a-maintenance-provider-before-hiring-one\">What should I ask a maintenance provider before hiring one?</h2>
+      <p>Ask these five questions and listen for specific answers, not reassurance:</p>
+      <ol>
+        <li>What exactly do you do every month? You want a written task list: updates, backups, checks, small fixes, and a report.</li>
+        <li>Do you test updates before they go live on my store? The answer should involve working on a copy of your theme first. If they update your live store directly, walk away.</li>
+        <li>How do I reach you when something breaks, and how fast do you respond? Get the response time in writing.</li>
+        <li>What is not included? Emergency work, redesigns and new features are usually separate. That is fine, as long as it is clear before you start.</li>
+        <li>What does the monthly report look like? Ask to see an example. A good report is plain language: what was done, what was found, what needs your decision.</li>
+      </ol>
+      <p>Also ask who actually does the work. With shopify maintenance support, continuity matters. The person who knows your store's history spots problems faster than a stranger reading notes. And ask how they will access your store: the safe route is a collaborator account with only the permissions the work needs, which you can remove at any time. A provider should never need your personal login password. Our own maintenance plan is deliberately simple on this front: the same studio that builds stores runs the monthly care, and the report lands in your inbox in language you do not need a dictionary for.</p>
+      <h2 id=\"how-often-should-someone-check-my-store\">How often should someone check my store?</h2>
+      <p>Monthly is the right rhythm for most stores. Shopify releases changes continuously, apps update themselves, and themes release new versions through the year. A monthly cycle of backups, update checks, access reviews and health checks keeps each round small and safe. Quarterly is the minimum for a quiet store with few apps. Anything less frequent and the small jobs stack up into a risky project, which is how owners end up paying rescue prices for work that would have been cheap routine care.</p>
+      <p>Your own five minute phone check can run more often if you like, especially after you make changes or during busy sales periods. The technical check belongs on the monthly rhythm regardless of how quiet things seem, because the most expensive store problems, like a backup that does not exist or an old staff account with full access, make no noise at all until the day they matter.</p>
+      <p>Handing over maintenance shopify tasks is not about ability. Plenty of our clients could learn the technical side. It is about what your time is worth and whether the routine actually happens. A store that gets checked every month by someone who knows it is simply a safer business than a store waiting for its owner to find a free afternoon.</p>
+      <h2 id=\"faqs\">Frequently asked questions</h2>
+      <p><strong>I am not technical, who should look after my Shopify store?</strong>
+      A maintenance provider or trusted developer should handle the scheduled technical work, while you keep products, content and day to day tasks. You stay in charge; they keep the store safe and current.</p>
+      <p><strong>Does Shopify not take care of maintenance automatically?</strong>
+      Shopify takes care of the platform: hosting, its own security and core updates. It does not restore deleted products, update your theme's customizations, clean up after uninstalled apps, or manage who has access to your admin. Those store level jobs are yours to do or to hand over.</p>
+      <p><strong>What maintenance tasks can I safely do myself?</strong>
+      Products, prices, photos, discounts, page text and images, blog posts and reading your reports. Leave theme updates, app removal, code edits, checkout settings and permissions to someone technical.</p>
+      <p><strong>How do I know if my store is healthy?</strong>
+      Run a monthly five minute phone check: load your best product page, test the path to checkout, confirm your policies are accurate, review your app list, and note anything customers reported.</p>
+      <p><strong>Is it safe to give a maintenance provider access to my store?</strong>
+      Yes, if it is done the right way. A provider should use a collaborator account with only the permissions the work needs, never your personal password, and you can remove that access at any time. Be wary of anyone who asks you to share your login.</p>
+      <p><strong>How often should someone check my store?</strong>
+      Monthly for the technical routine of backups, updates and health checks. Quarterly is the bare minimum for a very quiet store.</p>
+      <h2 id=\"let-someone-else-carry-the-technical-routine\">Let someone else carry the technical routine</h2>
+      <p>If reading this made you realize nobody has checked your store properly in months, start with our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a>. We will look at your store's health and tell you, in plain language, what needs attention and what is fine as it is. If you would rather hand the whole routine over, our <a href=\"/services/shopify-maintenance-services\">maintenance service</a> covers the monthly technical care for a published monthly rate, so you can get back to running your business.</p>
+      `
+    },
+    {
+      id: "shopify-store-development-cost",
+      title: "How Much Does It Cost to Build a Shopify Store? Development Costs, Explained Honestly",
+      date: "December 16, 2026",
+      author: "Nawaz Ahmad",
+      category: "DEVELOPMENT",
+      readTime: "10 min read",
+      image: "/blog/shopify-store-development-cost-cover.webp",
+      toc: [
+        { id: "how-much-does-it-cost-to-hire-someone-to-build-a-shopify-store", title: "How much does it cost to hire someone to build a Shopify store?" },
+        { id: "why-do-shopify-development-quotes-vary-so-much", title: "Why do Shopify development quotes vary so much?" },
+        { id: "what-makes-a-store-build-expensive", title: "What makes a store build expensive?" },
+        { id: "should-i-build-it-myself-hire-a-freelancer-or-hire-a-studio", title: "Should I build it myself, hire a freelancer, or hire a studio?" },
+        { id: "what-will-my-store-cost-to-run-after-the-build", title: "What will my store cost to run after the build?" },
+        { id: "is-a-very-cheap-store-build-worth-it", title: "Is a very cheap store build worth it?" },
+        { id: "what-should-a-proper-quote-include", title: "What should a proper quote include?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "get-a-number-you-can-trust", title: "Get a number you can trust" }
+      ],
+      content: `
+      <h2 id=\"how-much-does-it-cost-to-hire-someone-to-build-a-shopify-store\">How much does it cost to hire someone to build a Shopify store?</h2>
+      <p>The cost of a Shopify store build depends on scope more than anything else: a clean store built on a quality theme with light customization costs a fraction of a fully custom design with unique features. To give you one real anchor before the detail, our own published price for a Full Store Design is $299, a fixed scope build for stores that fit the standard pattern. Custom work is quoted per project because the scope genuinely differs. Anyone who gives you a single price for every store is either guessing or planning to cut corners you will discover later.</p>
+      <p>Here is what your money actually breaks into, so you can read any quote with confidence:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Part of the build</th>
+            <th>What it covers</th>
+            <th>What drives the cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Design</td><td>Layout, branding applied to the store, homepage, collection and product page design</td><td>Custom design versus theme based design, number of unique page layouts</td></tr>
+          <tr><td>Development</td><td>Turning the design into a working theme, custom sections and features</td><td>Custom features, integrations, unusual product or checkout needs</td></tr>
+          <tr><td>Store setup</td><td>Settings, payments, shipping, taxes, domains, policies</td><td>Number of markets, shipping complexity, existing data to configure</td></tr>
+          <tr><td>Content and products</td><td>Product uploads, collections, page content, images</td><td>Catalog size and how prepared your content is</td></tr>
+          <tr><td>Launch</td><td>Testing on devices, speed checks, go live support, training</td><td>Number of test rounds, size of the store, post launch support period</td></tr>
+        </tbody>
+      </table>
+      <p>When a quote looks mysterious, it is usually because these parts are bundled into one lump. Ask for them separated. A transparent shopify store development cost breakdown is the first sign you are dealing with a professional rather than a gambler.</p>
+      <h2 id=\"why-do-shopify-development-quotes-vary-so-much\">Why do Shopify development quotes vary so much?</h2>
+      <p>Because no two quotes are describing the same job. One developer quotes a theme installation with your logo dropped in. Another quotes design, development, product setup, testing and training. The prices look wildly different because the work is wildly different, and the cheapest quote is often cheap precisely because the expensive parts, testing, product setup and launch support, are simply not in it. Owners comparing quotes online regularly report ranges from a few hundred dollars to tens of thousands for what sounded like the same request, and scope is almost always the explanation.</p>
+      <p>Three other factors widen the gap. Experience matters: a developer who has launched many stores builds testing and problem prevention into the price, while a beginner's low quote often grows later through fixes and delays. Location and business model matter too, since a studio with a team, a process and post launch support carries costs a solo freelancer does not, and hourly rates differ sharply between regions. And scope creep is real. Quotes given before anyone has looked properly at your products, features and content are estimates wearing a costume. A proper quote follows a proper look at your store, which is why we start builds with an audit conversation rather than a number pulled from the air.</p>
+      <p>When comparing quotes, line them up against the table above and mark what each one includes. The comparison usually explains itself within five minutes.</p>
+      <h2 id=\"what-makes-a-store-build-expensive\">What makes a store build expensive?</h2>
+      <p>The usual drivers, in rough order of impact:</p>
+      <ul>
+        <li>Custom features. Anything your store must do that themes and apps do not already do, like product personalization, custom calculators, unique bundle logic or special checkout behavior, needs development time.</li>
+        <li>Design uniqueness. A store that must look like nobody else's takes design hours. A store happy to look polished within a proven theme structure does not.</li>
+        <li>Catalog size and messiness. Importing a tidy spreadsheet of fifty products is quick. Cleaning up thousands of products with inconsistent variants, images and descriptions is a project inside the project.</li>
+        <li>Integrations. Connecting the store to accounting, fulfillment, email platforms or inventory systems adds setup and testing.</li>
+        <li>Content readiness. Stores stall and budgets grow when product photos, descriptions and page text do not exist yet and have to be created during the build.</li>
+      </ul>
+      <p>Notice what is not on this list: the Shopify platform itself. Your monthly Shopify plan and a paid theme license, if you choose one, are separate from development costs, and any honest quote will say so. This is also where owners confuse two different numbers. The build is a one time cost. Running costs, your plan, apps and ongoing care like <a href=\"/blog/shopify-maintenance-packages\">shopify maintenance packages</a>, are monthly. A good quote separates them clearly so you can judge both.</p>
+      <h2 id=\"should-i-build-it-myself-hire-a-freelancer-or-hire-a-studio\">Should I build it myself, hire a freelancer, or hire a studio?</h2>
+      <p>This is the decision underneath every cost question, and each route is right for somebody:</p>
+      <ul>
+        <li><strong>Build it yourself.</strong> The cheapest in money and the most expensive in time. Sensible if you are testing an idea, comfortable learning the platform, and happy with a standard theme look. Your real cost is the weeks of evenings, plus the limits of what you know to check at launch.</li>
+        <li><strong>Hire a freelancer.</strong> Good for a clearly defined job: a store setup on a known theme, a migration, a specific feature. Rates and quality vary widely by region and experience. You manage the project yourself, and cover disappears when the freelancer is busy or away.</li>
+        <li><strong>Hire a studio or agency.</strong> The highest price and the most complete job: design, development, testing, training and support under one roof. Worth it when the store is the business rather than an experiment, or when the build has custom features you cannot afford to have done twice.</li>
+      </ul>
+      <p>A useful rule of thumb: the more revenue will run through the store, the more the build behaves like infrastructure rather than a gig, and the more a failed launch costs compared with the saving from the cheapest route.</p>
+      <h2 id=\"what-will-my-store-cost-to-run-after-the-build\">What will my store cost to run after the build?</h2>
+      <p>The build is only the first number. Owners are often surprised by the second one, so plan for the running costs from the start:</p>
+      <ul>
+        <li><strong>Your Shopify plan.</strong> A monthly subscription depending on the plan tier you choose.</li>
+        <li><strong>A paid theme license, if you chose one.</strong> Usually a one time cost, separate from any development work on that theme.</li>
+        <li><strong>Apps.</strong> Many stores run a handful of paid apps for reviews, email, subscriptions or search. Each looks small; together they become a real monthly line, so count them before launch.</li>
+        <li><strong>Your domain.</strong> A small yearly cost, whether bought through Shopify or elsewhere.</li>
+        <li><strong>Ongoing care.</strong> Updates, backups, checks and small changes, done by you in your own time or through a maintenance plan. Ours is a published $99 per month, so this line can be a known number.</li>
+        <li><strong>Payment processing.</strong> A percentage of each order plus a fixed fee per transaction, set by your payment provider.</li>
+      </ul>
+      <p>None of these are hidden costs. They are simply separate from the build quote, and a proper proposal will list them alongside it so your first year budget is real.</p>
+      <h2 id=\"is-a-very-cheap-store-build-worth-it\">Is a very cheap store build worth it?</h2>
+      <p>Sometimes, for the right store at the right stage. If you are testing an idea with a handful of products, a simple theme setup done cheaply can be a sensible experiment, as long as you go in knowing what you are not getting. The risk comes when a serious business buys a bargain build expecting a professional result.</p>
+      <p>Here is what very cheap builds usually skip, and what each skip costs you later. Testing, so the first person to try your checkout on an Android phone is a customer. Mobile care, so your store looks fine on the developer's big screen and cramped on the phones your buyers actually use. Product setup quality, so collections, filters and search half work. Speed, so the store launches already slow. And handover, so you receive no training and no documentation, and every small change becomes a paid favor or a frightening adventure in settings you do not understand.</p>
+      <p>The pattern to watch for is the rebuild. A meaningful share of our redesign and rescue work starts with a store that was built very cheaply, launched, struggled, and then paid a second time to be built properly. Buying once, at a fair price with the parts itemized, is almost always cheaper than buying twice. This is also why a <a href=\"/blog/shopify-store-design-service\">shopify store design service</a> should be willing to describe its process in detail before you pay anything. Vagueness before the sale becomes absence after it.</p>
+      <h2 id=\"what-should-a-proper-quote-include\">What should a proper quote include?</h2>
+      <p>A proper quote reads like a plan, not a price tag. It should itemize:</p>
+      <ul>
+        <li>The scope in plain language: which pages, which features, how many products set up, and what is explicitly not included.</li>
+        <li>The theme approach: which theme, whether it is customized or custom built, and who pays for any theme license.</li>
+        <li>Design rounds: how many revision rounds are included, so feedback has a home instead of becoming an argument.</li>
+        <li>Content responsibilities: exactly what you must provide, photos, text, product data, and by when.</li>
+        <li>Testing and launch: which devices and browsers get tested, and what launch support looks like on the day.</li>
+        <li>Training and handover: how you will be shown to run your own store.</li>
+        <li>Payment milestones: what is paid when, tied to stages of work rather than vague dates.</li>
+        <li>Post launch support: how long small fixes are covered after go live, and what ongoing care costs if you want it.</li>
+      </ul>
+      <p>If a quote you are holding is missing most of this list, you do not have a quote problem, you have information about how the project will be run. Ask the questions before you sign, while asking is free.</p>
+      <h2 id=\"faqs\">Frequently asked questions</h2>
+      <p><strong>How much does it cost to hire someone to build a Shopify store?</strong>
+      It depends on scope. A fixed scope Full Store Design with us is a published $299. Custom builds are quoted per project after a proper look at your products, features and content, and larger custom agency builds can run into five figures.</p>
+      <p><strong>Why did I get quotes of a few hundred and tens of thousands for the same store?</strong>
+      Because the quotes are describing different jobs. One covers a theme install with your logo; another covers design, development, product setup, testing, training and launch support. Line each quote up against the parts of a build and the gap explains itself.</p>
+      <p><strong>Should I hire a freelancer or an agency to build my store?</strong>
+      A freelancer suits a clearly defined job, like a setup on a known theme or a specific feature, and usually costs less. An agency or studio costs more and brings a team, a process and post launch support. The more revenue the store will carry, the more the second option tends to be worth it.</p>
+      <p><strong>What costs come after the build is finished?</strong>
+      Your Shopify plan each month, any paid theme license, your apps, your domain each year, payment processing on each order, and ongoing care for updates and small changes, whether that is your own time or a maintenance plan.</p>
+      <p><strong>Is a very cheap store build worth it?</strong>
+      For testing an idea, possibly. For a serious store, cheap builds usually skip testing, mobile care and handover, and the store ends up being rebuilt properly at a second cost.</p>
+      <p><strong>What should a proper quote include?</strong>
+      Itemized scope, the theme approach, design rounds, your content responsibilities, testing and launch details, training, payment milestones and post launch support terms.</p>
+      <h2 id=\"get-a-number-you-can-trust\">Get a number you can trust</h2>
+      <p>If you are collecting quotes, start with our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a>. Tell us what you want to sell and how you want the store to work, and we will give you an itemized picture of the build, including whether our $299 Full Store Design fits your store or whether your scope needs custom work. No pressure either way, and you can take the breakdown to any developer you compare us with.</p>
+      `
+    },
+
+    {
+      id: "moz-says-shopify-product-pages-are-missing-descriptions",
+      title: "Your Product Pages Are Missing Descriptions, and It Is Costing You Sales",
+      date: "December 17, 2026",
+      author: "Nawaz Ahmad",
+      category: "SEO",
+      readTime: "10 min read",
+      image: "/blog/moz-says-shopify-product-pages-are-missing-descriptions-cover.webp",
+      toc: [
+        { id: "why-do-so-many-shopify-product-pages-have-no-description", title: "Why do so many Shopify product pages have no description?" },
+        { id: "does-a-product-description-actually-affect-sales", title: "Does a product description actually affect sales?" },
+        { id: "how-do-i-check-my-whole-catalog-for-missing-descriptions", title: "How do I check my whole catalog for missing descriptions?" },
+        { id: "where-do-the-words-come-from-if-i-do-not-know-what-to-write", title: "Where do the words come from if I do not know what to write?" },
+        { id: "how-long-should-a-shopify-product-description-be", title: "How long should a Shopify product description be?" },
+        { id: "what-should-every-product-description-include", title: "What should every product description include?" },
+        { id: "can-ai-write-my-product-descriptions-for-me", title: "Can AI write my product descriptions for me?" },
+        { id: "why-is-my-product-description-written-but-not-showing-on-the-page", title: "Why is my product description written but not showing on the page?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "fix-the-pages-that-are-quietly-losing-you-money", title: "Fix the pages that are quietly losing you money" }
+      ],
+      content: `
+      <p>If you have ever run your store through a site checker and seen a warning like the one summed up in the search "moz says shopify product pages are missing descriptions", you are looking at one of the most common and most fixable problems in ecommerce. A surprising number of Shopify product pages have no description at all, or a single copied line from a supplier. Those pages ask a shopper to buy based on a photo and a price, and they ask search engines to rank a page that says almost nothing. Both requests usually fail.</p>
+      <p>The good news is that this is not a design problem or a technical problem. It is a content gap, and you can find every instance of it in your catalog within an hour and fix the worst offenders first.</p>
+      <h2 id="why-do-so-many-shopify-product-pages-have-no-description">Why do so many Shopify product pages have no description?</h2>
+      <p>Because of how products usually get into a store. When products are imported from a supplier, a wholesaler, or a previous platform, the description field often arrives empty or filled with raw manufacturer text that the owner never gets around to replacing. When a store launches in a hurry, descriptions get skipped in favor of photos, prices, and shipping setup, with a plan to come back later that rarely happens. And when a catalog grows to hundreds of products, writing descriptions starts to feel like an impossible backlog, so it stays untouched.</p>
+      <p>There is also a quiet belief that the photos do the selling. For some products that is almost true. But even the most visual product leaves questions unanswered: sizing, materials, care, compatibility, what is in the box. If the page does not answer them, the shopper either leaves to find a page that does, or takes a chance and returns the item later. Neither outcome is good for the store.</p>
+      <h2 id="does-a-product-description-actually-affect-sales">Does a product description actually affect sales?</h2>
+      <p>Yes, in two ways. First, the description is where a browsing shopper becomes a buyer. Photos create interest, but the description handles the decision: who this product is for, what problem it solves, and why this version is the right one. Pages with clear, specific descriptions convert better than pages that rely on images alone, because they remove the doubts that stop a purchase.</p>
+      <p>Second, descriptions affect whether the page gets found at all. Search engines rank pages largely on their text. A product page with no description has almost nothing for Google to match against the searches your customers actually type, which is why thin product content is a visibility problem as much as a sales problem. The same applies to the newer AI search results: an answer engine cannot recommend a product it cannot understand, and it understands products through the words on the page. A missing description makes your product invisible in both places.</p>
+      <h2 id="how-do-i-check-my-whole-catalog-for-missing-descriptions">How do I check my whole catalog for missing descriptions?</h2>
+      <p>You do not need special software. Work through these checks in order:</p>
+      <ol>
+        <li>In your Shopify admin, open the Products list and sort by your best sellers first. Open the top 20 products and read each page as a customer would. If the description area is empty, one line long, or clearly copied from a supplier, flag it.</li>
+        <li>Export your product catalog to a spreadsheet. The export includes the description field (called Body HTML), so you can scan the whole catalog quickly and sort by description length. Products with empty or near empty cells are your fix list.</li>
+        <li>Check your collections too. A collection page with no introductory text has the same thin content problem at a higher level, and collection pages often carry more search traffic than individual products.</li>
+        <li>Prioritize ruthlessly. Fix best sellers first, then high traffic products, then seasonal items before their season. The long tail can wait; the pages making or nearly making money cannot.</li>
+      </ol>
+      <p>Most store owners are surprised by what this audit turns up: a best seller running on supplier text, a flagship product with no description at all, gift sets with no explanation of what is inside. These are exactly the pages where an hour of writing pays back fastest.</p>
+      <h2 id="where-do-the-words-come-from-if-i-do-not-know-what-to-write">Where do the words come from if I do not know what to write?</h2>
+      <p>You rarely need to invent description content from nothing, because your customers have already written the brief. Three sources tell you exactly what your pages fail to answer:</p>
+      <ul>
+        <li><strong>Support questions.</strong> Every pre purchase email or chat asking about sizing, materials, compatibility, or delivery is a gap in a product page, documented by someone who wanted to buy. Keep a simple list of the questions you answer most often and work them into the matching descriptions.</li>
+        <li><strong>Return reasons.</strong> A return that cites wrong size, wrong material, or not what I expected is usually a description failure rather than a product failure. The copy allowed someone to order the wrong thing. Fix the page and the return reason shrinks with it.</li>
+        <li><strong>Reviews and on site search.</strong> Middling reviews reveal the expectation mismatches your description should have prevented, and your store's search bar shows the words customers use, which often differ from the words in your catalog.</li>
+      </ul>
+      <p>Write the description that answers those real questions and you are most of the way to a good one.</p>
+      <h2 id="how-long-should-a-shopify-product-description-be">How long should a Shopify product description be?</h2>
+      <p>Long enough to answer the questions a buyer has before purchasing, and no longer. For a simple, familiar product, that might be 100 to 150 words. For a technical, expensive, or unfamiliar product, it might be 300 words or more. There is no magic number, and anyone who gives you one is guessing.</p>
+      <p>What matters is coverage, not length. A good test: read your description and count how many real buyer questions it answers. What is it, who is it for, what is it made of, how big is it, how do I use it, how do I care for it, what arrives in the box? A 150 word description that answers all of those beats a 500 word description that repeats the same selling point in different words. Shoppers scan rather than read, so structure helps: short paragraphs, a few bullet points for specifications, and the most important benefit first.</p>
+      <h2 id="what-should-every-product-description-include">What should every product description include?</h2>
+      <p>Use this simple four part framework, which works for almost any product:</p>
+      <ul>
+        <li><strong>Who it is for.</strong> Name the buyer and the situation. "For small kitchens where counter space is tight" tells the right shopper this page is for them and tells everyone else honestly that it is not.</li>
+        <li><strong>What it does.</strong> Describe the benefit in plain language, then the feature that delivers it. Benefits sell, features prove. "Keeps drinks cold through a full workday, thanks to double wall vacuum insulation" does both jobs in one sentence.</li>
+        <li><strong>Proof.</strong> Anything that makes the claim believable: materials, measurements, certifications, warranty terms, review highlights, or how the product is made. Specifics build trust in a way adjectives never do.</li>
+        <li><strong>Details.</strong> The practical block: dimensions, weight, materials, care instructions, what is included, and delivery notes. This section prevents returns as much as it creates sales, because most returns start as unmet expectations.</li>
+      </ul>
+      <p>Two habits to avoid. First, do not paste the manufacturer's description unchanged. Hundreds of stores carry the identical text, which makes your page a duplicate of every competitor and usually reads like it was written for a warehouse, not a customer. Second, do not write for search engines by stuffing keywords into every sentence. Write the description a helpful shop assistant would say out loud, and the search visibility follows naturally.</p>
+      <h2 id="can-ai-write-my-product-descriptions-for-me">Can AI write my product descriptions for me?</h2>
+      <p>AI writing tools can help with a first draft, especially across a large catalog, but they should not be the final step. AI generated descriptions tend to sound smooth and say little: they repeat generic praise, invent details the product does not have, and give every product in your store the same voice. Shoppers notice, and a wrong specification in an AI draft becomes your return and your bad review.</p>
+      <p>A workable process is to let the tool draft from your real product facts, then edit every description yourself against the framework above: check each claim is true, add the specifics only you know, and cut the filler. Used that way, AI speeds up the writing without replacing the judgment. If your catalog is large and your time is short, this is also the point where professional product page work earns its cost, because the writing gets done properly and consistently across the whole store.</p>
+      <h2 id="why-is-my-product-description-written-but-not-showing-on-the-page">Why is my product description written but not showing on the page?</h2>
+      <p>A close cousin of the missing description problem fills Shopify Community threads: the description exists in the admin, but shoppers never see it on the live page. Before you rewrite anything, check the display side. In themes like Dawn, the description is a block inside the product template, and it can be removed, hidden with the eye icon in the customizer, or pushed so far down the page that nobody reaches it. Some themes and apps also tuck descriptions into tabs or accordions, which hide your best selling content behind a click most shoppers never make.</p>
+      <p>The fix takes minutes: open the theme customizer, go to the default product template, confirm the description block is present, visible, and placed where a deciding shopper will read it, then check the page on a phone.</p>
+      <h2 id="faqs">Frequently asked questions</h2>
+      <p><strong>Why do so many Shopify product pages have no description?</strong>
+      Usually because products were imported from a supplier or a previous platform with an empty or copied description field, and the fix kept being postponed. It is one of the most common findings in a store audit.</p>
+      <p><strong>What should a product description include?</strong>
+      What the product is and who it suits first, then the specifics that decide the purchase: dimensions, materials, weight, compatibility, and what is in the box. Finish with the practical reassurance on delivery and returns. Cut any sentence that would be equally true of a competitor's product.</p>
+      <p><strong>How do you know what to write in a product description?</strong>
+      Your support inbox, your reviews, and your return reasons. Pre purchase questions show what the page failed to answer, return reasons show where expectations were set wrongly, and reviews show what buyers actually valued. Write the description that answers those, and it will match what real shoppers ask.</p>
+      <p><strong>How long should a Shopify product description be?</strong>
+      As long as it needs to be to answer real buyer questions: often 100 to 150 words for simple products and 300 or more for complex ones. Length should follow substance, not a target word count. Coverage matters more than length.</p>
+      <p><strong>Why is my product description not showing on my product page?</strong>
+      Usually a theme display issue rather than missing content: the description block has been removed or hidden in the product template, or the theme tucks it into a tab. Check the product template in the theme customizer, make sure the block is added and visible, and view the live page on mobile to confirm.</p>
+      <p><strong>Can AI write my product descriptions for me?</strong>
+      It can draft them, but every draft needs a human edit for accuracy and specifics. Publishing raw AI text risks wrong details, a generic voice, and descriptions that say nothing a competitor could not say.</p>
+      <h2 id="fix-the-pages-that-are-quietly-losing-you-money">Fix the pages that are quietly losing you money</h2>
+      <p>Missing and thin descriptions are rarely the only issue on a product page, but they are the easiest to find and among the fastest to fix. If you would like a second pair of eyes, our free Shopify store audit checks your key product pages for missing descriptions, thin content, and the other quiet problems that cost sales, and reports back in plain language. Where the fix involves redesigning product page templates so descriptions display properly and read well on mobile, that work sits inside our store design and redesign services. Start with the audit and see exactly where your catalog stands: <a href="/services/shopify-store-audit">Free Shopify Store Audit</a>, Store Design, Store Redesign.</p>
+      `
+    },
+    {
+      id: "advanced-shopify-upsell-apps-revenue-after-checkout",
+      title: "Post Purchase Upsells on Shopify: Offers That Run After Checkout",
+      date: "December 18, 2026",
+      author: "Nawaz Ahmad",
+      category: "CONVERSION",
+      readTime: "10 min read",
+      image: "/blog/advanced-shopify-upsell-apps-revenue-after-checkout-cover.webp",
+      toc: [
+        { id: "how-do-post-purchase-upsells-work-on-shopify", title: "How do post purchase upsells work on Shopify?" },
+        { id: "why-do-some-customers-never-see-the-post-purchase-offer", title: "Why do some customers never see the post purchase offer?" },
+        { id: "do-upsells-annoy-customers-or-hurt-conversion", title: "Do upsells annoy customers or hurt conversion?" },
+        { id: "what-can-i-offer-after-checkout", title: "What can I offer after checkout?" },
+        { id: "do-i-need-shopify-plus-for-checkout-offers", title: "Do I need Shopify Plus for checkout offers?" },
+        { id: "which-upsell-apps-work-with-checkout-extensibility", title: "Which upsell apps work with checkout extensibility?" },
+        { id: "what-does-a-healthy-acceptance-rate-look-like", title: "What does a healthy acceptance rate look like?" },
+        { id: "the-measurement-that-actually-matters", title: "The measurement that actually matters" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "put-the-safest-selling-space-in-your-store-to-work", title: "Put the safest selling space in your store to work" }
+      ],
+      content: `
+      <p>A post purchase upsell is an offer shown to a customer after they have paid but before the buying session fully ends. The payment is already secure, so the offer can only add revenue; it cannot cost you the original sale. That single fact makes the post purchase page the safest selling space in your whole store, and it is why searches for advanced shopify upsell apps revenue after checkout keep growing among stores that have squeezed their product pages and ads for all they are worth.</p>
+      <p>This article explains where these offers can actually appear on Shopify today, what makes an offer worth accepting, and how to judge whether your upsells are working or just adding noise.</p>
+      <h2 id="how-do-post-purchase-upsells-work-on-shopify">How do post purchase upsells work on Shopify?</h2>
+      <p>The flow is simple. A customer completes checkout and pays. Before they reach the final thank you page, Shopify shows a dedicated post purchase page with one additional offer. The customer can accept it with a single click, because their payment details are already stored from the order they just placed, or decline it and continue. If they accept, the item is added to the same order rather than creating a second one, which keeps shipping and fulfillment tidy.</p>
+      <p>Because the offer runs through Shopify's own checkout extensibility framework, it works within the rules of the new checkout rather than hacking around them. Apps that offer this feature register a post purchase extension, and Shopify controls the placement and format. You choose the product, the discount if any, and the trigger rules, such as showing the offer only when the order contains a certain product or reaches a certain value.</p>
+      <p>There is a second, softer placement as well: the thank you page and order status page can carry extensions such as related products, a discount toward a next order, or a subscription upgrade prompt. These do not have the one click power of the true post purchase page, but they reach a customer who is still in a buying mood and feeling good about your store.</p>
+      <h2 id="why-do-some-customers-never-see-the-post-purchase-offer">Why do some customers never see the post purchase offer?</h2>
+      <p>Store owners often install an upsell app, place a few test orders, see the offer work, and then wonder why real world results look thinner than expected. Part of the answer is that Shopify does not show the post purchase page on every order. Orders paid with some accelerated checkouts and installment payment methods can skip the page, as can orders paid by gift card and local delivery orders. The exact eligibility rules are Shopify's, and they change over time, but the effect is steady: a share of your checkouts will never be offered anything, through no fault of your setup.</p>
+      <p>Two practical consequences follow. First, judge your results against eligible checkouts, not all checkouts, or you will underestimate the offer and possibly kill a working one. Second, only one post purchase app can present the offer page at a time, so running two upsell tools does not double your chances; it usually means one of them is silently doing nothing. Pick one app for the post purchase page, and let other tools work the thank you page instead if you want a second surface.</p>
+      <h2 id="do-upsells-annoy-customers-or-hurt-conversion">Do upsells annoy customers or hurt conversion?</h2>
+      <p>A post purchase upsell cannot hurt the conversion of the order already placed, because that order is paid before the offer appears. That is the whole point of the placement, and it separates post purchase offers from the pop ups and order bumps that interrupt shoppers before payment, which genuinely can cost sales when they are aggressive.</p>
+      <p>Annoyance is a design question rather than a placement question. Customers respond badly to offers that feel like a trap: countdown pressure, unclear pricing, or a decline button written to shame them. They respond fine to one clear, relevant offer with an honest price and an easy no. Keep it to a single offer rather than a chain of them, write the decline option plainly, and the feature stays a service rather than an ambush. Stores that stack three or four offers in a row are the ones that train customers to regret buying.</p>
+      <h2 id="what-can-i-offer-after-checkout">What can I offer after checkout?</h2>
+      <p>Relevance decides everything. The strongest post purchase offers are natural companions to what was just bought:</p>
+      <ul>
+        <li>A refill, consumable, or replacement part for the main product</li>
+        <li>A smaller or sample size of a related product the customer has not tried</li>
+        <li>A care kit, accessory, or protective add on that completes the purchase</li>
+        <li>A quantity upgrade at a fair discount, such as a second unit for less</li>
+        <li>A subscription version of a one time purchase, with the saving stated clearly</li>
+      </ul>
+      <p>Weak offers share a pattern: unrelated products, discounts so deep they make the original price look dishonest, and digital add ons with no clear value. A useful rule is to ask whether you would feel helped or hustled if this offer appeared after your own purchase. If the honest answer is hustled, change the offer.</p>
+      <p>Pricing matters too. Post purchase offers convert best when the add on costs noticeably less than the main order, so accepting feels like a small decision. A discount ladder, where the offer is framed as a step down from the main product rather than a second big commitment, fits how customers think at that moment.</p>
+      <h2 id="do-i-need-shopify-plus-for-checkout-offers">Do I need Shopify Plus for checkout offers?</h2>
+      <p>No, not for post purchase offers. The post purchase page is available to stores on standard Shopify plans through apps built on checkout extensibility. What Shopify Plus unlocks is deeper control over the checkout itself: editing the checkout page layout, adding custom fields and blocks inside checkout through the checkout editor, and more advanced extension points. Those are separate features from the post purchase offer page.</p>
+      <p>This distinction matters when you read app marketing. Some upsell tools bundle checkout editing, thank you page blocks, and post purchase offers together and imply all of it needs Plus. It does not. A standard plan store can run genuine one click post purchase offers today. If an app tells you otherwise, it is usually steering you toward a plan tier of its own rather than a Shopify requirement.</p>
+      <h2 id="which-upsell-apps-work-with-checkout-extensibility">Which upsell apps work with checkout extensibility?</h2>
+      <p>Look for apps that state clearly that they are built on Shopify's checkout extensibility and post purchase extensions, rather than older script based methods that Shopify is retiring. The practical checks before installing any upsell app:</p>
+      <ul>
+        <li>Does it use the official post purchase extension, so the offer appears inside Shopify's own flow and adds items to the same order?</li>
+        <li>Can you target offers by product, cart value, or customer type, so offers stay relevant?</li>
+        <li>Does it report acceptance rate and revenue per checkout, not just total clicks?</li>
+        <li>Does it play well with your theme and other checkout extensions you already run?</li>
+        <li>What does it cost as your order volume grows, since percentage based pricing can quietly become your most expensive app?</li>
+      </ul>
+      <p>Install one app, configure one offer, and measure it for a few weeks before adding anything else. Stores that install three growth apps in the same week never learn which one earned the money.</p>
+      <h2 id="what-does-a-healthy-acceptance-rate-look-like">What does a healthy acceptance rate look like?</h2>
+      <p>Honestly, it depends, and any single benchmark number should be treated with suspicion. Published figures for post purchase take rates range from under one percent in large multi store datasets to the low double digits for tightly matched offers on focused catalogs. Both can be true at once, because the rate is decided by the offer, the product, the price gap between the order and the add on, and how many of your checkouts were even eligible to see the page.</p>
+      <p>This spread is exactly why acceptance rate is a weak scoreboard. A store where one in twenty buyers adds a well priced companion product is doing fine. A store where one in five buyers accepts a heavily discounted offer may be training customers to wait for discounts and quietly losing money on shipping. Compare your rate against your own previous months, change one variable at a time, and let revenue per checkout, after refunds, make the final call.</p>
+      <h2 id="the-measurement-that-actually-matters">The measurement that actually matters</h2>
+      <p>Judge post purchase upsells on revenue per checkout: total upsell revenue divided by the number of completed checkouts. Acceptance rate alone misleads, because a cheap offer everyone accepts can earn less than a well priced offer a fifth of buyers take. Also watch your refund and support contacts after launch. If questions like "why was I charged for this" rise, your offer copy is unclear, and the revenue is not worth the trust it costs.</p>
+      <p>Give any new offer at least a few hundred checkouts before judging it, and change one thing at a time. Offer relevance first, then price, then copy. That order reflects how much each lever usually moves the result.</p>
+      <h2 id="faqs">Frequently asked questions</h2>
+      <p><strong>How do post purchase upsells work on Shopify?</strong>
+      After the customer pays, Shopify shows a dedicated offer page before the thank you page. One click accepts the offer using the stored payment details, and the item joins the same order. Declining simply continues to the thank you page.</p>
+      <p><strong>Are post purchase upsells worth it?</strong>
+      For most stores with a natural companion product, yes, because the offer runs after payment and can only add to a completed order. They are not worth it when the store has no relevant add on to offer, or when checkout and fulfillment problems need fixing first, since an upsell multiplies whatever is already broken.</p>
+      <p><strong>Do upsells annoy customers?</strong>
+      Poorly executed ones do: irrelevant products, aggressive pop ups, countdown pressure, and several offers in a row. A single relevant offer with a clear price and an easy, plainly worded decline is received well by most customers and cannot cost you the sale already made.</p>
+      <p><strong>Why do some customers never see my post purchase offer?</strong>
+      Shopify skips the post purchase page for some orders, including certain accelerated checkout and installment payments, gift card orders, and local delivery orders. Only one app can present the offer page at a time, too. Judge your results against the checkouts that were eligible to see it.</p>
+      <p><strong>Do I need Shopify Plus for checkout offers?</strong>
+      No. Post purchase offers work on standard plans through apps built on checkout extensibility. Plus adds deeper checkout page editing, which is a different feature.</p>
+      <p><strong>Which upsell apps work with checkout extensibility?</strong>
+      Apps that use the official post purchase extension and add items to the same order. Check targeting options, reporting on revenue per checkout, compatibility with your existing extensions, and how pricing scales with volume.</p>
+      <h2 id="put-the-safest-selling-space-in-your-store-to-work">Put the safest selling space in your store to work</h2>
+      <p>If your product pages and checkout are already in decent shape, a single well chosen post purchase offer is often the highest return change left to make. The setup is quick; the thinking about what to offer is the real work. If you would like help, our custom development work includes checkout extensions and post purchase setup done properly inside checkout extensibility, and our free Shopify store audit will tell you honestly whether your store is at the stage where upsells should be the priority or whether earlier fixes will earn more first: <a href="/services/shopify-development-services">Custom Development</a>, <a href="/services/shopify-store-audit">Free Shopify Store Audit</a>.</p>
+      `
+    },
+    {
+      id: "how-to-get-shopify-product-pages-in-google-ai-overviews",
+      title: "How to Get Your Shopify Product Pages Into Google AI Overviews",
+      date: "December 19, 2026",
+      author: "Nawaz Ahmad",
+      category: "SEO",
+      readTime: "10 min read",
+      image: "/blog/how-to-get-shopify-product-pages-in-google-ai-overviews-cover.webp",
+      toc: [
+        { id: "how-does-google-choose-products-for-ai-overviews", title: "How does Google choose products for AI Overviews?" },
+        { id: "what-product-page-content-helps-ai-answers", title: "What product page content helps AI answers?" },
+        { id: "does-schema-help-my-products-appear-in-ai-results", title: "Does schema help my products appear in AI results?" },
+        { id: "do-i-need-special-ai-markup-or-a-special-file-to-appear", title: "Do I need special AI markup or a special file to appear?" },
+        { id: "can-small-stores-appear-in-ai-overviews", title: "Can small stores appear in AI Overviews?" },
+        { id: "why-is-my-product-missing-from-ai-results", title: "Why is my product missing from AI results?" },
+        { id: "how-do-i-check-whether-my-products-show-in-ai-answers", title: "How do I check whether my products show in AI answers?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "make-your-product-pages-the-easiest-ones-for-ai-to-recommend", title: "Make your product pages the easiest ones for AI to recommend" }
+      ],
+      content: `
+      <p>Google AI Overviews are the AI written answers that appear at the top of many search results, and they increasingly name specific products and stores. When a shopper asks Google which product suits their need, the AI answer pulls from product pages, reviews, and merchant data across the web, then presents a shortlist. If your product is in that shortlist, you get the click at the exact moment of decision. If your pages give the AI too little to work with, a competitor's product gets recommended instead.</p>
+      <p>The search volume behind how to get shopify product pages in google ai overviews is still small, because most store owners have not started asking the question yet. That is precisely the opportunity: the stores that make their product pages easy for AI to understand now are building a head start while competitors are still only thinking about traditional rankings.</p>
+      <h2 id="how-does-google-choose-products-for-ai-overviews">How does Google choose products for AI Overviews?</h2>
+      <p>Google does not publish a checklist, but the pattern from live results is consistent. The AI answer is built from pages and data sources that clearly describe a product and connect it to the need in the question. Products appear when Google can confidently extract the facts: what the product is, who it suits, what it costs, whether it is in stock, and what buyers think of it.</p>
+      <p>Three sources feed that confidence. Your product page itself, with complete text and structured data. Your merchant feed through Google Merchant Center, which supplies price, availability, and product identifiers. And third party signals such as reviews and mentions, which tell Google the product is real, sold, and rated by actual customers. A product that is strong in all three is far easier for the AI to recommend than a product with a beautiful page but no feed, or a perfect feed behind an empty page.</p>
+      <h2 id="what-product-page-content-helps-ai-answers">What product page content helps AI answers?</h2>
+      <p>AI answers are assembled from text that states facts plainly. Pages that help most share these habits:</p>
+      <ul>
+        <li><strong>Complete product facts on the page.</strong> Materials, dimensions, weight, ingredients or specifications, compatibility, care, and what is included. Every fact you leave off is a question the AI cannot answer with your product.</li>
+        <li><strong>A real description written for buyers.</strong> Not supplier copy and not two lines. A description that says who the product is for and what it does gives the AI quotable, accurate material. This is the same fix covered in <a href="/blog/moz-says-shopify-product-pages-are-missing-descriptions">our guide to missing product descriptions</a>; thin pages lose in AI results for the same reason they lose in normal ones.</li>
+        <li><strong>Clear comparisons.</strong> Content that explains how this product differs from the alternative, a standard versus premium model, or this product versus the common substitute, matches the way shoppers phrase questions to AI.</li>
+        <li><strong>Question and answer content.</strong> Short, honest answers to the questions buyers actually ask about the product, written in plain sentences, are the easiest content for an AI answer to lift and cite.</li>
+        <li><strong>Accurate, current information.</strong> Prices, stock status, and shipping details that match reality. AI systems cross check sources, and contradictions between your page, your feed, and your listings undermine all of them.</li>
+      </ul>
+      <h2 id="does-schema-help-my-products-appear-in-ai-results">Does schema help my products appear in AI results?</h2>
+      <p>Yes, because structured data removes guesswork. Product schema tells search engines, in a format they read directly, the product name, price, currency, availability, ratings, and review counts. When an AI answer needs a price or a star rating, structured data is the most reliable place to pull it from, and reliability is what gets a product cited.</p>
+      <p>Shopify themes output basic product structured data automatically, but basic is the operative word. Check what your theme actually emits and what is missing: review data only appears if your reviews setup provides it, and details like material, size, or identifier fields depend on your data being complete in the admin. The rule is simple: whatever fact matters about your product should exist once as visible page content and once as clean structured data, and the two must agree. Schema that claims facts the page does not show is the kind of mismatch that gets ignored.</p>
+      <p>While you are in the settings, complete the same facts in Google Merchant Center and keep the feed healthy. Merchant data powers the product listings and knowledge that AI answers draw on, and feed errors quietly remove products from consideration.</p>
+      <h2 id="do-i-need-special-ai-markup-or-a-special-file-to-appear">Do I need special AI markup or a special file to appear?</h2>
+      <p>No, and this is worth stating plainly because a small industry has grown up selling AI specific add ons. Google's own guidance on its AI search features says standard search best practices apply: a page needs to be indexed and eligible to appear in normal results, and no special markup, file, or AI only optimization is required to be considered. There is no AI Overview tag to add and no settings panel to unlock.</p>
+      <p>That does not make structured data useless. Product schema still helps Google understand your page in ordinary search, powers rich results like prices and ratings in the classic listings, and keeps your facts unambiguous. Treat it as hygiene: necessary housekeeping that supports everything, rather than a ticket into AI answers. If a service promises to install special AI markup that guarantees Overview placements, it is selling something Google says does not exist.</p>
+      <h2 id="can-small-stores-appear-in-ai-overviews">Can small stores appear in AI Overviews?</h2>
+      <p>Yes, and this is the encouraging part. AI Overviews do not simply repeat the biggest brands. Because the answer is built around the specifics of the question, a small store with a precisely described product can be cited ahead of a large store with a vague one. Niche products benefit most: when a shopper asks a detailed question, the product page that answers it in detail wins the mention.</p>
+      <p>What small stores cannot afford is thin data. A large retailer survives a weak product page because its brand is mentioned everywhere. A small store's own page is often the only source about its products, so that page has to carry the full weight: complete facts, real descriptions, reviews, and clean structured data. The effort is the same work that improves your normal search visibility and your conversion rate, which is why we treat AI visibility as a product page quality project, not a separate trick.</p>
+      <h2 id="why-is-my-product-missing-from-ai-results">Why is my product missing from AI results?</h2>
+      <p>When a product never appears, work through the causes in this order, because the early ones are both the most common and the cheapest to fix:</p>
+      <ol>
+        <li><strong>Check Merchant Center diagnostics first.</strong> Missing or invalid identifiers, mismatched prices between your feed and your landing page, disapproved images, and wrong availability quietly remove products from eligibility. One error type often hides hundreds of products at once, so sort issues by how many items they affect.</li>
+        <li><strong>Check that your three sources agree.</strong> The price, stock status, and key facts on the product page, in its structured data, and in your feed must match. When they disagree, a system built to avoid stating wrong facts resolves the conflict by featuring a different product.</li>
+        <li><strong>Check the page itself is indexed and says something.</strong> A product that is not in Google's index cannot be cited, and a page with a two line description gives the answer nothing to quote. Compare your page with the product that did get named and look for the factual gap between them.</li>
+        <li><strong>Check the question, not just the product.</strong> AI answers are built per question. A product may be well described for one buyer's question and silent on the one being asked. The fix is content that answers the specific use case in plain words, not more keywords.</li>
+      </ol>
+      <p>Most missing products fail at step one or two, long before content quality is even judged.</p>
+      <h2 id="how-do-i-check-whether-my-products-show-in-ai-answers">How do I check whether my products show in AI answers?</h2>
+      <p>Start manually and keep it simple:</p>
+      <ol>
+        <li>Write down the five to ten questions your buyers ask before purchasing, phrased the way a customer would type them into Google.</li>
+        <li>Search each one, in a private window, and note whether an AI Overview appears, which products it names, and which pages it cites.</li>
+        <li>Repeat monthly and keep the notes. AI answers change as pages change, and a simple record shows whether your improvements are landing.</li>
+        <li>Check your Merchant Center feed status in parallel, since feed problems can explain a product never appearing.</li>
+      </ol>
+      <p>When one of your products is missing, compare your page with the cited competitor's page and look for the factual gap: the specification they state and you do not, the reviews they show and you lack, the comparison they spell out. Close the gap with genuine content about your product, then check again next month.</p>
+      <p>Alongside the manual checks, look at Search Console. Google includes appearances in its AI features inside the standard Performance report under the Web search type rather than in a separate report, so a page gaining impressions without a matching ranking change is often AI visibility at work. It will not tell you which answers named your product, but it confirms whether the trend is moving.</p>
+      <h2 id="faqs">Frequently asked questions</h2>
+      <p><strong>How does Google choose products for AI Overviews?</strong>
+      It builds answers from sources that describe products clearly and consistently: the product page, structured data, the Merchant Center feed, and reviews. Products with complete, agreeing facts across those sources are the easiest to recommend.</p>
+      <p><strong>What product page content helps AI answers?</strong>
+      Complete product facts, a real buyer focused description, clear comparisons with alternatives, plain question and answer content, and accurate prices and stock information that match your feed.</p>
+      <p><strong>Does schema help my products appear in AI results?</strong>
+      It helps Google understand your product and powers rich results in normal search, but Google states no special markup is required for AI features. Schema works best as clean, accurate data that matches the visible page content exactly.</p>
+      <p><strong>Why is my product not showing in AI shopping results?</strong>
+      Usually a data problem before it is a content problem: feed errors or disapprovals in Merchant Center, a price or availability mismatch between your feed, page, and structured data, or a page too thin to quote. Check diagnostics first, then compare your page with the product that was named.</p>
+      <p><strong>Can small stores appear in AI Overviews?</strong>
+      Yes. AI answers are built around the question, so a small store with a precisely described niche product can be cited ahead of a big store with a vague page. Thin data is the main thing that holds small stores back.</p>
+      <p><strong>How do I check whether my products show in AI answers?</strong>
+      Search the real questions your buyers ask, note which products the AI names and cites, and repeat monthly. Compare cited pages with yours to find the factual gaps to close, and watch Search Console impressions for movement.</p>
+      <h2 id="make-your-product-pages-the-easiest-ones-for-ai-to-recommend">Make your product pages the easiest ones for AI to recommend</h2>
+      <p>None of this requires a new platform or a special tool. It requires product pages with complete facts, honest descriptions, working reviews, and clean structured data, which happen to be the same things that sell products to humans. Our free Shopify store audit now includes an AI visibility check on your key product pages, so you can see where you stand and which gaps to close first. If the fixes run into theme or template work, that sits inside our store design and custom development services: <a href="/services/shopify-store-audit">Free Shopify Store Audit</a>, <a href="/services/shopify-development-services">Custom Development</a>.</p>
+      `
+    },
+    {
+      id: "conversational-commerce-on-shopify-product-pages",
+      title: "Conversational Commerce on Shopify Product Pages: Chat That Actually Helps People Buy",
+      date: "December 20, 2026",
+      author: "Nawaz Ahmad",
+      category: "CONVERSION",
+      readTime: "10 min read",
+      image: "/blog/conversational-commerce-on-shopify-product-pages-cover.webp",
+      toc: [
+        { id: "what-is-conversational-commerce", title: "What is conversational commerce?" },
+        { id: "should-my-product-pages-have-a-chat-assistant", title: "Should my product pages have a chat assistant?" },
+        { id: "does-ai-chat-actually-increase-sales", title: "Does AI chat actually increase sales?" },
+        { id: "what-should-a-chat-assistant-never-do", title: "What should a chat assistant never do?" },
+        { id: "what-questions-do-shoppers-ask-before-buying", title: "What questions do shoppers ask before buying?" },
+        { id: "can-a-small-store-afford-conversational-tools", title: "Can a small store afford conversational tools?" },
+        { id: "how-do-i-know-if-it-is-working", title: "How do I know if it is working?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "add-conversation-where-it-genuinely-helps-buyers-decide", title: "Add conversation where it genuinely helps buyers decide" }
+      ],
+      content: `
+      <p>Conversational commerce means selling through dialogue: instead of leaving a shopper alone with a static product page, the store answers their questions in a chat style exchange and guides them to the right product. On Shopify product pages it usually takes three forms: an AI chat that answers product questions, a guided selling quiz or product finder, and smart chat that blends automated answers with a human behind it. The idea is not new. It is the digital version of the shop assistant who asks what you need and points you to the right shelf.</p>
+      <p>The reason it matters now is that shoppers arrive with questions a page cannot always anticipate, and an unanswered question is the most common reason a ready buyer leaves. Done well, conversational commerce on shopify product pages removes that hesitation at the moment it happens. Done badly, it is another pop up people close. This article explains the formats honestly, where each one fits, and what a small store should and should not attempt.</p>
+      <h2 id="what-is-conversational-commerce">What is conversational commerce?</h2>
+      <p>It is any buying experience built around a two way exchange rather than a one way page. The shopper asks, types, or taps through questions; the store responds with answers, recommendations, or a narrowed choice. The exchange can be with a human on live chat, with an AI assistant trained on your product information, or with a structured quiz that asks about needs and recommends a match.</p>
+      <p>What separates conversational commerce from ordinary customer support chat is intent. Support chat solves problems, often after a purchase. Conversational commerce sits before the purchase and exists to help someone choose: which size, which model, which product for their situation. Placed on product and collection pages rather than only in a corner widget, it becomes part of the selling itself.</p>
+      <h2 id="should-my-product-pages-have-a-chat-assistant">Should my product pages have a chat assistant?</h2>
+      <p>It depends on how much hesitation your products create. Chat earns its place when shoppers regularly need help deciding: products with sizing, compatibility, ingredients, technical choices, or meaningful price differences between options. Skincare, supplements, electronics accessories, furniture, and personalized or made to order goods all fit this pattern. If your support inbox repeats the same ten pre purchase questions, a product page assistant answering those questions will pay for itself.</p>
+      <p>It adds little when the product is simple, familiar, and cheap, where the page already answers everything and the buyer's decision takes seconds. In that case a chat widget mostly adds weight to the page and one more thing to maintain. The honest test is your own message history: count how many pre purchase questions you answer in a typical week, and what they are about. That list is both your decision and, later, your assistant's training material.</p>
+      <h2 id="does-ai-chat-actually-increase-sales">Does AI chat actually increase sales?</h2>
+      <p>It can, when it answers real questions accurately and knows when to step aside. The mechanism is straightforward: a shopper who gets their sizing or compatibility question answered on the spot can buy with confidence, while a shopper who has to email and wait usually buys from whoever answers first, or not at all. Stores also gain a quieter benefit called support deflection: the assistant handles the repetitive questions, so the humans handle the unusual ones properly.</p>
+      <p>But the honest limits matter. An AI assistant is only as good as the product information behind it. Feed it thin product pages and it will give thin or, worse, confidently wrong answers. A wrong answer about materials, allergens, or compatibility is not a neutral failure; it creates returns and damages trust in a way a missing answer never would. This is why conversational tools belong after basic product page quality, not instead of it: complete descriptions, specifications, and question and answer content are the foundation the assistant reads from. If your pages are still missing descriptions, fix that first; <a href="/blog/moz-says-shopify-product-pages-are-missing-descriptions">our guide on missing product descriptions</a> explains why it matters for sales as much as for chat.</p>
+      <p>Set expectations correctly as well. Chat assists decisions; it does not create demand. A store with no traffic or an unclear offer will not be rescued by an assistant, and any vendor promising a specific conversion lift for every store is selling, not informing.</p>
+      <h2 id="what-should-a-chat-assistant-never-do">What should a chat assistant never do?</h2>
+      <p>Most of the damage chat does to a store comes from a short list of avoidable behaviors. Treat these as hard rules when you set any assistant up:</p>
+      <ul>
+        <li><strong>Never invent an answer.</strong> If the price, stock level, or delivery date is not in its source data, the assistant should say it does not know and offer a human. A confident guess about availability becomes a cancelled order and an angry customer.</li>
+        <li><strong>Never paraphrase your returns policy loosely.</strong> Returns are the question where a summarized answer becomes a promise you have to honor. The assistant should quote the policy or link to it, not restate it in its own words.</li>
+        <li><strong>Never block the page.</strong> A chat window that covers the buy button on a phone, pops open before the shopper has read anything, or reopens after being closed will be remembered as an annoyance, not a service.</li>
+        <li><strong>Never demand details before answering.</strong> Asking for a name, email, and phone number before answering a sizing question trades the shopper's patience for your lead list, and most shoppers decline the trade.</li>
+        <li><strong>Never hide the human.</strong> Every automated conversation needs an obvious route to a person. Shoppers accept a bot that knows its limits; they abandon one that traps them.</li>
+      </ul>
+      <h2 id="what-questions-do-shoppers-ask-before-buying">What questions do shoppers ask before buying?</h2>
+      <p>Across most stores, pre purchase questions cluster into a short list:</p>
+      <ul>
+        <li>Will this fit me, my space, or my existing setup?</li>
+        <li>Which option should I choose between these two or three products?</li>
+        <li>What is it made of, and how do I care for it?</li>
+        <li>When will it arrive, and what does delivery cost?</li>
+        <li>What happens if it is wrong: returns, exchanges, warranty?</li>
+        <li>Is it in stock in my size, color, or variant?</li>
+      </ul>
+      <p>Notice that most of these are answerable from good product data. That is why the cheapest form of conversational commerce is not software at all: it is a product page that answers these questions in a visible question and answer section. Software earns its cost when the answer depends on the shopper's situation, which is where guided selling comes in. A quiz that asks about skin type, room size, or use case and then recommends one product does something a static page cannot, and for stores with wide catalogs or confusing options, it is often the highest value format of the three.</p>
+      <h2 id="can-a-small-store-afford-conversational-tools">Can a small store afford conversational tools?</h2>
+      <p>Yes, if it starts at the right scale. The realistic ladder for a small store looks like this:</p>
+      <ol>
+        <li><strong>Start free.</strong> Add a proper question and answer section to your best selling product pages and a clear contact route. This alone covers a large share of hesitation.</li>
+        <li><strong>Add a quiz where choice is genuinely hard.</strong> One guided selling flow for your most confusing category usually beats a sitewide chat deployment.</li>
+        <li><strong>Add AI chat once your product data is solid.</strong> Choose a tool that answers from your own product information, review its conversation logs weekly at first, and correct its source material when it stumbles.</li>
+        <li><strong>Keep a human reachable.</strong> Whatever you automate, a shopper must always be able to reach a person. The moment customers feel trapped with a bot, the feature costs more trust than it earns.</li>
+      </ol>
+      <p>Costs at the first three steps are modest: mainly your time, plus a small monthly app fee at step three. What you should not do is begin at step three with weak product data and no time to supervise it. An unsupervised assistant giving wrong answers is worse than no assistant at all.</p>
+      <h2 id="how-do-i-know-if-it-is-working">How do I know if it is working?</h2>
+      <p>Measure four things, in this order. First, the questions: read the conversation logs and count how many end with a real answer versus a dead end or a handoff. Second, deflection: whether the repetitive pre purchase questions in your inbox actually fall once the assistant is live. Third, assisted orders: how many orders involved a chat or a quiz recommendation shortly before checkout. Fourth, returns on those orders, because an assistant that talks people into the wrong product shows up there before anywhere else.</p>
+      <p>One warning about the obvious comparison. Shoppers who open a chat are already more engaged than shoppers who never do, so comparing their conversion rate against everyone else's will always flatter the chat, whether it helped or not. At small store volumes you may not be able to prove the effect either way, and that is fine: decide on the log quality, the deflection, and the return rate, and revisit the question when your traffic grows. A tool you cannot measure at all, though, is a tool to switch off.</p>
+      <h2 id="faqs">Frequently asked questions</h2>
+      <p><strong>What is conversational commerce?</strong>
+      Selling through dialogue instead of a static page: AI chat that answers product questions, guided selling quizzes that recommend a match, and smart chat with a human behind it. Its job is to help a shopper choose, before they buy.</p>
+      <p><strong>Should my product pages have a chat assistant?</strong>
+      If your products create hesitation, through sizing, compatibility, ingredients, or price differences, yes. If your support inbox repeats the same pre purchase questions weekly, that is your evidence. Simple, cheap, familiar products rarely need one.</p>
+      <p><strong>Are AI shopping assistants actually useful, or just hype?</strong>
+      Both exist. Keyword matching bots that parrot a few scripted answers frustrate shoppers and earn the skepticism. Assistants that understand natural questions and answer from accurate product data genuinely help shoppers decide. The difference is the data and supervision behind the tool, not the chat window itself.</p>
+      <p><strong>Do chatbots annoy customers?</strong>
+      The intrusive ones do: pop ups that open before the page is read, vague or wrong answers, and no route to a human are the complaints shoppers repeat most. A quiet assistant that answers a real question quickly and then gets out of the way is generally welcomed, especially outside business hours.</p>
+      <p><strong>Which questions should a chatbot answer, and which need a human?</strong>
+      Let it answer anything already written down on your store: sizing, materials, compatibility, shipping times and costs, and your returns policy, quoted accurately. Route refunds, damaged orders, payment disputes, and anything unusual to a person. If an answer is not written down anywhere, write it down before asking a bot to give it.</p>
+      <p><strong>Can a small store afford conversational tools?</strong>
+      Yes, by starting small: question and answer sections first, one quiz for the hardest category second, and AI chat only once product data is solid and someone can review its answers.</p>
+      <h2 id="add-conversation-where-it-genuinely-helps-buyers-decide">Add conversation where it genuinely helps buyers decide</h2>
+      <p>Conversational features work best as the final layer on a well built product page, not as a shortcut around one. If your store has a category where shoppers hesitate, a guided selling flow or a properly trained product assistant can turn that hesitation into confident purchases. Our custom development work includes guided selling quizzes and product page features built into your theme, and our free Shopify store audit will show you whether your product pages are ready for that layer or need their foundations fixed first: <a href="/services/shopify-development-services">Custom Development</a>, <a href="/services/shopify-store-audit">Free Shopify Store Audit</a>.</p>
+      `
+    },
+    {
+      id: "shopify-store-design-service",
+      title: "Shopify Store Design Services: What a Proper Store Build Actually Includes",
+      date: "December 21, 2026",
+      author: "Nawaz Ahmad",
+      category: "DESIGN",
+      readTime: "10 min read",
+      image: "/blog/shopify-store-design-service-cover.webp",
+      toc: [
+        { id: "what-does-a-shopify-store-design-service-include", title: "What does a Shopify store design service include?" },
+        { id: "what-does-a-store-design-service-not-include", title: "What does a store design service not include?" },
+        { id: "how-long-does-a-full-store-design-take", title: "How long does a full store design take?" },
+        { id: "should-i-hire-a-designer-locally-or-remotely", title: "Should I hire a designer locally or remotely?" },
+        { id: "what-do-i-need-ready-before-hiring-a-designer", title: "What do I need ready before hiring a designer?" },
+        { id: "how-much-input-do-i-get-during-the-build", title: "How much input do I get during the build?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "start-your-build-with-the-scope-clear-from-day-one", title: "Start your build with the scope clear from day one" }
+      ],
+      content: `
+      <p>A proper Shopify store design service includes far more than making a store look good. It covers the full build: discovery and planning, design of the homepage, collection and product pages, development of the theme, complete store setup from payments to policies, product and content loading, testing, launch support, and training so you can run the store yourself afterward. When a quote only mentions a theme and a logo, you are not looking at a full build; you are looking at the visible fraction of one.</p>
+      <p>This walkthrough goes stage by stage through a real build, stating plainly what you provide and what the studio delivers at each step. Whether you hire us, another shopify theme development company, or a local designer, this is the scope you should expect and the checklist you can hold any provider to.</p>
+      <h2 id="what-does-a-shopify-store-design-service-include">What does a Shopify store design service include?</h2>
+      <p>Here is a proper build in its five stages:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>What the studio delivers</th>
+            <th>What you provide</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1. Discovery</td><td>Questions about your products, customers, and goals; a written scope and fixed quote; wireframes for the key pages</td><td>Your product information, brand assets, examples of stores you like, honest answers about priorities</td></tr>
+          <tr><td>2. Design</td><td>Homepage, collection page, and product page designs aligned with your branding; revision rounds included in the scope</td><td>Feedback within agreed rounds, final logo and brand colors if not already set</td></tr>
+          <tr><td>3. Development</td><td>The design built as a working Shopify theme; sections you can edit yourself; apps selected and configured</td><td>Access to the store, decisions on any feature trade offs</td></tr>
+          <tr><td>4. Setup and content</td><td>Payments, shipping, taxes, domain, policies, and legal pages configured; products and collections loaded; navigation and search set up</td><td>Product data and photos, policy details, account access for payments and domain</td></tr>
+          <tr><td>5. Launch and training</td><td>Testing on real devices, speed and checkout checks, go live support, and a training session or recording so you can manage the store</td><td>Time to review the test store, a launch date, questions saved up for training</td></tr>
+        </tbody>
+      </table>
+      <p>Two things separate a professional service from a quick theme install. First, the setup stage. Payments, shipping zones, tax settings, and policy pages are unglamorous, and they are exactly where cheap builds cut corners, leaving owners to discover at their first sale that checkout or delivery was never properly configured. Second, editability. A well built theme gives you sections and settings you can change yourself in the theme editor, so updating a banner or a homepage block never requires paying a developer. If a design only works when its creator touches it, it is not finished.</p>
+      <p>Our own Full Store Design is published at a fixed $299 for stores that fit the standard scope above, which gives you a real anchor when comparing quotes. Stores needing custom features beyond that scope are quoted per project after discovery, and the stage structure stays the same.</p>
+      <h2 id="what-does-a-store-design-service-not-include">What does a store design service not include?</h2>
+      <p>Knowing the exclusions matters as much as knowing the scope, because most disappointment with design quotes comes from costs that were never in the build price to begin with:</p>
+      <ul>
+        <li><strong>Your Shopify subscription.</strong> The monthly plan fee is paid to Shopify directly, whichever designer you hire, and continues for as long as the store runs.</li>
+        <li><strong>Premium theme licenses and paid apps.</strong> If the design uses a paid theme, its license is a separate purchase, and app subscriptions are billed monthly by their makers. A store with eight apps can spend more on subscriptions in a year than the build cost, so ask for the expected monthly total before launch.</li>
+        <li><strong>Product photography and video.</strong> Design assumes usable images exist. New photography is a separate job, whether the studio arranges it or you do.</li>
+        <li><strong>Ongoing maintenance after launch.</strong> Updates, backups, small fixes, and app changes after handover are running costs, not build costs. Our own maintenance runs at $99 per month for stores that want it handled; plenty of owners do it themselves using the training from stage five.</li>
+        <li><strong>Marketing.</strong> Ads, email campaigns, and search optimization bring people to the store. A design service builds the store they arrive at.</li>
+      </ul>
+      <p>None of these are hidden charges when a quote is written properly; they are simply separate lines. Ask any provider to list them before you sign, and the comparison between quotes becomes honest.</p>
+      <h2 id="how-long-does-a-full-store-design-take">How long does a full store design take?</h2>
+      <p>For a standard store with products and content ready, a full build typically runs two to four weeks from discovery to launch. The design and development stages are rarely the bottleneck. The schedule is usually decided by content: product photos that need retaking, descriptions that do not exist yet, or feedback rounds that stretch because several people review at different speeds.</p>
+      <p>Custom features, large catalogs, and migrations from another platform extend the timeline, and a honest provider will say so at the scope stage rather than discovering it mid build. Beware the opposite promise as well. A complete store offered in two or three days is a theme installation with your logo, not a build; the stages in the table above cannot physically fit into it. If speed genuinely matters more than depth for a launch date, say so early, and a good studio will tell you which stages can be phased after launch rather than skipped silently.</p>
+      <h2 id="should-i-hire-a-designer-locally-or-remotely">Should I hire a designer locally or remotely?</h2>
+      <p>For most Shopify stores, remote is the practical choice, and the store's location matters far less than the provider's process. Shopify is a cloud platform; your designer never needs to visit your premises, and everything from the test store to training happens online. What you actually need is communication quality: clear written scope, regular progress you can see on a test store, and overlap in working hours for questions.</p>
+      <p>This is how we work with clients across the United States and Canada, including retailers who first find us through searches for the best shopify store design services for canadian retailers or a shopify store design services raleigh listing and assume they need someone in their own city. In practice, time zone overlap for a daily check in, plus a shared test store link you can open any time, gives you more visibility than a local designer who emails screenshots once a week. Hire locally if your business genuinely needs in person work, such as product photography direction on site. Otherwise, judge every candidate, near or far, on the same evidence: a written scope, real stores they have built that you can visit, and a process that includes the setup and launch stages, not just design.</p>
+      <h2 id="what-do-i-need-ready-before-hiring-a-designer">What do I need ready before hiring a designer?</h2>
+      <p>You do not need everything finished, but these items decide how smooth the build runs:</p>
+      <ul>
+        <li><strong>Your products.</strong> A list of what you will sell, with prices, and at least rough photos. Final photography can improve later; the build needs to know the catalog's shape.</li>
+        <li><strong>Your branding.</strong> A logo if you have one, colors and fonts you like, or honest examples of stores whose look you admire. "I will know it when I see it" is the most expensive sentence in design.</li>
+        <li><strong>Your content basics.</strong> An about page story, policy details, and answers to the questions your customers always ask. Descriptions can be written during the build, but the facts must come from you.</li>
+        <li><strong>Your accounts.</strong> Access to your Shopify store, your domain registrar, and your payment provider, shared securely when the build starts.</li>
+        <li><strong>Your priorities.</strong> If you could only get three things perfect, which three? A store built around a clear answer beats one built around a wish list.</li>
+      </ul>
+      <p>If some of this is missing, a good studio will tell you which gaps they can fill, such as writing descriptions or setting up policies from your details, and which only you can supply.</p>
+      <h2 id="how-much-input-do-i-get-during-the-build">How much input do I get during the build?</h2>
+      <p>As much as the process is designed to give you, which is why you should ask about it before signing. In our builds, input is structured rather than constant: you review wireframes before design begins, you review the design before development begins, and you review the finished test store before launch. Each stage includes agreed revision rounds, so feedback improves the store instead of restarting it.</p>
+      <p>This structure protects both sides. Approving each stage before the next begins means surprises surface while they are cheap to fix, and it means your input lands where it has the most effect: direction early, details in the middle, polish at the end. What does not work is silent weeks followed by a long change list at launch, or daily redesign requests mid development. If a provider cannot describe their review points, expect exactly that chaos.</p>
+      <h2 id="faqs">Frequently asked questions</h2>
+      <p><strong>What does a Shopify store design service include?</strong>
+      A full build: discovery and wireframes, design of the homepage, collection and product pages, theme development, complete store setup including payments, shipping, taxes and policies, product loading, testing, launch support, and training. A quote covering only a theme and a logo is not a full build.</p>
+      <p><strong>How much does a Shopify store design service cost?</strong>
+      Market prices vary enormously, from a few hundred dollars for a basic theme setup to five figures for a fully custom build, which is why scope matters more than the headline number. Our Full Store Design is a published fixed $299 for stores that fit the standard scope in this article, with custom feature work quoted per project after discovery. Your Shopify subscription, theme license, and app fees are separate in every case.</p>
+      <p><strong>How long does a full store design take?</strong>
+      Typically two to four weeks for a standard store with content ready. Content preparation and feedback speed decide the schedule more than design or development do. Custom features and migrations take longer and should be flagged at the scope stage.</p>
+      <p><strong>Should I build my Shopify store myself or hire a designer?</strong>
+      Building it yourself is reasonable if your store is simple, your time is genuinely free, and you are willing to learn the setup details, especially payments, shipping, and taxes, where mistakes surface at your first sale. Hire a designer when the store is your main sales channel, when you need custom features, or when weeks of your time cost more than the build. Many owners start themselves and hire help for the stages they get stuck on.</p>
+      <p><strong>What do I need ready before hiring a designer?</strong>
+      Your product list with prices and rough photos, your branding or clear examples of looks you like, basic content facts, account access, and your top three priorities. A good studio will tell you which gaps they can fill for you.</p>
+      <p><strong>How much input do I get during the build?</strong>
+      Structured input at each stage: wireframes, then design, then the test store, each with revision rounds. This gives your feedback the most effect at the lowest cost, and prevents launch day surprises.</p>
+      <h2 id="start-your-build-with-the-scope-clear-from-day-one">Start your build with the scope clear from day one</h2>
+      <p>The difference between a store build that goes well and one that drags is rarely talent; it is whether the scope, stages, and review points were clear before work began. Our Full Store Design service follows exactly the stages above at a published fixed price for standard scope stores, and it starts with a conversation about your products and priorities, not a sales pitch. If you already have a store and are unsure whether it needs a redesign or just targeted fixes, begin with our free Shopify store audit and decide from evidence: Full Store Design, <a href="/services/shopify-store-audit">Free Shopify Store Audit</a>.</p>
+      `
+    },
+
+    {
+      id: "shopify-sample-packs-full-size",
+      title: "Sample Packs That Sell the Full Size: A Shopify Playbook for Beauty, Food and Drink Brands",
+      date: "December 22, 2026",
+      author: "Nawaz Ahmad",
+      category: "CONVERSION",
+      readTime: "10 min read",
+      image: "/blog/shopify-sample-packs-full-size-cover.webp",
+      toc: [
+        { id: "do-sample-packs-actually-increase-sales", title: "Do sample packs actually increase sales?" },
+        { id: "should-samples-be-free-or-paid", title: "Should samples be free or paid?" },
+        { id: "how-should-i-price-sample-sizes", title: "How should I price sample sizes?" },
+        { id: "which-products-suit-a-sample-strategy", title: "Which products suit a sample strategy?" },
+        { id: "how-should-samples-appear-on-the-product-page", title: "How should samples appear on the product page?" },
+        { id: "how-do-i-set-samples-up-in-shopify", title: "How do I set samples up in Shopify?" },
+        { id: "how-do-i-get-sample-buyers-to-buy-the-full-size", title: "How do I get sample buyers to buy the full size?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "ready-to-build-a-sampling-funnel-that-sells-the-full-size", title: "Ready to build a sampling funnel that sells the full size?" }
+      ],
+      content: `
+      <p>Yes, sample packs can lift your store's sales, but only when they are built as a funnel rather than a cheap extra product. A sample pack that is priced sensibly, placed well on the product page, and followed by a planned email sequence turns curious visitors into full size buyers. A sample pack with no follow up is just a small, low margin order.</p>
+      <p>This playbook is written for beauty, food and drink brands, the three categories where sampling works best because the product has to be tasted, smelled or tried on skin before a customer commits to the full size. We will cover whether samples genuinely increase sales, how to price them, which products suit the strategy, how samples should appear on your product pages, and the follow up sequence that produces the second, bigger order.</p>
+      <h2 id=\"do-sample-packs-actually-increase-sales\">Do sample packs actually increase sales?</h2>
+      <p>They do when the product experience is the barrier to buying. A shopper who has never tried your coffee blend, your face oil or your hot sauce cannot judge it from photos and descriptions alone. A low cost sample removes that risk, and removing risk is what conversion is.</p>
+      <p>Samples raise your shopify conversion rates in two ways. First, they convert visitors who were never going to buy the full size on a first visit, so the sample order is genuinely new revenue rather than a discounted version of an order you would have had anyway. Second, sample buyers who like the product come back for the full size at full price, and they tend to buy with more confidence and fewer questions than a cold visitor.</p>
+      <p>There is a catch worth being honest about. Sample orders have thin margins once you add picking, packing and shipping. If you judge the sample pack on its own profit, it will usually look disappointing. Judge it instead on the full funnel: sample order, then full size purchase rate, then repeat purchase rate. A sample program where a healthy share of buyers return for the full size is profitable even if each sample order barely breaks even. A program with no return purchases is a cost, whatever the sample order volume looks like.</p>
+      <h2 id=\"should-samples-be-free-or-paid\">Should samples be free or paid?</h2>
+      <p>This is the most argued question in sampling, and the honest answer is that free and paid samples do different jobs.</p>
+      <p>Free samples work best as an extra inside an order a customer has already placed, introducing an existing buyer to another product in your range. What they do badly is recruit new customers: a promoted free offer attracts people who collect free products, and because the sample cost them nothing, many sit unopened, with no order record to follow up against.</p>
+      <p>Paid samples, even at a token price, behave differently. Paying something filters for genuine interest, creates a customer record you can follow up, and makes the sample far more likely to be used. That is why most structured programs charge for the pack, then return the value as credit toward the full size: the commitment of a purchase with the goodwill of a free trial.</p>
+      <h2 id=\"how-should-i-price-sample-sizes\">How should I price sample sizes?</h2>
+      <p>Three pricing approaches work, and the right one depends on your product costs and shipping.</p>
+      <p><strong>Cover your costs, roughly.</strong> Price the sample pack so that product, packaging and postage are close to covered. This keeps the program sustainable while it proves itself. Many beauty brands price a discovery set at a modest fixed price that feels small next to the full size range.</p>
+      <p><strong>Free sample, customer pays shipping.</strong> This works when your product cost per sample is genuinely low, such as sachets, mini vials or small food portions. Charging shipping filters out people who collect freebies with no buying intent, which keeps your sample to full size funnel honest.</p>
+      <p><strong>Sample price as credit toward the full size.</strong> This is the strongest mechanic of the three. The customer pays for the sample pack and receives a discount code for the same amount, redeemable against the full size. The sample feels low risk, the code creates a reason to return, and the full size order is rarely discounted beyond what the customer already paid. Set the code to expire in two to three weeks so the follow up has a natural deadline.</p>
+      <p>Whatever you choose, keep the sample price clearly below the psychological barrier for your category. Trial sizes should feel like an easy yes. If a sample costs close to a small full size product, shoppers will skip both.</p>
+      <h2 id=\"which-products-suit-a-sample-strategy\">Which products suit a sample strategy?</h2>
+      <p>Sampling works best when most of these are true:</p>
+      <ul>
+        <li>The product is experienced, not just used: taste, scent, texture or shade decides the purchase.</li>
+        <li>The full size price is high enough that shoppers hesitate before trying something new.</li>
+        <li>The product is consumable, so a happy sample buyer naturally needs more.</li>
+        <li>You have several variants, flavours or shades, and customers struggle to choose between them.</li>
+        <li>Your margins on the full size can absorb the sampling costs over time.</li>
+      </ul>
+      <p>Beauty brands use discovery sets to solve the shade and skin type problem. Food and drink brands use taster packs to solve the flavour choice problem and to introduce new blends. Both work because the sample answers the exact question blocking the full size purchase: will I like this?</p>
+      <p>Sampling is a poor fit for products that are identical in experience to competitors, for very low priced items where the sample costs nearly as much as the product, and for one off durable goods that nobody needs to trial.</p>
+      <h2 id=\"how-should-samples-appear-on-the-product-page\">How should samples appear on the product page?</h2>
+      <p>Sample pack merchandising decides whether the funnel works. A sample buried in a separate corner of your store collects dust. A sample offered at the moment of hesitation converts.</p>
+      <p>On the full size product page, add a clear sample option near the buy button: a variant, a linked sample product, or a short line such as \"New here? Try the sample size first\" with a link. The shopper who is not ready to commit should never have to leave the page to find the smaller option.</p>
+      <p>On the sample product page, design for the second purchase from the start:</p>
+      <ul>
+        <li>Show the full size product alongside the sample, with its price, so the upgrade path is visible before the sample even arrives.</li>
+        <li>State plainly that the sample price comes back as credit toward the full size, if you use that mechanic.</li>
+        <li>Set expectations on quantity: how many uses, cups or servings the sample provides.</li>
+        <li>Include the discount code in the parcel as well as by email, because the physical insert is there at the moment the customer finishes the sample.</li>
+      </ul>
+      <p>A dedicated samples collection page also helps, especially for gift buyers and for ads that lead with a low cost first order. Keep the collection small and curated rather than listing every product you sell.</p>
+      <h2 id=\"how-do-i-set-samples-up-in-shopify\">How do I set samples up in Shopify?</h2>
+      <p>There are three practical setups, and the right one depends on how many products you sample.</p>
+      <p><strong>As a variant on the full size product.</strong> The sample appears as a size option on the product page itself. This is the simplest setup and puts the offer where hesitation happens, but it mixes sample and full size orders in your reporting and can complicate inventory.</p>
+      <p><strong>As a separate sample product.</strong> The sample gets its own product page, its own inventory and its own place in a samples collection. Reporting stays clean, you can tag sample orders so the follow up flow only targets sample buyers, and the sample page can sell the full size upgrade.</p>
+      <p><strong>As a fixed discovery set.</strong> Several samples bundled as one product, sold as a single discovery or taster pack. This suits ranges where the choice itself is the barrier, and a bundle app can assemble the set from existing products.</p>
+      <p>Whichever setup you choose, set a quantity limit per customer. Without one, a credited sample can be reordered repeatedly by the same household, quietly turning your funnel into a discount channel.</p>
+      <h2 id=\"how-do-i-get-sample-buyers-to-buy-the-full-size\">How do I get sample buyers to buy the full size?</h2>
+      <p>The follow up sequence is where the money is made, and it is the part most stores skip. A simple three email flow covers it:</p>
+      <ol>
+        <li><strong>Delivery day email.</strong> Confirm the samples are on the way or have arrived, and give one useful tip for getting the most from them: brewing notes, application order, serving suggestion. This raises the chance the sample is actually tried.</li>
+        <li><strong>Trial email, a few days later.</strong> Ask how they found it, and remind them the credit code is waiting. Keep it short. This email exists to catch the moment the sample runs out.</li>
+        <li><strong>Expiry email, near the code deadline.</strong> A plain reminder that the credit expires soon, with a direct link to the full size product they sampled.</li>
+      </ol>
+      <p>Timing matters more than copy. The sequence should land while the product experience is fresh, which for most beauty and food samples means the full cycle completes within about three weeks of delivery.</p>
+      <p>Track two numbers to judge the program: the percentage of sample buyers who purchase a full size product, and the repeat purchase rate of those buyers afterwards. Compare your overall store conversion against the <a href=\"/blog/digital-product-conversion-rate-benchmark-shopify-store-ai-tools\">benchmark ranges</a> for your category, and remember that sample buyers who convert are usually worth more than an average first time buyer because they have already committed twice.</p>
+      <h2 id=\"faqs\">Frequently asked questions</h2>
+      <p><strong>Do sample packs actually increase sales?</strong>
+      Yes, for experience based products like beauty, food and drink. Samples remove the risk of trying something new, and a planned follow up turns sample buyers into full size customers. Without the follow up, most of the value is lost.</p>
+      <p><strong>Should samples be free or paid?</strong>
+      For recruiting new customers, paid usually works better: a small price filters out freebie collectors, creates an order you can follow up, and makes the sample more likely to be used. Free samples work best slipped into an existing order. Returning the sample price as credit toward the full size combines both effects.</p>
+      <p><strong>How should I price sample sizes?</strong>
+      Either price the pack to roughly cover product, packaging and shipping, charge shipping only on a free sample, or sell the sample with its full price returned as credit toward the full size. The credit option usually produces the strongest second orders.</p>
+      <p><strong>Should the sample be a variant or its own product on Shopify?</strong>
+      A variant on the full size product is simplest and puts the offer where hesitation happens. A separate sample product keeps inventory and reporting clean and lets you tag sample orders for follow up. Ranges where choosing is the problem often work best as a fixed discovery set.</p>
+      <p><strong>Can I limit how many samples one customer orders?</strong>
+      Yes, and you should. Set a quantity limit per customer on credited or discounted samples, through your discount or bundle setup or an app if needed. Without one, the same household can reorder cheap samples repeatedly.</p>
+      <p><strong>How do I get sample buyers to buy the full size?</strong>
+      Send a short email sequence timed to the trial: a delivery day tip, a check in a few days later, and a reminder before their credit code expires. Include the code in the parcel too.</p>
+      <h2 id=\"ready-to-build-a-sampling-funnel-that-sells-the-full-size\">Ready to build a sampling funnel that sells the full size?</h2>
+      <p>A sample program touches product page design, variant setup, discount codes and email flows, and it works best when those pieces are designed together rather than bolted on one at a time. We build <a href=\"/blog/high-converting-product-pages\">product pages</a> and <a href=\"/blog/shopify-store-design-service\">store layouts</a> for brands that sell on experience, including sample to full size funnels for beauty, food and drink stores. Start with our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a> and we will look at how your product pages handle new customers today, then show you where a sampling funnel would fit.</p>
+      `
+    },
+    {
+      id: "psd-to-shopify-conversion",
+      title: "PSD to Shopify: Turning a Finished Design Into a Working Store",
+      date: "December 23, 2026",
+      author: "Nawaz Ahmad",
+      category: "DEVELOPMENT",
+      readTime: "10 min read",
+      image: "/blog/psd-to-shopify-conversion-cover.webp",
+      toc: [
+        { id: "what-is-psd-to-shopify-conversion", title: "What is PSD to Shopify conversion?" },
+        { id: "i-already-have-a-design-can-a-developer-build-it-exactly", title: "I already have a design, can a developer build it exactly?" },
+        { id: "what-files-does-a-developer-need-from-my-designer", title: "What files does a developer need from my designer?" },
+        { id: "how-long-does-a-design-to-shopify-build-take", title: "How long does a design to Shopify build take?" },
+        { id: "how-much-does-a-psd-to-shopify-conversion-cost", title: "How much does a PSD to Shopify conversion cost?" },
+        { id: "what-usually-gets-lost-between-design-and-code", title: "What usually gets lost between design and code?" },
+        { id: "what-should-i-check-before-i-accept-the-finished-build", title: "What should I check before I accept the finished build?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "have-a-finished-design-and-need-it-built-properly", title: "Have a finished design and need it built properly?" }
+      ],
+      content: `
+      <p>PSD to Shopify conversion means taking a finished visual design, supplied as Photoshop files or, far more commonly today, a Figma design, and rebuilding it as a working Shopify theme with real sections, settings and checkout. The design does not convert automatically. A developer rebuilds each screen in Shopify's Liquid templating language so the store looks like the design and behaves like a store.</p>
+      <p>This route suits brand owners and agencies who already have a designer they trust and need development only. Below we explain what the service includes, whether a developer can build your design exactly, the files a proper handoff needs, realistic timelines, and the places where designs most often lose something on the way into code.</p>
+      <h2 id=\"what-is-psd-to-shopify-conversion\">What is PSD to Shopify conversion?</h2>
+      <p>The name comes from the Photoshop era, when designs arrived as layered PSD files. The workflow is the same today even though the files have changed: most handoffs we receive are Figma files, with XD and Sketch appearing occasionally and true PSDs now rare.</p>
+      <p>A conversion project covers:</p>
+      <ul>
+        <li>Building a custom Shopify theme, or a heavily customized base theme, that matches the approved designs.</li>
+        <li>Splitting the design into reusable sections and blocks, so pages can be rearranged in the theme editor instead of being fixed in code.</li>
+        <li>Wiring up the functional parts the design implies: navigation, search, filters, cart drawer, product variants, forms and checkout branding.</li>
+        <li>Testing the build across screen sizes and browsers, then launching it on the live store.</li>
+      </ul>
+      <p>What it does not include, unless agreed separately, is the design itself, product uploads, app configuration beyond basic setup, and copywriting. The cleaner the scope line, the smoother the project. A good <a href=\"/blog/shopify-theme-development\">shopify theme development</a> company will state in the quote exactly which templates are included: homepage, product, collection, cart, and any custom landing pages shown in the design.</p>
+      <h2 id=\"i-already-have-a-design-can-a-developer-build-it-exactly\">I already have a design, can a developer build it exactly?</h2>
+      <p>Very close, with two honest qualifications.</p>
+      <p>First, web technology has real constraints. Hover effects that work on desktop have no equivalent on touch screens. Unusual overlapping layouts may need adjustment at tablet widths. Fonts render slightly differently across operating systems. A developer should flag these during the build, not quietly change them, and most have a near identical solution.</p>
+      <p>Second, \"exactly\" should never mean a frozen copy of the design. If every element is hard coded to match the mockup pixel for pixel, the store owner cannot change a banner, a heading or a section order without paying for code changes. The professional approach is a section based build: the design is reproduced faithfully, but headings, images, buttons and section order are editable in the Shopify theme editor. Ask any developer one question before hiring: \"After launch, what can I change myself in the editor?\" The answer tells you whether you are buying a store or a screenshot.</p>
+      <p>Be cautious of pixel perfect promises with no discussion of responsiveness or editability. Pixel accuracy on one desktop screenshot is easy. A store that holds together on phones, where most traffic arrives, is the actual job.</p>
+      <h2 id=\"what-files-does-a-developer-need-from-my-designer\">What files does a developer need from my designer?</h2>
+      <p>A complete handoff prevents most delays. Use this developer handoff checklist:</p>
+      <ul>
+        <li><strong>The design file itself</strong>, shared with edit or at least inspect access: Figma link, or layered PSD, XD or Sketch files. Flattened images and PDF exports are not enough to build from accurately.</li>
+        <li><strong>Mobile designs</strong>, not just desktop. If the designer only produced desktop screens, expect the developer to interpret the mobile layout, and expect revisions. Mobile design files are the single most valuable addition to a handoff.</li>
+        <li><strong>Brand assets</strong>: logo files in vector format, the exact font files or font names with licences, and the colour palette values.</li>
+        <li><strong>Images at full size</strong>, uncompressed originals where possible, rather than images cropped inside the design file.</li>
+        <li><strong>Notes on behaviour</strong>: what the menu does, how filters should work, what the cart looks like when empty, form success and error states. States that are not designed get improvised.</li>
+        <li><strong>A list of pages and templates</strong> the design covers, so both sides agree on scope.</li>
+      </ul>
+      <p>If your designer has worked on ecommerce before, most of this is standard practice for them. If not, a short call between designer and developer before the build starts is cheaper than corrections after it.</p>
+      <h2 id=\"how-long-does-a-design-to-shopify-build-take\">How long does a design to Shopify build take?</h2>
+      <p>For a typical store design covering the homepage, product and collection templates, cart and a few content pages, a careful build usually runs in the range of two to four weeks. The variables that stretch it are the number of unique templates, custom features such as product builders or quizzes, app integrations, and how quickly feedback comes back at review rounds.</p>
+      <p>Rushed conversions exist, but speed usually costs editability: hard coded sections are faster to produce than flexible ones. If a timeline sounds dramatically shorter than others you have heard, ask what is being skipped.</p>
+      <p>Cost follows the same logic. A design to code build is one part of the total <a href=\"/blog/shopify-store-development-cost\">shopify store development cost</a>, alongside design, setup and content. When comparing quotes for a psd to shopify conversion, check that each covers the same templates and the same level of theme editor flexibility, because headline prices often hide very different scope.</p>
+      <h2 id=\"how-much-does-a-psd-to-shopify-conversion-cost\">How much does a PSD to Shopify conversion cost?</h2>
+      <p>There is no standard price, because the design decides the work. Quotes for what sounds like the same job can differ several times over, and the difference is almost always scope rather than greed. The drivers that move a quote:</p>
+      <ul>
+        <li><strong>Number of unique templates.</strong> A homepage and product page is one project. Adding collection, cart, search, blog, account pages and custom landing pages makes a larger one. Screens that share one layout count once; unique layouts are what you pay for.</li>
+        <li><strong>How the build is structured.</strong> Editable sections with settings take longer to build than hard coded pages, and they are worth it. A suspiciously cheap quote often means the flexibility has been skipped, and you will pay for every change later instead.</li>
+        <li><strong>Custom functionality.</strong> Product builders, quizzes, unusual filtering, subscription or preorder behaviour and app integrations each add build and testing time.</li>
+        <li><strong>What the handoff is missing.</strong> A design with no mobile screens means the developer designs the mobile layout as they build, which is slower and involves more revision rounds.</li>
+      </ul>
+      <p>To compare quotes fairly, give every developer the same template list and ask each to state what will be editable in the theme editor afterwards. The quote that includes flexible sections is usually better value than a cheaper one that freezes the design in place. Conversion projects are normally quoted per template list, so the scope is visible before any money moves.</p>
+      <h2 id=\"what-usually-gets-lost-between-design-and-code\">What usually gets lost between design and code?</h2>
+      <p>Knowing the common failure points lets you check for them at review:</p>
+      <ul>
+        <li><strong>Spacing and typography drift.</strong> Small differences in line height, letter spacing and section padding accumulate until the build feels subtly off. A design quality check pass, comparing screens side by side, catches this.</li>
+        <li><strong>Mobile behaviour.</strong> Desktop designs squeezed down by default settings rather than designed for small screens. This is where most conversions disappoint, and why mobile design files matter.</li>
+        <li><strong>Interactive states.</strong> Hover styles, open menu states, error messages, empty cart and sold out states are rarely all designed. Each undesigned state is a small improvisation.</li>
+        <li><strong>Content reality.</strong> Designs use short, tidy placeholder text. Real product names are long, real descriptions vary, and real images are not all the same shape. A robust build uses settings and flexible sections that absorb real content without breaking the layout.</li>
+        <li><strong>Speed.</strong> Heavy design effects, large background videos and multiple custom fonts can slow the store. A good developer raises the performance cost of a design element before building it, not after launch.</li>
+      </ul>
+      <p>None of these are reasons to avoid the design first route. They are reasons to choose a developer who talks about them openly, and to review the staging store on your phone, not only on a desktop screen.</p>
+      <h2 id=\"what-should-i-check-before-i-accept-the-finished-build\">What should I check before I accept the finished build?</h2>
+      <p>Run this acceptance pass on the staging theme before final payment or launch:</p>
+      <ol>
+        <li><strong>Edit something yourself.</strong> Change a homepage heading, swap a banner image and reorder two sections in the theme editor. If you need help with any of these, the build is not finished.</li>
+        <li><strong>Shop it on your phone.</strong> Complete a full purchase with a test order, including variant selection, the cart drawer, discount code entry and checkout. Most of your customers will only ever see this version of the store.</li>
+        <li><strong>Test the awkward states.</strong> Empty cart, sold out product, a search with no results, a form submitted with errors, and a very long product title. These are the states designs rarely show and customers regularly meet.</li>
+        <li><strong>Check speed on a real product page</strong>, not just the homepage, with your apps installed. A theme that was fast before apps went in can slow down once reviews, chat and tracking are added.</li>
+        <li><strong>Confirm what is backed up.</strong> Ask for the theme files or version control access, plus a short note of any custom code and where it lives. If the relationship ends, you should still be able to hand the store to another developer.</li>
+      </ol>
+      <p>A developer who expects these checks will welcome them. Resistance to a staging review is information in itself.</p>
+      <h2 id=\"faqs\">Frequently asked questions</h2>
+      <p><strong>What is PSD to Shopify conversion?</strong>
+      It is the process of rebuilding a finished design, supplied as PSD or more often Figma files, into a working Shopify theme using Liquid code, with editable sections, real store functions and checkout included.</p>
+      <p><strong>How much does a PSD to Shopify conversion cost?</strong>
+      It depends mainly on how many unique templates the design covers, how much custom functionality is involved, and whether the build uses flexible sections or hard coded pages. Give every developer the same template list and ask what will be editable afterwards, because headline prices often hide very different scope.</p>
+      <p><strong>I already have a design, can a developer build it exactly?</strong>
+      Almost exactly. Minor adjustments are needed for touch screens and responsive layouts, and the build should stay editable in the theme editor rather than being hard coded to match one screenshot.</p>
+      <p><strong>What files does a developer need from my designer?</strong>
+      The design file with inspect access, mobile designs, vector logos, fonts and colours, full size images, notes on interactive behaviour, and an agreed list of templates in scope.</p>
+      <p><strong>How long does a design to Shopify build take?</strong>
+      Typically two to four weeks for a standard store design, depending on the number of templates, custom features, integrations and feedback speed.</p>
+      <p><strong>Will I be able to edit the store myself after the build?</strong>
+      You should be able to. A proper conversion is built from sections and blocks with settings, so headings, images, buttons and section order can be changed in the Shopify theme editor without code. Ask the question before hiring: after launch, what can I change myself?</p>
+      <h2 id=\"have-a-finished-design-and-need-it-built-properly\">Have a finished design and need it built properly?</h2>
+      <p>We take Figma, XD, Sketch and PSD designs and turn them into fast, editable <a href=\"/blog/shopify-store-design-service\">Shopify themes</a>, built section by section so you can run the store yourself after launch. If you already have a store and want an honest view of how your current theme compares to your design ambitions, start with our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a>. If the design is ready and you want a build quote with the scope spelled out, talk to us about <a href=\"/services/shopify-development-services\">custom development</a>.</p>
+      `
+    },
+    {
+      id: "shopify-store-redesign",
+      title: "Refresh, New Theme, or Full Rebuild? Deciding How Far Your Redesign Should Go",
+      date: "December 24, 2026",
+      author: "Nawaz Ahmad",
+      category: "DESIGN",
+      readTime: "10 min read",
+      image: "/blog/shopify-store-redesign-cover.webp",
+      toc: [
+        { id: "should-i-refresh-my-theme-or-rebuild-my-whole-store", title: "Should I refresh my theme or rebuild my whole store?" },
+        { id: "how-long-does-a-shopify-redesign-take", title: "How long does a Shopify redesign take?" },
+        { id: "how-much-does-a-shopify-redesign-cost", title: "How much does a Shopify redesign cost?" },
+        { id: "will-a-redesign-hurt-my-search-rankings", title: "Will a redesign hurt my search rankings?" },
+        { id: "what-does-a-redesign-agency-need-from-me", title: "What does a redesign agency need from me?" },
+        { id: "what-happens-to-my-products-and-data-during-a-redesign", title: "What happens to my products and data during a redesign?" },
+        { id: "how-do-i-test-a-redesign-before-it-goes-live", title: "How do I test a redesign before it goes live?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "not-sure-which-level-of-redesign-your-store-actually-needs", title: "Not sure which level of redesign your store actually needs?" }
+      ],
+      content: `
+      <p>There are three levels of Shopify store redesign: a refresh of your current theme, a move to a new theme rebuilt around your brand, or a full custom rebuild. The right choice depends on what is actually wrong with your store. Most stores need less than they fear: if your theme is modern and the problems are visual and structural, a refresh fixes them at a fraction of rebuild cost. A rebuild earns its money only when the theme itself is the problem.</p>
+      <p>You already know the <a href=\"/blog/shopify-redesign-signs-2026\">signs that a redesign is due</a>: falling conversion, a store that looks dated next to competitors, mobile complaints, a theme you dread updating. This guide covers the next question, which is how far to go. We compare the three routes on scope, cost drivers, risk and timeline, then cover how to protect your rankings and how to test the new design before it goes live.</p>
+      <h2 id=\"should-i-refresh-my-theme-or-rebuild-my-whole-store\">Should I refresh my theme or rebuild my whole store?</h2>
+      <p>Use this honest split.</p>
+      <p><strong>Choose a refresh when</strong> your theme is a current Shopify theme (Dawn or another actively maintained theme), your store loads acceptably, and your complaints are about look and layout: colours, typography, section order, product page structure, missing trust content. A refresh means updating the theme to its latest version, restyling it properly, restructuring the homepage and product pages section by section, and fixing the conversion basics. It keeps your apps, your data and your URLs exactly where they are.</p>
+      <p><strong>Choose a new theme when</strong> your current theme is old, unsupported, heavily patched with custom code nobody understands, or missing features your store now needs, such as proper filtering, quick view or modern section support. You pick a strong base, <a href=\"/blog/free-shopify-themes\">free shopify themes</a> like the <a href=\"/blog/shopify-dawn-theme\">shopify dawn theme</a> are a legitimate starting point, and the new theme is styled and structured around your brand. Your products, customers and orders stay untouched; only the presentation layer changes.</p>
+      <p><strong>Choose a full rebuild when</strong> the store's problems are structural: a catalog that has outgrown its navigation, a brand repositioning, a move onto Shopify from another setup at the same time, or custom functionality that no theme can support cleanly. A rebuild is a design and development project, with discovery, wireframes and a custom theme at the end of it.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Route</th>
+            <th>Best for</th>
+            <th>Typical scope</th>
+            <th>Risk level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Refresh</td><td>Modern theme, tired look</td><td>Restyle, restructure key pages, fix conversion basics</td><td>Low</td></tr>
+          <tr><td>New theme</td><td>Old or limiting theme</td><td>New base theme, branded setup, content moved over</td><td>Medium</td></tr>
+          <tr><td>Full rebuild</td><td>Structural problems, rebrand</td><td>Custom design and theme, new architecture</td><td>Higher, managed with staging</td></tr>
+        </tbody>
+      </table>
+      <p>A useful test: write down your five biggest store complaints. If at least four of them are about appearance, layout or content, start with a refresh. If most are about things the theme cannot do, the theme has to change.</p>
+      <h2 id=\"how-long-does-a-shopify-redesign-take\">How long does a Shopify redesign take?</h2>
+      <p>A refresh is usually a matter of days to a couple of weeks, depending on how many templates need restructuring. A new theme setup with branding, page rebuilding and app reconfiguration typically runs two to four weeks. A full custom rebuild follows a design process first, so allow several weeks for design and development together, plus time for your feedback at each stage.</p>
+      <p>The hidden timeline factor is content. New photography, rewritten product descriptions and updated page copy almost always take longer than the technical work. Start content early, whichever route you choose. If you are working with a shopify store redesign agency, ask for the full schedule including your review rounds, not just the build time, so the launch date you plan around is real.</p>
+      <h2 id=\"how-much-does-a-shopify-redesign-cost\">How much does a Shopify redesign cost?</h2>
+      <p>Cost follows the route. A refresh is mostly skilled time spent restyling and restructuring what you already have, so it is the cheapest of the three. A new theme adds the theme licence if you choose a paid theme, plus the setup, styling and app reconfiguration work. A full rebuild is a design and development project and costs accordingly, with the final figure driven by the number of custom templates and features rather than by the size of your catalog.</p>
+      <p>Two costs owners forget to budget for. The first is content production, since new photography and rewritten copy are often needed to make a new design look finished rather than like the old store in a new frame. The second works in your favour: a redesign is the natural moment for an app audit, and removing paid apps the store no longer uses can reduce monthly costs enough to offset part of the project.</p>
+      <p>For a reference point, our own published Full Store Design package is $299 for a complete designed store build, and redesign work is quoted after the free audit shows which of the three routes your store actually needs. Whatever quotes you compare, check they cover the same route and the same templates: a refresh quote and a rebuild quote are not prices for the same job.</p>
+      <h2 id=\"will-a-redesign-hurt-my-search-rankings\">Will a redesign hurt my search rankings?</h2>
+      <p>It can, but it does not have to. Rankings are hurt by redesigns when URLs change without redirects, when content is cut, or when the new site goes live with technical problems. They are protected when the redesign scope respects a few rules:</p>
+      <ul>
+        <li>Keep product, collection and page URLs the same wherever possible. Shopify handles are part of your rankings.</li>
+        <li>Where a URL must change, set up a redirect from the old address to the new one before launch.</li>
+        <li>Do not delete ranking content in the name of a cleaner design. Product descriptions and collection text carry search value.</li>
+        <li>Keep page titles and headings broadly consistent on key pages during the move.</li>
+        <li>Test the staging store for broken links, missing images and blocked pages before going live.</li>
+      </ul>
+      <p>A refresh carries almost no ranking risk because nothing structural changes. A new theme carries a small, manageable risk if URLs and content are preserved. A rebuild carries the most risk and deserves the most careful launch checklist. In all three cases, watch your search performance weekly for the first month after launch so any dip is caught while it is still easy to fix.</p>
+      <h2 id=\"what-does-a-redesign-agency-need-from-me\">What does a redesign agency need from me?</h2>
+      <p>Whichever route you take, the project moves faster when you provide:</p>
+      <ul>
+        <li>Access to your Shopify store, with the permissions needed for themes and settings.</li>
+        <li>Your brand assets: logo files, fonts, colours, and any brand guidelines.</li>
+        <li>Your complaint list and your goals, in plain words. \"Checkout feels clunky on mobile\" is more useful than \"make it modern\".</li>
+        <li>Examples of stores you like, with a note on what you like about each.</li>
+        <li>Product and content updates you already know are coming, so the design accommodates them.</li>
+        <li>One decision maker who can approve stages. Design by committee is the most common cause of redesign delays.</li>
+      </ul>
+      <p>If you are hiring a <a href=\"/blog/shopify-store-design-service\">shopify store design service</a> for the rebuild route, you should also expect discovery questions back: about your customers, your best sellers and your operations. An agency that asks nothing is designing blind.</p>
+      <h2 id=\"what-happens-to-my-products-and-data-during-a-redesign\">What happens to my products and data during a redesign?</h2>
+      <p>Less than most owners fear. A Shopify theme is a presentation layer: your products, collections, customers, orders, discount codes and gift cards live in the store itself, not inside the theme. Changing or rebuilding a theme does not delete or move any of them, and your live store keeps trading on the current theme while the new one is prepared in the background.</p>
+      <p>What does need care is the layer that lives inside the theme: homepage sections and their settings, custom templates assigned to specific products or pages, metafield displays, and any wording that was typed into theme settings rather than stored on a product or page. That material has to be rebuilt or carried into the new theme deliberately, which is why the preparation list above asks about content changes you already know are coming. App features that inject into the theme, such as review stars, wishlist buttons and loyalty widgets, also need reconnecting and checking in the new design, because each theme places them differently.</p>
+      <p>The safe habit is a content inventory before the switch: list the pages, templates and theme based content that exist today, then confirm each one has a home in the new design before anything goes live.</p>
+      <h2 id=\"how-do-i-test-a-redesign-before-it-goes-live\">How do I test a redesign before it goes live?</h2>
+      <p>Never redesign directly on your live theme. The safe pattern is:</p>
+      <ol>
+        <li><strong>Build on a duplicate or unpublished theme.</strong> Shopify lets you prepare a complete new theme while the current one keeps selling.</li>
+        <li><strong>Review on real devices.</strong> Check the staging store on your phone first, then a tablet and desktop. Most of your customers will meet the new design on mobile.</li>
+        <li><strong>Run the buying journey end to end.</strong> Browse a collection, filter, open a product, add to cart, and complete a test checkout. Check discount codes and any subscription or preorder flows you rely on.</li>
+        <li><strong>Check the details.</strong> Search results, account pages, email templates that link back to the store, and any app features such as reviews, wishlists and loyalty widgets.</li>
+        <li><strong>Launch at a quiet time</strong> and keep the old theme published in your theme library, so you can roll back in minutes if something unexpected appears.</li>
+      </ol>
+      <p>After launch, compare conversion and revenue per session against the same days before the change, allowing for normal weekly patterns. Give a refresh or new theme a few weeks of data before judging it, unless something is plainly broken.</p>
+      <h2 id=\"faqs\">Frequently asked questions</h2>
+      <p><strong>Should I refresh my theme or rebuild my whole store?</strong>
+      Refresh when your theme is current and the problems are visual or structural. Move to a new theme when the theme is old or limiting. Rebuild only when the problems are structural, such as navigation that no longer fits the catalog or a full rebrand.</p>
+      <p><strong>How much does a Shopify redesign cost?</strong>
+      A refresh costs the least because it restyles what you have. A new theme adds a possible theme licence plus setup and app reconfiguration. A full rebuild is priced as a design and development project, driven by custom templates and features.</p>
+      <p><strong>How long does a Shopify redesign take?</strong>
+      A refresh takes days to a couple of weeks, a new theme setup usually two to four weeks, and a full custom rebuild several weeks including design. Content preparation is often the slowest part.</p>
+      <p><strong>Will a redesign hurt my search rankings?</strong>
+      Not if URLs stay the same or are redirected, ranking content is preserved, and the new theme is tested before launch. Most ranking damage from redesigns comes from changed URLs and deleted content, both avoidable.</p>
+      <p><strong>Will I lose my products, orders or content when I change themes?</strong>
+      No. Products, collections, customers, orders and discount codes live in your store, not in the theme, and they stay untouched. What needs deliberate carrying over is theme based content: section settings, custom templates and app displays such as review stars.</p>
+      <p><strong>Can my store stay open while the redesign is built?</strong>
+      Yes. The new design is built on an unpublished theme while the current theme keeps selling, and it only goes live when you publish it. Keep the old theme in your library afterwards so you can roll back in minutes.</p>
+      <h2 id=\"not-sure-which-level-of-redesign-your-store-actually-needs\">Not sure which level of redesign your store actually needs?</h2>
+      <p>That decision is exactly what an audit is for. Our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a> looks at your theme, your product pages and your buying journey, and tells you honestly whether a refresh will do the job or whether the theme itself is holding you back. If a bigger change is right, our redesign services cover everything from a structured refresh to a full custom rebuild, staged and tested before anything touches your live store.</p>
+      `
+    },
+    {
+      id: "import-woocommerce-products-to-shopify",
+      title: "Importing WooCommerce Products Into Shopify Without Breaking Images, Variants or URLs",
+      date: "December 25, 2026",
+      author: "Nawaz Ahmad",
+      category: "MIGRATION",
+      readTime: "10 min read",
+      image: "/blog/import-woocommerce-products-to-shopify-cover.webp",
+      toc: [
+        { id: "can-i-import-my-woocommerce-products-into-shopify-automatically", title: "Can I import my WooCommerce products into Shopify automatically?" },
+        { id: "what-product-data-does-not-transfer-cleanly", title: "What product data does not transfer cleanly?" },
+        { id: "do-product-images-move-with-the-import", title: "Do product images move with the import?" },
+        { id: "why-do-product-images-fail-to-import-and-how-do-i-fix-it", title: "Why do product images fail to import, and how do I fix it?" },
+        { id: "what-happens-to-my-page-builder-content-and-shortcodes", title: "What happens to my page builder content and shortcodes?" },
+        { id: "how-do-i-handle-variants-during-an-import", title: "How do I handle variants during an import?" },
+        { id: "should-i-clean-my-catalog-before-moving", title: "Should I clean my catalog before moving?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "want-the-import-done-checked-and-launched-without-the-surprises", title: "Want the import done, checked and launched without the surprises?" }
+      ],
+      content: `
+      <p>Yes, you can move your WooCommerce products into Shopify largely automatically, using a product CSV import, a migration app, or a managed migration service. What you cannot do safely is export everything and import it blind. The stores that lose images, scramble variants and break their URLs are the ones that skipped the preparation: cleaning the catalog first, mapping fields deliberately, and testing the import with a handful of products before the full run.</p>
+      <p>This guide covers the product import on its own, in data level detail: what transfers cleanly, what does not, how images and variants actually behave, and the order of work that keeps your catalog and your search rankings intact. If you are moving the whole store rather than just the products, the same preparation applies inside the <a href=\"/blog/wordpress-to-shopify-migration\">wider migration</a>.</p>
+      <h2 id=\"can-i-import-my-woocommerce-products-into-shopify-automatically\">Can I import my WooCommerce products into Shopify automatically?</h2>
+      <p>Mostly, yes. You have three routes, and they differ in effort and control:</p>
+      <ul>
+        <li><strong>CSV import.</strong> WooCommerce can export products to a CSV file, and Shopify imports products from CSV. The catch is that the two platforms use different column structures, so the WooCommerce export must be reshaped into Shopify's format, with fields mapped one by one. This route is free and gives you full control, and it is the most work.</li>
+        <li><strong>Migration apps.</strong> Apps built for platform moves connect to your WooCommerce store and transfer products, and often customers and orders, with the field mapping handled for you. They save hours on large catalogs and are the practical choice for most stores with more than a few hundred products.</li>
+        <li><strong>Managed migration.</strong> A <a href=\"/services/shopify-migration-services\">woocommerce to shopify migration services</a> provider runs the import for you, including the cleanup, test batches and checks below. This is the route stores choose when the catalog is large, messy or revenue critical.</li>
+      </ul>
+      <p>Whichever route you use, the workflow is the same: clean the data in WooCommerce, export, map the fields to Shopify's structure, import a small test batch as draft products, check everything, then run the full import and build your redirect list.</p>
+      <h2 id=\"what-product-data-does-not-transfer-cleanly\">What product data does not transfer cleanly?</h2>
+      <p>Plan for these known friction points:</p>
+      <ul>
+        <li><strong>Product types.</strong> WooCommerce grouped products and external or affiliate products have no direct Shopify equivalent. They need a decision: rebuild as bundles, as standard products with links, or leave them behind.</li>
+        <li><strong>Custom fields and plugin data.</strong> Anything stored by WooCommerce plugins, such as extra product tabs, custom option fields or plugin specific pricing rules, lives outside the standard product export. Some of it can be carried into Shopify metafields, but only if you plan the mapping in advance.</li>
+        <li><strong>Downloadable product files.</strong> Digital download links and file permissions do not transfer as working downloads. The products can move, but the delivery setup must be rebuilt in a Shopify digital downloads app.</li>
+        <li><strong>Reviews.</strong> Product reviews are not part of a standard product import. They can often be exported separately and imported into a Shopify review app, but treat that as its own small project.</li>
+        <li><strong>Password protected and draft content</strong> behaves inconsistently between platforms. Audit what is in your catalog before assuming everything visible in WooCommerce admin should exist in Shopify.</li>
+      </ul>
+      <p>None of this blocks a migration. It means the honest scope of \"import my products\" includes decisions about these items, and it is far better to make them before the import than to discover them after launch.</p>
+      <h2 id=\"do-product-images-move-with-the-import\">Do product images move with the import?</h2>
+      <p>Yes, with conditions. In a CSV based import, Shopify reads image URLs from the file and copies the images from your WooCommerce site, so your WordPress site must stay online and publicly accessible until the import is fully complete. If images are behind a maintenance mode page, a password, or a server that blocks the requests, the products arrive without pictures.</p>
+      <p>Image details worth checking after the test batch:</p>
+      <ul>
+        <li>The main image and gallery order are correct on variable products, not just simple ones.</li>
+        <li>Alt text has survived. It often does not, and re-adding it later across a large catalog is slow work.</li>
+        <li>Image file names and URLs will change on Shopify. That is normal and unavoidable, and it is one reason the redirect work below matters for your image search traffic as well as your pages.</li>
+        <li>Very large original images slow the new store. A migration is a good moment to compress oversized files rather than faithfully copying the problem.</li>
+      </ul>
+      <p>Migration apps handle images the same way in principle, pulling from the live source store. The rule stands either way: do not take the WooCommerce site offline, change its domain, or let its hosting lapse until the Shopify store is launched and checked.</p>
+      <h2 id=\"why-do-product-images-fail-to-import-and-how-do-i-fix-it\">Why do product images fail to import, and how do I fix it?</h2>
+      <p>Missing images are the single most common complaint in WooCommerce to Shopify imports, and the causes are mundane:</p>
+      <ul>
+        <li><strong>The source site blocked the fetch.</strong> Maintenance mode, a password protected staging copy, hotlink protection or a firewall rule can all stop Shopify downloading the files, even though they display perfectly in your own browser.</li>
+        <li><strong>The CSV was re-sorted.</strong> In Shopify's format, an image row belongs to the product row directly above it with the same handle. Sorting the file in a spreadsheet to tidy it up can detach images from their products or attach them to the wrong ones. Never sort an import file; if you need to reorganize it, work on a copy and keep each product and its image rows together.</li>
+        <li><strong>The URLs are not direct or not public.</strong> Image links that redirect, sit behind a login, or point to a development domain will fail. Each URL needs to open the image itself in a private browser window.</li>
+        <li><strong>The files are oversized.</strong> Very large images can fail or be rejected outright. Compressing the worst offenders before import avoids a second pass later.</li>
+      </ul>
+      <p>The fix follows from the cause: run the test batch, open the failures, and work out which of the four applies before touching the bulk file. Fixing image problems on five test products takes minutes. Fixing them on five thousand imported products takes days.</p>
+      <h2 id=\"what-happens-to-my-page-builder-content-and-shortcodes\">What happens to my page builder content and shortcodes?</h2>
+      <p>WooCommerce descriptions often contain more than text. Stores built with page builders and tab plugins store layout instructions as shortcodes, small bracketed codes inside the description. Shopify does not understand them. In a CSV import they arrive as literal text, so a product page can end up showing raw bracketed code where tabs, accordions or galleries used to be.</p>
+      <p>Before importing, search your export file for opening brackets. Products whose descriptions contain shortcodes need a decision: strip the codes and keep clean text, rebuild the layout using metafields and a tab or accordion section in the new theme, or accept a simpler description. The same applies to size charts and specification tables built by plugins.</p>
+      <p>Plain HTML survives much better. Headings, paragraphs, lists and tables written as real HTML in the description generally import intact, though their styling will follow the new theme rather than your old one. A test batch that includes your most heavily formatted product will show you exactly what your catalog is carrying, which is one more reason the test batch is not optional.</p>
+      <h2 id=\"how-do-i-handle-variants-during-an-import\">How do I handle variants during an import?</h2>
+      <p>Variants are where imports most often go wrong, because WooCommerce and Shopify structure options differently. WooCommerce allows a flexible set of attributes per product. Shopify allows up to three options per product (for example size, colour, material) with a defined variant list under them.</p>
+      <p>Before importing, audit your variable products:</p>
+      <ol>
+        <li>Count the options on your most complex products. Anything using more than three option dimensions needs restructuring, usually by splitting products or moving an option into a personalization field.</li>
+        <li>Check variant counts. Very large variant combinations may need trimming or splitting into separate products.</li>
+        <li>Confirm every variant carries its own SKU, price and inventory count in the export. Variants with missing SKUs are the most common cause of inventory counts being wrong after a move.</li>
+        <li>Decide how WooCommerce categories map to Shopify collections. Categories do not become collections automatically in a CSV import; plan the categories to collections mapping as part of the field work, and rebuild smart collection rules afterwards.</li>
+      </ol>
+      <p>After the test import, open your three most complex products in Shopify and compare them field by field against WooCommerce: options, variant prices, SKUs, stock levels and images per variant. If those three are right, the method is right, and the bulk import is safe to run.</p>
+      <h2 id=\"should-i-clean-my-catalog-before-moving\">Should I clean my catalog before moving?</h2>
+      <p>Yes, and this is the highest value hour in the whole project. Every product you import costs checking time, and every dead product you carry over costs ongoing clutter. Before exporting:</p>
+      <ul>
+        <li>Remove or archive discontinued products, old draft products and test products.</li>
+        <li>Fix missing SKUs, duplicate SKUs and products with no images while the data is still in the system you know.</li>
+        <li>Standardize attribute names. \"Colour\", \"Color\" and \"color\" as separate attributes in WooCommerce become a mess in Shopify.</li>
+        <li>Record your current product URLs. WooCommerce product addresses and Shopify handles will differ, so build the redirect list from the old URLs to the new ones as part of the import, not as an afterthought. This list is what protects your rankings when the store switches over.</li>
+      </ul>
+      <p>Stores that clean first routinely import in one pass. Stores that skip it import three times: the first attempt, the fixes, and the quiet corrections for weeks afterwards.</p>
+      <h2 id=\"faqs\">Frequently asked questions</h2>
+      <p><strong>Can I import my WooCommerce products into Shopify automatically?</strong>
+      Largely, yes. Use a reshaped CSV import for full control, a migration app for speed on larger catalogs, or a managed service for large or messy catalogs. All three routes need data cleanup and a test batch first.</p>
+      <p><strong>Why did my product images not import into Shopify?</strong>
+      The usual causes are the WooCommerce site blocking the download through maintenance mode or hotlink protection, image URLs that are not direct and public, oversized files, or an import file that was re-sorted in a spreadsheet, which detaches image rows from their products. Keep the old site online and test with a small batch to find which one applies.</p>
+      <p><strong>What happens to products with more than three options?</strong>
+      Shopify allows a maximum of three options per product, and products with more than three do not import their options properly. Restructure them before the move: split the product, or move the extra option into a personalization field or metafield.</p>
+      <p><strong>What product data does not transfer cleanly?</strong>
+      Grouped and external products, plugin custom fields, downloadable file delivery, and product reviews all need separate handling or rebuilding. Plan decisions for them before the import.</p>
+      <p><strong>How do I handle variants during an import?</strong>
+      Shopify allows three options per product. Audit complex products first, make sure every variant has its own SKU, price and stock count, and compare your three most complex products field by field after a test import.</p>
+      <p><strong>Should I clean my catalog before moving?</strong>
+      Yes. Remove dead and draft products, fix missing or duplicate SKUs, standardize attribute names, and record your old product URLs for the redirect list. Cleaning first is what makes a one pass import possible.</p>
+      <h2 id=\"want-the-import-done-checked-and-launched-without-the-surprises\">Want the import done, checked and launched without the surprises?</h2>
+      <p>Product imports look simple and fail in the details: a variant structure that does not fit, images that never arrived, URLs that quietly changed. Our <a href=\"/services/shopify-migration-services\">migration services</a> include the catalog cleanup, field mapping, test batches and redirect list as standard parts of the move, and for stores heading to Shopify Plus our woocommerce to shopify plus experience covers the larger catalogs too. If you would rather assess the move yourself first, start with our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a> and we will flag the catalog issues that would matter in an import.</p>
+      `
+    },
+    {
+      id: "export-shopify-to-woocommerce",
+      title: "Moving From Shopify to WooCommerce: When It Makes Sense and How the Export Works",
+      date: "December 26, 2026",
+      author: "Nawaz Ahmad",
+      category: "MIGRATION",
+      readTime: "10 min read",
+      image: "/blog/export-shopify-to-woocommerce-cover.webp",
+      toc: [
+        { id: "can-i-move-my-store-from-shopify-to-woocommerce", title: "Can I move my store from Shopify to WooCommerce?" },
+        { id: "why-would-a-store-leave-shopify", title: "Why would a store leave Shopify?" },
+        { id: "what-data-can-i-export-from-shopify", title: "What data can I export from Shopify?" },
+        { id: "what-will-i-lose-when-i-move-platforms", title: "What will I lose when I move platforms?" },
+        { id: "how-does-the-move-actually-run-step-by-step", title: "How does the move actually run, step by step?" },
+        { id: "what-happens-to-my-domain-and-email-when-i-move", title: "What happens to my domain and email when I move?" },
+        { id: "is-woocommerce-really-cheaper-than-shopify-over-time", title: "Is WooCommerce really cheaper than Shopify over time?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "deciding-whether-to-stay-or-move-get-a-neutral-check-first", title: "Deciding whether to stay or move? Get a neutral check first" }
+      ],
+      content: `
+      <p>Yes, you can move a store from Shopify to WooCommerce, and for a minority of stores it is genuinely the right call. Most product, customer and content data can be exported from Shopify and imported into WordPress, either manually with CSV files or through a migration tool such as the cart2cart shopify to woocommerce migration route. What will not travel includes your order history in usable form, your app subscriptions and their data, and your checkout setup, all of which have to be rebuilt or accepted as losses.</p>
+      <p>We build Shopify stores for a living, so you might expect us to argue you out of this. Instead, here is the honest version: where Shopify is genuinely the better home for most stores, the specific situations where WooCommerce wins, what the export actually involves, what you will lose, and the real answer to the cost question that drives most of these moves.</p>
+      <h2 id=\"can-i-move-my-store-from-shopify-to-woocommerce\">Can I move my store from Shopify to WooCommerce?</h2>
+      <p>Yes. The mechanics are well established. Products, customers, blog posts and pages can be exported from Shopify, usually as CSV files from the admin, and imported into a WordPress site running WooCommerce using its built in importer or a migration service. Redirects then point your old Shopify URLs to the new WooCommerce addresses.</p>
+      <p>The move is more manual than the <a href=\"/blog/import-woocommerce-products-to-shopify\">reverse direction</a>. Shopify is a closed platform, so there is no official one click export of a complete store. Expect a project measured in days for a small, tidy catalog and longer for a large one, with real checking time at the end. Anyone quoting an effortless same day move for a store of any size is skipping the parts that matter: variant checking, image verification, and the redirect list that protects your search traffic.</p>
+      <p>Before you start, decide whether you are moving the whole business or testing. Running both platforms in parallel sounds safe but splits your orders, inventory and attention, and usually satisfies neither. A clean, planned single move is better than a long half move.</p>
+      <h2 id=\"why-would-a-store-leave-shopify\">Why would a store leave Shopify?</h2>
+      <p>The legitimate reasons are specific, and it is worth checking yours against them:</p>
+      <ul>
+        <li><strong>Content heavy businesses.</strong> If your store is really a publishing business with a shop attached, with long form content, complex blog structures and editorial workflows, WordPress is the stronger content platform. This is also why the <a href=\"/blog/migrate-blog-posts-from-wordpress-to-shopify\">migrate shopify blog to wordpress</a> question is its own common search.</li>
+        <li><strong>Unusual functionality.</strong> Stores that need deep custom logic, memberships with complex rules, or integrations with WordPress based systems sometimes outgrow what apps and checkout rules allow.</li>
+        <li><strong>Transaction fee pressure at high volume.</strong> Stores processing large volumes on external payment gateways can find Shopify's additional transaction fees hard to justify, depending on plan and gateway.</li>
+        <li><strong>Ownership preferences.</strong> Some owners want full control of hosting, code and data on their own server, and accept the maintenance responsibility that comes with it.</li>
+      </ul>
+      <p>Reasons that sound good but usually are not: a single annoying app experience, one support interaction, or the belief that the platform is the reason for low sales. Traffic and conversion problems almost always travel with the store to the new platform, because they live in the offer, the products and the pages, not the software.</p>
+      <h2 id=\"what-data-can-i-export-from-shopify\">What data can I export from Shopify?</h2>
+      <p>From the Shopify admin you can export:</p>
+      <ul>
+        <li><strong>Products</strong>, including titles, descriptions, images, variants, SKUs, prices and inventory counts, as a CSV file.</li>
+        <li><strong>Customers</strong>, including names, contact details and addresses, as a CSV file. Customer passwords cannot be exported, so every customer will need to set a new password on the new store.</li>
+        <li><strong>Orders</strong>, as a CSV record. Treat this as an archive for your books, not as data that will function inside WooCommerce.</li>
+        <li><strong>Blog posts and pages</strong>, though these usually move better with a dedicated tool or manual handling than with raw exports.</li>
+        <li><strong>Discount codes</strong>, which can be exported and recreated, though their usage history does not carry the same meaning on the new platform.</li>
+        <li><strong>Gift card balances</strong> need manual handling and careful records, because outstanding value is a real liability to your customers.</li>
+      </ul>
+      <p>Build the export carefully and keep untouched copies of every file. Your Shopify exports are the safety net for the entire project, and they are only complete while your Shopify store is still open.</p>
+      <h2 id=\"what-will-i-lose-when-i-move-platforms\">What will I lose when I move platforms?</h2>
+      <p>This is the section most migration sales pages skip. Plan for these losses:</p>
+      <ul>
+        <li><strong>Order history inside the store.</strong> Past orders will not appear in WooCommerce as working orders with statuses, fulfilment and links to products. Export them for accounting and customer service reference, and tell customers honestly if order lookup changes.</li>
+        <li><strong>App data and subscriptions.</strong> Reviews collected in an app, loyalty points, subscription app data for recurring orders, wishlist data and similar records live in the apps, not in Shopify. Some can be exported from the app and imported into a WordPress equivalent. Many cannot. Subscriptions are the highest risk item: recurring customers may need to sign up again with fresh payment details.</li>
+        <li><strong>Your theme and design.</strong> Nothing of the store's look transfers. The WooCommerce store needs a theme and a design rebuild, which is real work and real cost.</li>
+        <li><strong>Checkout configuration.</strong> Shopify's checkout, its extensions and any checkout customizations stay behind. Payment gateways must be reconnected and retested on the new platform, and the question of what checkout services work best with shopify and woocommerce has different answers on each side of the move.</li>
+        <li><strong>Some search equity, temporarily.</strong> Even with a complete redirect list, platform moves usually cause a settling period in search results. With redirects done properly the effect is normally short lived. Without them, it is not.</li>
+      </ul>
+      <p>None of this makes the move wrong. It makes the move a decision that should be taken with the full picture, not just the monthly platform fee.</p>
+      <h2 id=\"how-does-the-move-actually-run-step-by-step\">How does the move actually run, step by step?</h2>
+      <p>However you handle the details, the sequence that avoids lost orders and broken links looks like this:</p>
+      <ol>
+        <li><strong>Build the WordPress site first.</strong> Install WordPress and WooCommerce on the new hosting, choose a theme, and set up the basic store structure while your Shopify store keeps trading normally.</li>
+        <li><strong>Export everything from Shopify.</strong> Products, customers, orders, discount codes and content, saved as untouched original files. Do this while the store is open and the exports are complete.</li>
+        <li><strong>Import and rebuild.</strong> Bring products and customers into WooCommerce, rebuild the design, reconnect payment gateways, and recreate the pieces that do not transfer: subscriptions, review displays, checkout behaviour, and app equivalents in plugin form.</li>
+        <li><strong>Build the redirect map.</strong> Every Shopify URL that receives traffic or links needs a matching WooCommerce address and a redirect. Shopify's URL structure differs from WooCommerce's, so this list is manual work, and it is what protects your search positions.</li>
+        <li><strong>Test as a customer.</strong> Place test orders, run payments in test mode, check transactional emails, and confirm account creation and password setting work, since no passwords travel with the customers.</li>
+        <li><strong>Switch the domain at a quiet time.</strong> Point the domain to the new hosting, then watch orders and traffic closely for the first days. Keep the Shopify store open but not trading briefly, so any missed issue can be checked against the original data.</li>
+        <li><strong>Close Shopify only when the new store is proven.</strong> Outstanding gift cards, pending orders and your final exports should all be settled first. Once the account is closed, the safety net is gone.</li>
+      </ol>
+      <p>Most small stores complete this in days of spread out work rather than hours, with the design rebuild and the redirect map taking the largest share.</p>
+      <h2 id=\"what-happens-to-my-domain-and-email-when-i-move\">What happens to my domain and email when I move?</h2>
+      <p>Your domain can move with you. If it is registered through Shopify, you can transfer it to another registrar or simply point its DNS records at the new hosting. The store move and the domain move are separate jobs, and pointing DNS is usually the faster route.</p>
+      <p>Business email is separate again. If your email runs through a provider such as Google Workspace or Microsoft 365, it is unaffected by the platform move as long as the email DNS records are copied across exactly. Check those records before the switch, because a store move that breaks the company inbox creates a second emergency on launch day.</p>
+      <h2 id=\"is-woocommerce-really-cheaper-than-shopify-over-time\">Is WooCommerce really cheaper than Shopify over time?</h2>
+      <p>Sometimes, but not as often as the headline comparison suggests. WooCommerce itself is free and WordPress hosting can be cheap. The honest total cost comparison includes the costs Shopify bundles into its monthly fee:</p>
+      <ul>
+        <li>Hosting that stays fast under traffic, plus security monitoring and updates.</li>
+        <li>Your own time, or a developer's, for WordPress, WooCommerce and plugin updates, and for fixing the occasional update conflict.</li>
+        <li>Paid plugins that replace what Shopify includes: subscriptions, advanced shipping rules, certain payment features and good backup tools commonly carry yearly fees.</li>
+        <li>The cost of downtime or a security incident on a self managed site, which on Shopify is largely the platform's problem.</li>
+      </ul>
+      <p>For a small store with an owner who enjoys the technical side, WooCommerce can work out cheaper. For a store whose owner would otherwise pay a developer for every update and fix, the gap shrinks or reverses, and the maintenance burden lands on the business. Run the numbers over three years, including your time at an honest rate, before letting cost decide this.</p>
+      <h2 id=\"faqs\">Frequently asked questions</h2>
+      <p><strong>Can I move my store from Shopify to WooCommerce?</strong>
+      Yes. Products, customers and content can be exported from Shopify and imported into WooCommerce by CSV or with a migration tool, with redirects for your old URLs. Expect days of work and checking for anything beyond a small, tidy catalog.</p>
+      <p><strong>Why would a store leave Shopify?</strong>
+      The sound reasons are content heavy publishing needs, unusual custom functionality, high volume transaction fee pressure, or a deliberate preference for self hosted ownership. Platform frustration alone rarely survives the move, because sales problems usually live in the offer and the pages.</p>
+      <p><strong>What data can I export from Shopify?</strong>
+      Products with variants and images, customers without their passwords, orders as records, blog posts and pages, and discount codes. Keep untouched copies of every export while the Shopify store is still open.</p>
+      <p><strong>Will my customers have to create new passwords on WooCommerce?</strong>
+      Yes. Shopify does not export customer passwords, and no migration tool can move them. Customers keep their accounts and order details in record form, but each person sets a new password the first time they sign in on the new store. A clear email explaining this before launch prevents most of the confusion.</p>
+      <p><strong>What will I lose when I move platforms?</strong>
+      Working order history inside the store, app data such as reviews, loyalty points and subscription records, your theme and design, and your checkout setup. Subscriptions are the highest risk item because customers may need to sign up again.</p>
+      <p><strong>Is WooCommerce really cheaper than Shopify over time?</strong>
+      For technically confident owners of small stores, it can be. Once hosting, paid plugins, updates, fixes and your own time are counted over several years, the saving often shrinks or disappears.</p>
+      <h2 id=\"deciding-whether-to-stay-or-move-get-a-neutral-check-first\">Deciding whether to stay or move? Get a neutral check first</h2>
+      <p>The stay or move decision is worth making on evidence about your own store, not on platform arguments. Our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a> reviews your store's design, speed and buying journey, and we will tell you plainly if the problems you are facing are platform problems or fixable store problems. If a move either way is genuinely right for you, our <a href=\"/services/shopify-migration-services\">migration services</a> handle moves in both directions with the export checks and redirect work done properly.</p>
+      `
     }
 ];
