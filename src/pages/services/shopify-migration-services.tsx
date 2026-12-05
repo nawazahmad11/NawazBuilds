@@ -215,6 +215,112 @@ export default function ShopifyMigrationServices() {
                 </div>
             </section>
 
+            {/* What does not move one to one */}
+            <section className="py-16 max-w-4xl mx-auto px-6">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What does not move one to one?</h2>
+                <p className="text-zinc-400 leading-relaxed mb-10">
+                    Most of your store moves. A short list of things cannot move exactly as they are, on any platform change, no matter who does the work. We map every one of these with you before the move, in writing, so nothing is discovered missing after launch.
+                </p>
+                <div className="overflow-x-auto rounded-xl border border-zinc-800">
+                    <table className="w-full text-sm text-left">
+                        <thead>
+                            <tr className="bg-zinc-900/80">
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Item</th>
+                                <th className="px-4 py-3 font-semibold text-zinc-200">What happens instead</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Customer passwords</td>
+                                <td className="px-4 py-3 text-zinc-400">Customer records and order history move, passwords cannot. Each customer receives an activation invite to set a new password on the new store.</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">B2B quote requests and net payment terms</td>
+                                <td className="px-4 py-3 text-zinc-400">Standard Shopify has no one to one equal. These are rebuilt with apps, or with Shopify Plus features where your plan allows, and the approach is agreed with you before the move.</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Customer specific pricing</td>
+                                <td className="px-4 py-3 text-zinc-400">Rebuilt as discount logic, metafields or an app, so each customer group still sees its own prices.</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Custom extension and plugin features</td>
+                                <td className="px-4 py-3 text-zinc-400">Each one is mapped in writing: replaced by a Shopify app, rebuilt in Liquid, or dropped by your decision. Nothing is assumed and nothing is silently lost.</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Blog comments</td>
+                                <td className="px-4 py-3 text-zinc-400">Your posts move in full. Old comment history does not carry the same way, so comments are usually restarted fresh or moved into a comments app.</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Loyalty points and store credit</td>
+                                <td className="px-4 py-3 text-zinc-400">Balances are recreated inside the new loyalty or gift card setup, so no customer loses value in the move.</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Your exact URL structure</td>
+                                <td className="px-4 py-3 text-zinc-400">Shopify shapes URLs its own way, so addresses change. Every important old URL gets a redirect to its new home, which is how your rankings are protected.</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Checkout custom code</td>
+                                <td className="px-4 py-3 text-zinc-400">Shopify controls its checkout. Custom steps are rebuilt with Shopify Functions or apps where your plan allows, or simplified by decision.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            {/* Real cost */}
+            <section className="py-16 bg-zinc-950 border-y border-zinc-900">
+                <div className="max-w-4xl mx-auto px-6">
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What does a migration really cost?</h2>
+                    <p className="text-zinc-400 leading-relaxed mb-10">
+                        The honest comparison is not migration price against zero. It is the one time cost of moving against what staying keeps charging you every month. These are typical market ranges, not quotes. Your numbers move with your traffic, your catalog and your feature list, and your exact figure comes from the audit, in writing, before you commit.
+                    </p>
+                    <div className="overflow-x-auto rounded-xl border border-zinc-800 mb-10">
+                        <table className="w-full text-sm text-left">
+                            <thead>
+                                <tr className="bg-zinc-900/80">
+                                    <th className="px-4 py-3 font-semibold text-zinc-200">Monthly cost item</th>
+                                    <th className="px-4 py-3 font-semibold text-zinc-200">Staying on Magento</th>
+                                    <th className="px-4 py-3 font-semibold text-zinc-200">On Shopify</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr className="border-t border-zinc-800">
+                                    <td className="px-4 py-3 font-medium text-zinc-200">Platform and hosting</td>
+                                    <td className="px-4 py-3 text-zinc-400">Hosting commonly $50 to $500 or more a month depending on traffic, plus the time to manage the server</td>
+                                    <td className="px-4 py-3 text-zinc-400">Plan $39 to $399 a month with hosting included. Shopify Plus starts at $2,300 a month</td>
+                                </tr>
+                                <tr className="border-t border-zinc-800">
+                                    <td className="px-4 py-3 font-medium text-zinc-200">Security and updates</td>
+                                    <td className="px-4 py-3 text-zinc-400">Patches are your responsibility, usually paid inside a developer retainer</td>
+                                    <td className="px-4 py-3 text-zinc-400">Handled by Shopify and included in the plan</td>
+                                </tr>
+                                <tr className="border-t border-zinc-800">
+                                    <td className="px-4 py-3 font-medium text-zinc-200">Developer maintenance</td>
+                                    <td className="px-4 py-3 text-zinc-400">A small store retainer commonly runs $500 to $2,000 or more a month in the market</td>
+                                    <td className="px-4 py-3 text-zinc-400">Changes are smaller and less frequent. Many owners cover them with a maintenance plan like ours at $99 a month</td>
+                                </tr>
+                                <tr className="border-t border-zinc-800">
+                                    <td className="px-4 py-3 font-medium text-zinc-200">Extensions and apps</td>
+                                    <td className="px-4 py-3 text-zinc-400">Extensions often carry yearly licences plus paid install and update time</td>
+                                    <td className="px-4 py-3 text-zinc-400">Apps are monthly, commonly $5 to $100 each, and install in minutes</td>
+                                </tr>
+                                <tr className="border-t border-zinc-800">
+                                    <td className="px-4 py-3 font-medium text-zinc-200">The move itself</td>
+                                    <td className="px-4 py-3 text-zinc-400">Nothing to pay, and the monthly costs above keep running</td>
+                                    <td className="px-4 py-3 text-zinc-400">One time project, quoted exactly after the audit. No blind quotes</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <h3 className="text-2xl font-bold tracking-tight mb-4">For busy stores: the parallel run</h3>
+                    <div className="space-y-5 text-zinc-400 leading-relaxed">
+                        <p>If your store takes steady daily orders, we run both platforms together for one to two months. Your old store keeps trading while the new store is built, tested and filled with your real products and data.</p>
+                        <p>During the overlap you pay for both platforms, and orders and stock are reconciled on a schedule we agree with you in writing. It costs more than a single switch, and for a store that cannot afford a bad launch weekend, it is the cheaper risk.</p>
+                        <p>The switch happens once, only after test orders, payment tests and redirect checks pass on the new store. After launch, we watch traffic, errors and your key pages while Google settles on the new addresses.</p>
+                    </div>
+                </div>
+            </section>
+
             {/* FAQ */}
             <section className="py-20 max-w-3xl mx-auto px-6 border-t border-zinc-900">
                 <div className="text-center mb-12">

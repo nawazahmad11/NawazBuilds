@@ -117,6 +117,16 @@ export default function AppApiSyncService() {
                 </div>
             </section>
 
+            {/* Payment gateway honesty */}
+            <section className="py-16 max-w-4xl mx-auto px-6">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">Can you add a custom payment gateway to Shopify?</h2>
+                <div className="space-y-5 text-zinc-400 leading-relaxed">
+                    <p>No, and any developer who offers to bolt a custom gateway onto Shopify checkout is selling you something Shopify will not allow to run. Shopify controls its checkout completely. Card payments can only run through Shopify Payments or a gateway Shopify has approved for your country. There is no supported way around that, and unsupported ways put your store at risk.</p>
+                    <p>Here are the four real routes, and we will tell you honestly which one fits your store. First, Shopify Payments itself, if your business country is supported. It is the cleanest setup and the one most stores should use. Second, an approved third party gateway from Shopify's list for your country, connected the standard way. Third, manual payment methods such as bank transfer or cash on delivery, which suit some markets and some order types. Fourth, if a gateway matters enough, the gateway provider itself can build a Shopify payments app, but that goes through Shopify's own approval process and is the provider's project, not a store project.</p>
+                    <p>What custom development genuinely can do is everything around the payment: syncing paid orders to your ERP or accounting tool, listening for payment status webhooks, and reconciling payouts against orders so your books match your store. That is integration work, and it is exactly what this page is about. The gateway itself stays inside Shopify's rules.</p>
+                </div>
+            </section>
+
             {/* Case Study Featurette */}
             <section className="py-20 bg-zinc-950/80 border-t border-zinc-900">
                 <div className="max-w-7xl mx-auto px-6">

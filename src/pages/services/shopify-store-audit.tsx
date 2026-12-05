@@ -167,6 +167,58 @@ export default function ShopifyStoreAudit() {
                 </div>
             </section>
 
+            {/* Real optimization vs a cheap gig */}
+            <section className="py-16 bg-zinc-950 border-y border-zinc-900">
+                <div className="max-w-4xl mx-auto px-6">
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What is the difference between a real optimization and a $200 gig?</h2>
+                    <p className="text-zinc-400 leading-relaxed mb-10">
+                        Store owners are flooded with cheap optimization offers, and most have been burned by one. The difference is rarely effort. It is scope: what gets measured, what gets touched, and what gets tested before it reaches your customers.
+                    </p>
+                    <div className="overflow-x-auto rounded-xl border border-zinc-800 mb-10">
+                        <table className="w-full text-sm text-left">
+                            <thead>
+                                <tr className="bg-zinc-900/80">
+                                    <th className="px-4 py-3 font-semibold text-zinc-200">Part of the work</th>
+                                    <th className="px-4 py-3 font-semibold text-zinc-200">A real optimization</th>
+                                    <th className="px-4 py-3 font-semibold text-zinc-200">A typical $200 gig</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr className="border-t border-zinc-800">
+                                    <td className="px-4 py-3 font-medium text-zinc-200">Starting point</td>
+                                    <td className="px-4 py-3 text-zinc-400">Measures your store first and records the baseline, so every change can be proved</td>
+                                    <td className="px-4 py-3 text-zinc-400">Starts from a fixed task list, with no baseline to compare against</td>
+                                </tr>
+                                <tr className="border-t border-zinc-800">
+                                    <td className="px-4 py-3 font-medium text-zinc-200">Speed fixes</td>
+                                    <td className="px-4 py-3 text-zinc-400">Finds the actual causes, such as a hero image loading late, app scripts loading everywhere, or leftover theme code, and fixes the cause</td>
+                                    <td className="px-4 py-3 text-zinc-400">Installs a speed app or defers scripts at random, which often breaks the apps you already run</td>
+                                </tr>
+                                <tr className="border-t border-zinc-800">
+                                    <td className="px-4 py-3 font-medium text-zinc-200">Where changes happen</td>
+                                    <td className="px-4 py-3 text-zinc-400">On a duplicate theme, tested before anything is published</td>
+                                    <td className="px-4 py-3 text-zinc-400">Often directly on your live store, with testing left to you</td>
+                                </tr>
+                                <tr className="border-t border-zinc-800">
+                                    <td className="px-4 py-3 font-medium text-zinc-200">Apps</td>
+                                    <td className="px-4 py-3 text-zinc-400">Reviews every app you pay for and removes the ones slowing you down</td>
+                                    <td className="px-4 py-3 text-zinc-400">Usually adds more apps, each with its own script load</td>
+                                </tr>
+                                <tr className="border-t border-zinc-800">
+                                    <td className="px-4 py-3 font-medium text-zinc-200">Proof</td>
+                                    <td className="px-4 py-3 text-zinc-400">Before and after numbers on your real pages, which you can check yourself</td>
+                                    <td className="px-4 py-3 text-zinc-400">A single screenshot of one score, taken on the day</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div className="space-y-5 text-zinc-400 leading-relaxed">
+                        <p>One honest limit applies to both columns. No optimization creates traffic or demand. A faster store converts the visitors you already get; it cannot bring visitors by itself. Anyone who sells speed work as a sales guarantee is selling the wrong thing, at any price.</p>
+                        <p>You can also run the first checks yourself, free, in about half an hour. Open your store on your own phone and time how long the homepage and a product page take to feel usable. Run the same three pages through a speed test and note the scores. Place a full test order, including a payment, and watch for anything confusing. List every app you pay for and what it earns you. Read one product page as a stranger and ask whether you would trust it with your card. Whatever fails on that list is where an audit starts, and our full <a href="/blog/shopify-store-audit-checklist" className="text-amber-500 hover:underline">store audit checklist</a> walks the rest in order.</p>
+                    </div>
+                </div>
+            </section>
+
             {/* Who should get one */}
             <section className="py-16 bg-zinc-950 border-y border-zinc-900">
                 <div className="max-w-4xl mx-auto px-6">

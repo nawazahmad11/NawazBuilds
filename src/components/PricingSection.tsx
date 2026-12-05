@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { CheckCircle } from "lucide-react";
+import { CheckCircle, XCircle } from "lucide-react";
 
 const PricingSection = () => {
   
@@ -111,6 +111,45 @@ const PricingSection = () => {
           </motion.div>
 
         </div>
+
+        {/* What the $299 Full Store Design includes, and what it does not */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
+          className="max-w-7xl mx-auto mt-16"
+        >
+          <h3 className="text-2xl md:text-3xl font-bold text-white text-center mb-3 tracking-tight">
+            What the $299 Full Store Design includes, and what it does not
+          </h3>
+          <p className="text-white/60 text-center max-w-[640px] mx-auto mb-10 font-light">
+            No surprises after you pay. This is the exact scope of the design package, and the short list of costs that stay yours on any Shopify build.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+            <div className="glass-card p-8 border border-white/5 bg-white/[0.02] h-full">
+              <h4 className="text-lg font-bold text-white mb-6">Included in the $299</h4>
+              <ul className="space-y-3">
+                {["High converting UI and UX design for your store", "Winning product research for your niche", "Custom Liquid functionality where your store needs it", "Mobile first build, tested on real phones", "Marketing pixel setup", "Delivery in 13 to 15 days", "30 days of support after launch"].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3 text-sm text-white/80 font-light">
+                    <CheckCircle className="w-4 h-4 text-green-500/80 flex-shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="glass-card p-8 border border-white/5 bg-white/[0.02] h-full">
+              <h4 className="text-lg font-bold text-white mb-6">Not included</h4>
+              <ul className="space-y-3">
+                {["Premium theme licence, paid by you directly to the theme maker", "Your Shopify plan subscription", "Paid app subscriptions you choose to run", "Custom app development, which sits in the Enterprise package", "Headless builds, also Enterprise", "Ongoing maintenance after the 30 days support, covered by the $99 plan if you want it"].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3 text-sm text-white/60 font-light">
+                    <XCircle className="w-4 h-4 text-white/40 flex-shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

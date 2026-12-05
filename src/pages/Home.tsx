@@ -629,6 +629,81 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Agency vetting block */}
+      <section className="py-24 z-20 relative overflow-hidden">
+        <div className="section-container relative z-10">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-50px" }}
+            variants={staggerContainer}
+            className="text-center mb-14"
+          >
+            <motion.h2 variants={fadeInUp} custom={0} className="text-4xl md:text-5xl font-black mb-4 text-white tracking-tight">
+              Five Questions to Ask <span className="text-gradient-gold">Any Shopify Agency</span>
+            </motion.h2>
+            <motion.p variants={fadeInUp} custom={1} className="text-[19px] text-white/60 max-w-[680px] mx-auto text-lg font-light">
+              Before you pay anyone, including us, ask these five questions. A serious agency answers them straight. Here is what a straight answer sounds like, and ours.
+            </motion.p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto items-stretch">
+            {[
+              {
+                q: "What conversion rate do your stores get?",
+                straight: "It depends on the niche, the prices and where the traffic comes from. One number for every store is a guess dressed as a fact.",
+                ours: "We measure your store's rate before our work and after it, in your own analytics. That comparison is the only honest one."
+              },
+              {
+                q: "How much revenue have your client stores made?",
+                straight: "Client revenue belongs to the clients. An agency that publishes it is either guessing or sharing numbers that are not theirs to share.",
+                ours: "We do not publish client revenue. On a call we walk you through our case study stores and the exact work done on each, so you can judge the craft yourself."
+              },
+              {
+                q: "What bounce rate do your builds get?",
+                straight: "Bounce mostly follows the traffic source, not the build. What a builder controls is speed and clarity, and those can be shown.",
+                ours: "Every build and rebuild is measured for speed before and after, and the scores are yours to check."
+              },
+              {
+                q: "What average order value should I expect?",
+                straight: "Order value comes from your products, your prices and your offers. No theme sets it, and no honest builder promises a figure.",
+                ours: "Our design work supports it with clear product pages and a layout that makes bundles and offers easy to understand. The offers themselves stay your decision."
+              },
+              {
+                q: "How do you reduce cart abandonment?",
+                straight: "Most abandonment is price shock, late shipping costs and hesitation, not technology. Anyone promising to fix it with one app is selling the app.",
+                ours: "We build a clean checkout flow, keep costs visible early, put trust signals where buyers hesitate, and set up your marketing pixels so the people who left can be reached again."
+              },
+              {
+                q: "Why print these questions on our own page?",
+                straight: "Because a buyer who asks hard questions is the buyer we want. Easy questions get easy answers, and easy answers are how stores get burned.",
+                ours: "Ask us these five on your strategy call, word for word. Then ask every other agency the same list and compare the answers."
+              }
+            ].map((item, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ delay: i * 0.08, duration: 0.5 }}
+                className="glass-card p-8 border border-white/5 bg-white/[0.02] h-full flex flex-col"
+              >
+                <div className="flex items-start gap-3 mb-4">
+                  <Shield className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
+                  <h3 className="text-base font-bold text-white leading-snug">{item.q}</h3>
+                </div>
+                <p className="text-sm text-white/60 font-light leading-relaxed mb-4">
+                  <span className="text-white/85 font-medium">A straight answer: </span>{item.straight}
+                </p>
+                <p className="text-sm text-white/60 font-light leading-relaxed">
+                  <span className="text-white/85 font-medium">Our answer: </span>{item.ours}
+                </p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 9. Pricing Section*/}
       <div className="z-20 relative">
         <PricingSection />

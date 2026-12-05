@@ -49,6 +49,11 @@ import HireShopifyDeveloper from './pages/services/hire-shopify-developer';
 import ShopifyAppDevelopmentServices from './pages/services/shopify-app-development-services';
 import ShopifyPlusDevelopmentServices from './pages/services/shopify-plus-development-services';
 import ShopifyDevelopmentServicesDubai from './pages/services/shopify-development-services-dubai';
+import MagentoToShopifyMigration from './pages/services/magento-to-shopify-migration';
+import WooCommerceToShopifyMigration from './pages/services/woocommerce-to-shopify-migration';
+import BigCommerceToShopifyMigration from './pages/services/bigcommerce-to-shopify-migration';
+import WixSquarespaceToShopifyMigration from './pages/services/wix-squarespace-to-shopify-migration';
+import ShopifyDevelopmentPartnerForAgencies from './pages/services/shopify-development-partner-for-agencies';
 
 const queryClient = new QueryClient();
 
@@ -107,6 +112,11 @@ const App = () => (
           <Route path="/services/shopify-app-development-services" element={<ShopifyAppDevelopmentServices />} />
           <Route path="/services/shopify-plus-development-services" element={<ShopifyPlusDevelopmentServices />} />
           <Route path="/services/shopify-development-services-dubai" element={<ShopifyDevelopmentServicesDubai />} />
+          <Route path="/services/magento-to-shopify-migration" element={<MagentoToShopifyMigration />} />
+          <Route path="/services/woocommerce-to-shopify-migration" element={<WooCommerceToShopifyMigration />} />
+          <Route path="/services/bigcommerce-to-shopify-migration" element={<BigCommerceToShopifyMigration />} />
+          <Route path="/services/wix-squarespace-to-shopify-migration" element={<WixSquarespaceToShopifyMigration />} />
+          <Route path="/services/shopify-development-partner-for-agencies" element={<ShopifyDevelopmentPartnerForAgencies />} />
 
           {/* 404 - Always keep this at the very bottom */}
           <Route path="*" element={<NotFound />} />

@@ -42,6 +42,16 @@ export default function ShopifyMaintenanceServices() {
         "A monthly health report in plain language, covering what was done and what needs attention"
     ];
 
+    const monthlyChecks = [
+        "Hero image and largest contentful paint check on your homepage and top product pages, because a slow hero is the most common silent speed problem",
+        "Speed scores recorded for your homepage, a collection page and a product page, compared against last month",
+        "Unused app review: every installed app checked for whether it still earns its place and its script load",
+        "Script and analytics check: tracking tags and pixels firing once, in the right places, with no dead tags left behind",
+        "Theme update check, prepared on a copy of your theme and reviewed before anything is published",
+        "Checkout test order from cart to payment confirmation",
+        "Broken link, error page and missing image sweep across the store"
+    ];
+
     return (
         <div className="min-h-screen bg-[#0b0b0c] text-white font-sans selection:bg-amber-500 selection:text-black relative z-10">
 
@@ -146,6 +156,29 @@ export default function ShopifyMaintenanceServices() {
                     <p>It starts with a health check of your store. We review your theme, apps, speed and checkout, and we fix anything urgent before the monthly cycle begins. Stores we did not build always start here, so we know what we are taking care of.</p>
                     <p>After that, the cycle is simple. Updates are prepared on a theme copy, checked on desktop and mobile, and only then published. Test orders run through checkout every month.</p>
                     <p>You get one report each month. It lists what was done, what was found, and what we recommend next. No technical jargon and no padded lists of meaningless tasks.</p>
+                </div>
+            </section>
+
+            {/* The monthly check, in detail */}
+            <section className="py-16 max-w-4xl mx-auto px-6">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What does the monthly check actually cover?</h2>
+                <p className="text-zinc-400 leading-relaxed mb-10">
+                    Maintenance is only worth paying for if you can see the work. This is the exact checklist that runs on your store every month, in this order.
+                </p>
+                <ul className="space-y-4 mb-12">
+                    {monthlyChecks.map((item, i) => (
+                        <li key={i} className="flex items-start gap-3 text-zinc-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-emerald-500 mt-1 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                                <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
+                            </svg>
+                            <span>{item}</span>
+                        </li>
+                    ))}
+                </ul>
+                <h3 className="text-2xl font-bold tracking-tight mb-4">What is in the monthly report?</h3>
+                <div className="space-y-5 text-zinc-400 leading-relaxed">
+                    <p>Every item above lands in a short report you can check yourself. It lists the work done that month, your speed scores before and after any fix, and your store's own numbers, orders, revenue and best sellers, exported cleanly so you can compare month to month.</p>
+                    <p>It also lists what we found and fixed, and a short watch list for next month: the things that are not problems yet and would become problems if nobody looked. If a check finds nothing wrong, the report says that too. A quiet month is a result, not a missing report.</p>
                 </div>
             </section>
 

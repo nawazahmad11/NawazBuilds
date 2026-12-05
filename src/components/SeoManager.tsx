@@ -150,6 +150,31 @@ const staticSeo: Record<string, SeoEntry> = {
     description:
       "Shopify web development services for Dubai and UAE brands, delivered remotely by a specialist studio: builds, migrations, Plus work and ongoing care.",
   },
+  "/services/magento-to-shopify-migration": {
+    title: "Magento to Shopify Migration Services | NawazBuilds",
+    description:
+      "Magento to Shopify migration with data mapping, extension decisions, B2B pricing rebuilds, a full redirect map and a parallel run option for busy stores.",
+  },
+  "/services/woocommerce-to-shopify-migration": {
+    title: "WooCommerce to Shopify Migration Services | NawazBuilds",
+    description:
+      "WooCommerce to Shopify migration: plugin mapping, WordPress content moved with its redirects, checkout differences handled, and no lost rankings.",
+  },
+  "/services/bigcommerce-to-shopify-migration": {
+    title: "BigCommerce to Shopify Migration Services | NawazBuilds",
+    description:
+      "BigCommerce to Shopify migration with options and modifiers mapped to variants, store credit handled honestly, and customer groups rebuilt.",
+  },
+  "/services/wix-squarespace-to-shopify-migration": {
+    title: "Wix and Squarespace to Shopify Migration | NawazBuilds",
+    description:
+      "Move a Wix or Squarespace store to Shopify when selling becomes the main job: products and customers moved, design rebuilt as a real Shopify theme.",
+  },
+  "/services/shopify-development-partner-for-agencies": {
+    title: "Shopify Development Partner for Agencies | NawazBuilds",
+    description:
+      "White label Shopify development partner for agencies: builds, overflow work and custom apps under your brand, with your client relationship protected.",
+  },
 };
 
 const toolSeo: Record<string, SeoEntry> = {
