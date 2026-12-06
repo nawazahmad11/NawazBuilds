@@ -156,14 +156,14 @@ const Footer = () => {
               <h4 className="text-[13px] font-black text-white uppercase tracking-widest">Resources</h4>
               <ul className="space-y-3 text-sm text-white/70 font-medium">
                 <li><Link to="/blog" className="hover:text-[#f9a825] transition-colors">Shopify Tips</Link></li>
-                <li><a href="https://wa.me/923244146447" target="_blank" rel="noopener noreferrer" className="hover:text-[#f9a825] transition-colors">WhatsApp Chat</a></li>
+                <li><a href="https://wa.me/923484755008" target="_blank" rel="noopener noreferrer" className="hover:text-[#f9a825] transition-colors">WhatsApp Chat</a></li>
               </ul>
             </div>
 
             <div className="space-y-5">
               <h4 className="text-[13px] font-black text-white uppercase tracking-widest">Connect</h4>
               <ul className="space-y-3 text-sm text-white/70 font-medium">
-                <li><a href="https://wa.me/923244146447" className="flex items-center gap-2 hover:text-[#f9a825] transition-colors"><MessageCircle size={14} /> WhatsApp</a></li>
+                <li><a href="https://wa.me/923484755008" className="flex items-center gap-2 hover:text-[#f9a825] transition-colors"><MessageCircle size={14} /> WhatsApp</a></li>
                 <li><a href="mailto:info@nawazbuilds.com" className="flex items-center gap-2 hover:text-[#f9a825] transition-colors"><Mail size={14} /> Email Me</a></li>
               </ul>
             </div>
@@ -205,7 +205,7 @@ const Footer = () => {
                   { icon: <Youtube size={20} />, url: "", label: "Visit YouTube" },
                   { icon: <Linkedin size={20} />, url: "https://www.linkedin.com/company/nawaz-builds", label: "Visit LinkedIn" },
                   { icon: <Instagram size={20} />, url: "https://www.instagram.com/nawazbuilds.official/", label: "Visit Instagram" },
-                  { icon: <MessageCircle size={20} />, url: "https://wa.me/923244146447", label: "Chat on WhatsApp" }
+                  { icon: <MessageCircle size={20} />, url: "https://wa.me/923484755008", label: "Chat on WhatsApp" }
                 ].map((social, i) => (
                   <a 
                     key={i} 
@@ -221,7 +221,7 @@ const Footer = () => {
               </div>
             </div>
             <div className="text-[11px] font-bold text-white/60 uppercase tracking-[6px]">
-              © {new Date().getFullYear()} NAWAZ AHMAD. ALL RIGHTS RESERVED.
+              © {new Date().getFullYear()} NAWAZ BUILDS. ALL RIGHTS RESERVED.
             </div>
           </div>
         </div>
