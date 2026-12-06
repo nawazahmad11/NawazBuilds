@@ -202,7 +202,8 @@ export const blogPosts = [
           <li style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 5px;"><span style="margin-left: 40px;">•</span> <span><strong> Discount Codes:</strong> Test them! Nothing is worse than a "code not valid" error at checkout.</span></li>
         </ul>
 
-        <h2 id="faqs">Questions store owners ask us about failing stores</h2>
+        <p>Most of these failure points are not one big mistake. They are small upkeep jobs that got skipped for months: updates, speed checks, broken links, stale pages. That steady upkeep is what our <a href="/services/shopify-maintenance-services">Shopify maintenance services</a> exist for, so the basics stay covered while you run the business.</p>
+      <h2 id="faqs">Questions store owners ask us about failing stores</h2>
 
         <div class="faq-accordion">
           <details>
@@ -1000,6 +1001,7 @@ export const blogPosts = [
         <h2 id="shopify-redesign">What does a Shopify redesign include?</h2>
         <p>A Shopify redesign includes four stages, in order: an audit of the current store data, a custom UI and UX blueprint built for your buyer, the build itself on a modern Shopify 2.0 theme, and testing on real devices before launch. If your store shows several of the seven signs above, that full process is the fix, rather than another round of small patches on the old design.</p>
 
+      <p>When the signs point to a rebuild rather than small fixes, the work is mostly development: a clean theme build, custom sections and your data moved over intact. That is the side covered by our <a href="/services/shopify-development-services">Shopify development services</a>, where redesigns are scoped as proper builds instead of cosmetic touch ups.</p>
       <h2 id="conclusion">Conclusion: Don't Let an Old Site Kill Your Growth</h2>
       <p>It is 2026. A "good enough" Shopify store is not enough anymore. If your site feels like a template, loads slowly, or breaks on mobile? You are losing money. Every single day.</p>
       
@@ -1246,6 +1248,7 @@ export const blogPosts = [
       <p>Count your failures by group, not in total. A store failing mostly on speed and apps has a technical cleanup ahead. A store failing on product pages and trust has a persuasion problem. The fix order is: checkout failures first, then product pages, then speed, then the rest.</p>
       <p>If you failed three or fewer checks, fix them yourself this week and retest. If you failed four to ten, you have a real list, and it is worth doing properly in one pass. If you failed more than ten, or your checkout checks failed, get a professional audit before spending another dollar on ads, because ads pour traffic into a leaking bucket.</p>
       <p>That is exactly what our <a href="/services/shopify-store-audit">Shopify Store Audit</a> service does: the same thinking, deeper tools, and a report that ranks every finding by impact, including an honest list of what you can ignore.</p>
+      <p>A checklist tells you what is wrong. It does not always tell you why visitors still leave without buying. That second question is conversion work, and our guide on <a href="/blog/why-shopify-store-needs-cro-audit">why your Shopify store needs a CRO audit</a> explains what a conversion audit looks at once the basic checks are done.</p>
       <h2 id="faqs">Frequently asked questions</h2>
       <p><strong>How often should I audit my store?</strong>
       Run this checklist every quarter, and after any big change such as a theme update, a redesign or a batch of new apps. Stores drift constantly; the audit is how you notice.</p>
@@ -1354,6 +1357,7 @@ export const blogPosts = [
       <p><strong>Plan the customer account emails.</strong> Customer passwords cannot migrate between platforms, for security reasons. Your customers get a friendly activation invite for the new store. Write it like a welcome, explain the move briefly, and send it while the launch is fresh.</p>
       <p><strong>Watch the numbers daily for two weeks.</strong> Traffic, orders, search impressions and 404 errors. Small problems caught in week one are maintenance. The same problems found in month three are a rescue. Many owners hand this watching brief to <a href="/services/shopify-maintenance-services">monthly maintenance</a> so nothing depends on memory.</p>
       <p><strong>Expect a possible small rankings dip.</strong> Even a careful migration can wobble while Google recrawls everything. With a complete redirect map and content moved in full, rankings normally settle back. A dip that keeps falling after several weeks means something was missed, and the baseline you recorded in Phase 1 is how you find it.</p>
+      <p>If you would rather hand the whole move over than work through this list yourself, that is exactly what our <a href="/services/magento-to-shopify-migration">Magento to Shopify migration service</a> covers: the data move, the rebuild, the redirect map and the launch checks, done in the same order this checklist sets out.</p>
       <h2 id="what-does-this-checklist-not-cover">What does this checklist not cover?</h2>
       <p>It does not cover deciding whether to migrate at all. That is a business decision about Magento's running costs versus the move, and it deserves an honest review of your current store first. Our <a href="/services/shopify-store-audit">Shopify Store Audit</a> works well as that review, because it examines the store you have before anyone sells you the store you might get.</p>
       <p>It also does not promise the move is quick. A small clean catalog moves in weeks. A store with years of custom data takes longer, and anyone quoting you a fast fixed timeline without seeing your data is guessing. The checklist exists precisely because guessing is how migrations fail.</p>
@@ -1534,6 +1538,7 @@ export const blogPosts = [
       <h2 id="how-hard-is-switching-from-magento-to-shopify">How hard is switching from Magento to Shopify?</h2>
       <p>The move is well trodden and very doable, with care. Products, customers and order history migrate. Custom attributes need mapping to Shopify metafields, tags or variants. Each Magento extension gets a decision: an app replaces it, it is rebuilt, or it is dropped. URLs change shape, so a full redirect map protects your rankings. Our <a href="/blog/magento-to-shopify-migration-checklist">Magento to Shopify migration checklist</a> walks the whole sequence phase by phase.</p>
       <p>The mistake to avoid is treating the move as a copy job. It is a translation job: the same store, expressed in a platform with different rules. Done that way, most owners end up with a store that feels familiar to customers and dramatically lighter to run. Book a <a href="/strategy-call">strategy call</a> if you want your own store's numbers run through the comparison above before you decide.</p>
+      <p>If you have decided the switch makes sense for your store, the practical side is covered by our <a href="/services/magento-to-shopify-migration">Magento to Shopify migration service</a>, which handles the data move, the rebuild and the redirects as one planned project instead of a series of weekend fixes.</p>
       <h2 id="faqs">Frequently asked questions</h2>
       <p><strong>Is Shopify cheaper than Magento?</strong>
       For most small and mid sized stores, yes, once total cost of ownership is counted rather than licence price. Magento's software is free and its ownership is not: hosting, patching, upgrades and developer time are the bill. Very large or highly custom stores can be the exception.</p>
@@ -1753,7 +1758,7 @@ export const blogPosts = [
       <p><strong>Which plan do most small stores need?</strong>
       Basic or Grow, honestly. Basic suits new and small stores, and Grow suits stores with steady sales and a growing team. Most small stores do not need Advanced or Plus.</p>
       `
-    },,
+    },
     {
       id: "bigcommerce-to-shopify-migration",
       title: "How to Migrate From BigCommerce to Shopify: A Step by Step Guide",
@@ -1792,6 +1797,7 @@ export const blogPosts = [
       <h2 id="step-5-what-should-you-test-before-you-go-live">Step 5: What should you test before you go live?</h2>
       <p>Test the full buying journey with real orders before you go live. Try every payment method, a discount, and a refund, and do it on mobile as well as desktop. Most launch problems hide in checkout, not on product pages.</p>
       <p>Check shipping zones and taxes on orders to each area you sell to. Read the notification emails a customer would receive, from order confirmation to shipping updates. Fix anything that looks wrong before real customers see it.</p>
+      <p>The testing discipline is the same on every platform move. Our <a href="/blog/magento-to-shopify-migration-checklist">Magento to Shopify migration checklist</a> lays out the full pre launch and post launch check sequence, and most of it applies to a BigCommerce move word for word, because the risks live in redirects, data and search visibility, not in the source platform.</p>
       <h2 id="when-should-you-get-help-with-the-move">When should you get help with the move?</h2>
       <p>A small, simple catalog suits a careful DIY move with an import app. If you can audit, test and set up redirects with confidence, you can handle that kind of move yourself. Take your time and follow the steps above in order.</p>
       <p>Option heavy catalogs, customer groups or real ranking content are where help earns its fee. Those are the areas where one mapping mistake can cost sales or traffic. Our <a href="/services/shopify-migration-services">Shopify migration services</a> cover the audit, the data move and the redirect map for stores in that position.</p>
@@ -1805,7 +1811,7 @@ export const blogPosts = [
       <p><strong>Will rankings drop?</strong>
       A small temporary dip is possible during any platform change. A complete redirect map prevents lasting losses. Recording your baseline before the move lets you check and fix any page that slips.</p>
       `
-    },,
+    },
     {
       id: "squarespace-wix-to-shopify-migration",
       title: "Switching From Squarespace or Wix to Shopify: What Moves and What Does Not",
@@ -1838,6 +1844,7 @@ export const blogPosts = [
       <p>The switch runs in a simple order, and each step protects the next one. First, audit what you have, so nothing important is missed. Second, export your products and customers from your current platform.</p>
       <p>Third, build the Shopify store and theme. Fourth, import your data and check it with care, product by product. Fifth, set redirects for the URLs that matter, then test real orders from start to finish.</p>
       <p>Last, point your domain to Shopify once testing passes. Your old site keeps working until that final step. Most problems come from rushing the checks, not from the move itself.</p>
+      <p>Whichever platform you are leaving, the launch checks follow the same pattern. Our <a href="/blog/magento-to-shopify-migration-checklist">step by step migration checklist</a> was written for Magento moves, but its redirect, testing and post launch checks protect a Squarespace or Wix move in exactly the same way.</p>
       <h2 id="when-should-you-not-move">When should you NOT move?</h2>
       <p>Do not move if selling is still a small side part of your site. A hobby store with a handful of products, on a site that is mostly a portfolio or brochure, may be better staying where it is. Moving costs time and money with little gain in that case.</p>
       <p>Move when selling is becoming the main job of the site. That is when stronger product handling, order handling and checkout control start to pay back the effort. Be honest about which side of that line your store sits on.</p>
@@ -1852,7 +1859,7 @@ export const blogPosts = [
       <p><strong>Is Shopify harder to use than Squarespace or Wix?</strong>
       It is different, not simply harder. Product and order handling is stronger on Shopify, which makes daily selling easier as orders grow. Design freedom works inside a theme, so you trade free layout control for a store built for selling.</p>
       `
-    },,
+    },
     {
       id: "what-happens-when-nobody-maintains-your-shopify-store",
       title: "What Happens When Nobody Maintains Your Shopify Store",
@@ -4741,6 +4748,7 @@ export const blogPosts = [
       <h2 id="how-much-input-do-i-get-during-the-build">How much input do I get during the build?</h2>
       <p>As much as the process is designed to give you, which is why you should ask about it before signing. In our builds, input is structured rather than constant: you review wireframes before design begins, you review the design before development begins, and you review the finished test store before launch. Each stage includes agreed revision rounds, so feedback improves the store instead of restarting it.</p>
       <p>This structure protects both sides. Approving each stage before the next begins means surprises surface while they are cheap to fix, and it means your input lands where it has the most effect: direction early, details in the middle, polish at the end. What does not work is silent weeks followed by a long change list at launch, or daily redesign requests mid development. If a provider cannot describe their review points, expect exactly that chaos.</p>
+      <p>Design decides how the store looks and flows. Turning that design into a working store is development work: custom sections, app setup and the technical details underneath. Our <a href="/services/shopify-development-services">Shopify development services</a> cover that build side, so the design you approve is the store that actually ships.</p>
       <h2 id="faqs">Frequently asked questions</h2>
       <p><strong>What does a Shopify store design service include?</strong>
       A full build: discovery and wireframes, design of the homepage, collection and product pages, theme development, complete store setup including payments, shipping, taxes and policies, product loading, testing, launch support, and training. A quote covering only a theme and a logo is not a full build.</p>
@@ -5032,6 +5040,7 @@ export const blogPosts = [
         <li><strong>Launch at a quiet time</strong> and keep the old theme published in your theme library, so you can roll back in minutes if something unexpected appears.</li>
       </ol>
       <p>After launch, compare conversion and revenue per session against the same days before the change, allowing for normal weekly patterns. Give a refresh or new theme a few weeks of data before judging it, unless something is plainly broken.</p>
+      <p>Testing is where a redesign stops being a design exercise and becomes a build. Theme work, custom sections and app compatibility are development tasks, and our <a href=\"/services/shopify-development-services\">Shopify development services</a> are where that side of a redesign is handled when a store needs more than a visual refresh.</p>
       <h2 id=\"faqs\">Frequently asked questions</h2>
       <p><strong>Should I refresh my theme or rebuild my whole store?</strong>
       Refresh when your theme is current and the problems are visual or structural. Move to a new theme when the theme is old or limiting. Rebuild only when the problems are structural, such as navigation that no longer fits the catalog or a full rebrand.</p>
@@ -5270,6 +5279,7 @@ export const blogPosts = [
       <p>What can hurt is a careless switch. If the new theme renders different heading structures, drops content sections your old theme had, or loads so slowly that your page experience scores fall, rankings can follow. Those are quality changes, not theme changes, and they are avoidable with the checklist further down this page. Owners asking whether they should edit their homepage SEO settings or change the whole theme are usually dealing with two very different jobs, and we cover that difference below as well.</p>
       <h2 id="why-do-rankings-dip-after-a-theme-change">Why do rankings dip after a theme change?</h2>
       <p>Three reasons explain almost every dip owners report:</p>
+        <img src="/blog/does-changing-your-shopify-theme-hurt-seo-1.webp" alt="Line chart showing a short rankings dip and recovery after a theme change" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <ul>
         <li><strong>Google has to recrawl and reprocess every page.</strong> The HTML changed, the internal layout changed, and the text may sit in a different order. Until Google works through the new version, positions shuffle. This is normal and temporary.</li>
         <li><strong>Something structural changed without anyone noticing.</strong> A product title that was an H1 in the old theme might be an H2 in the new one. A collection description that sat above the products might now sit below them, or be missing entirely. A blog template might render articles with a different heading order. Each change is small; together they tell Google the pages are different from the ones it ranked.</li>
@@ -5281,6 +5291,7 @@ export const blogPosts = [
       <p>Judge the switch after that window, and judge it on the right metric. A two week ranking wobble that settles back, paired with better conversion on the new design, is a good trade. Traffic that is still falling after a month is not a dip, it is a symptom, and it means something from the checklist below was missed. Check Search Console for dropped pages, changed titles and crawl problems before assuming the theme itself is at fault.</p>
       <h2 id="what-should-you-check-before-and-after-switching-themes">What should you check before and after switching themes?</h2>
       <p>Work through this list and a theme change becomes a routine job instead of a gamble:</p>
+        <img src="/blog/does-changing-your-shopify-theme-hurt-seo-2.webp" alt="Checklist with the first items ticked before a theme switch" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <table>
         <thead>
           <tr>
@@ -5342,6 +5353,7 @@ export const blogPosts = [
       <p>The honest exception is narrow. If you have never used Shopify and want a cheap sandbox to learn the admin, a pre built store teaches you where things are. Treat the price as tuition, expect to rebuild everything, and never confuse it with buying a business.</p>
       <h2 id="what-do-you-actually-get-when-you-buy-one">What do you actually get when you buy one?</h2>
       <p>Sellers vary, but the pattern across the market is consistent enough to describe plainly:</p>
+        <img src="/blog/are-pre-built-shopify-stores-worth-it-1.webp" alt="Glossy shopfront on the outside and bare shelves behind the counter" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <table>
         <thead>
           <tr>
@@ -5360,6 +5372,7 @@ export const blogPosts = [
       <p>Notice that nothing in the right hand column is worthless as a starting point. A theme and some settings are a fine afternoon of work. The problem is the price and the promise: you are paying business prices for setup work, sold as if the business came with it.</p>
       <h2 id="what-about-the-ai-built-stores-in-the-ads">What about the AI built stores in the ads?</h2>
       <p>The newer version of the same offer uses AI to generate the store: AI picks the niche, writes the copy and builds the pages while you watch. It is faster and the copy reads better than the old templates. It changes nothing that matters. The products are still untested, the supplier relationship is still not yours, the store still has no traffic, and the pages still describe products in generic words that could sit on any store. AI made the container cheaper to produce, which mostly benefits the person selling containers.</p>
+        <img src="/blog/are-pre-built-shopify-stores-worth-it-2.webp" alt="Robot arm assembling identical storefront models on a workbench" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <p>There is also a sameness problem. When thousands of buyers generate stores from the same tools with the same prompts, the stores look alike, sell alike and compete with each other on identical products. A store that looks like everyone else's has to win on price, which is the one contest a new store cannot afford.</p>
       <h2 id="what-is-missing-that-actually-makes-the-sales">What is missing that actually makes the sales?</h2>
       <p>Everything that decides whether a store earns:</p>
@@ -5420,6 +5433,7 @@ export const blogPosts = [
       <p>From there, the work is specific to your store, because no two stores are slow for the same reason. One store is dragged down by a hero video. Another carries fourteen apps, nine of which the owner forgot existed. A third has a theme full of code left behind by deleted apps. A service that quotes you a fixed list of tasks before looking at your store is telling you, in advance, that your store's actual problems are not part of the plan.</p>
       <h2 id="what-does-the-work-look-like-step-by-step">What does the work look like, step by step?</h2>
       <p>The sequence below is the shape of the real job, and it is the same sequence our own audit checklist follows:</p>
+        <img src="/blog/what-does-shopify-store-optimization-include-1.webp" alt="Speed gauge showing before and after needle positions" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <ol>
         <li><strong>Measure first.</strong> Record speed and load numbers for the homepage, a collection and top product pages, on mobile, before touching anything.</li>
         <li><strong>Fix the hero and largest contentful paint.</strong> The biggest element at the top of your page decides how fast the page feels. In one case owners discuss often, fixing a hero image that was loading lazily, when it should load first, took the largest contentful paint from 3.5 seconds to 1.2 seconds. One fix, honestly measured.</li>
@@ -5432,6 +5446,7 @@ export const blogPosts = [
       </ol>
       <h2 id="what-does-a-200-dollar-gig-usually-leave-out">What does a $200 gig usually leave out?</h2>
       <p>Compare any offer you receive against this table. The right hand column is not a caricature; it is what owners consistently report receiving from the cheapest offers:</p>
+        <img src="/blog/what-does-shopify-store-optimization-include-2.webp" alt="Thin envelope beside a thick folder of optimization work" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <table>
         <thead>
           <tr>
@@ -5494,9 +5509,11 @@ export const blogPosts = [
       <p>Anyone offering to "integrate your local gateway manually" is offering one of the workarounds described below, usually the external checkout, without naming its costs. Ask them to say plainly where the customer will be when they enter their card details. If the answer is anywhere other than Shopify checkout, you are not buying an integration.</p>
       <h2 id="why-does-shopify-not-allow-manual-gateway-integration">Why does Shopify not allow manual gateway integration?</h2>
       <p>Because payments are the highest risk part of the platform. Card data handling carries legal obligations, fraud exposure and chargeback rules, and Shopify keeps all of it inside infrastructure it controls and certifies. Letting arbitrary code touch card details inside checkout would make that certification impossible. The same closure is why checkout customization is limited on standard plans: the page where money moves is the page Shopify protects most.</p>
+        <img src="/blog/can-you-add-a-custom-payment-gateway-to-shopify-1.webp" alt="Control panel with one big lever and rows of locked switches" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <p>The practical effect for owners is a trade. You give up the freedom to use any processor you like, and in exchange checkout security, fraud screening and compliance are Shopify's problem rather than yours. Whether that trade suits you depends on how important one specific gateway is to your market, which is why this question matters most to stores selling in countries where a local method dominates.</p>
       <h2 id="what-are-the-four-real-routes-to-taking-payments">What are the four real routes to taking payments?</h2>
       <p>Every store taking money on Shopify is using one of these four, whether they know it or not:</p>
+        <img src="/blog/can-you-add-a-custom-payment-gateway-to-shopify-2.webp" alt="Four signposts at a crossroads pointing in four directions" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <ol>
         <li><strong>Shopify Payments.</strong> The built in processor, available in supported countries. Lowest friction, no additional transaction fee from Shopify, and the default answer for most stores.</li>
         <li><strong>An approved third party gateway for your country.</strong> Shopify publishes the list per country in your payment settings. If your local gateway is on it, connecting it is a settings job: your account with the provider, your credentials, a test order. This is the first thing to check, because owners often assume their gateway is unsupported when it is already listed.</li>
@@ -5553,6 +5570,7 @@ export const blogPosts = [
       <p>Your plan subscription and your app subscriptions are real costs too, but they are fixed monthly amounts, not per order fees. Mixing them into a per order percentage is how fee discussions go wrong, so this guide keeps them out of the worked example and your own maths should too. Count them separately, against your monthly order volume.</p>
       <h2 id="what-do-the-fees-look-like-on-a-real-order">What do the fees look like on a real order?</h2>
       <p>Here is the full stack, using only the published figures above. Assumptions, stated plainly: the store is on the Basic plan, prices are Shopify's published US rates, the PayPal rate is PayPal's standard published online rate, and the conversion row assumes a US store paid out in dollars for an order taken in another currency.</p>
+        <img src="/blog/shopify-fees-explained-1.webp" alt="Stacked bar chart comparing fees on a small order and a large order" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <table>
         <thead>
           <tr>
@@ -5598,6 +5616,7 @@ export const blogPosts = [
       <h2 id="faqs">Frequently asked questions</h2>
       <p><strong>Is 5.6 percent per order normal on Shopify?</strong>
       On the Basic plan with small average orders and a significant share of PayPal payments, yes. It is a blend of the card rate, fixed per order amounts, PayPal's rate and sometimes currency conversion, not a single Shopify charge. Stores with bigger orders or all card payments see less.</p>
+        <img src="/blog/shopify-fees-explained-2.webp" alt="Balance scale with coins on one side and a shopping bag on the other" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <p><strong>Does Shopify take a cut of every sale?</strong>
       Only in one specific case: if you take payment through an outside gateway instead of Shopify Payments, Shopify charges a third party transaction fee of 2 percent on Basic, 1 percent on Grow and 0.6 percent on Advanced. With Shopify Payments active, Shopify itself adds no per order fee on top of the card processing rate.</p>
       <p><strong>Why is my percentage higher than the advertised card rate?</strong>
@@ -5634,6 +5653,7 @@ export const blogPosts = [
       <p>The honest test is your own before and after. Owners who install these apps typically see a lab score move a little and real loading feel unchanged, because the score is measured in conditions that reward the tricks these apps play. Your customers' phones, on real connections, in your real pages full of app code, are the measurement that counts.</p>
       <h2 id="what-does-a-speed-app-actually-do">What does a speed app actually do?</h2>
       <p>Most speed apps combine some or all of these techniques, and it is worth knowing what each one costs:</p>
+        <img src="/blog/why-speed-apps-slow-your-store-down-1.webp" alt="Web page window covered in small plugin blocks like barnacles" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <ul>
         <li><strong>Script delaying.</strong> The app holds back JavaScript until the visitor interacts with the page. Scores improve because the test never interacts. Real visitors can meet popups, chat widgets and review sections that wake up late or misbehave, and analytics can miss the first moments of a visit.</li>
         <li><strong>Page preloading.</strong> The app guesses which page you will visit next and loads it early. On fast connections this feels quick; on slow ones it spends the visitor's bandwidth on pages they may never open, competing with the page they are actually reading.</li>
@@ -5645,6 +5665,7 @@ export const blogPosts = [
       <p>This is why the fix is subtraction, not addition. In our <a href="/blog/shopify-store-audit-checklist">store audit checklist</a>, the speed section is mostly a removal list: apps to delete, code to clean, images to resize. Stores get faster when things leave.</p>
       <h2 id="what-actually-makes-a-shopify-store-faster">What actually makes a Shopify store faster?</h2>
       <p>The fixes that work are unglamorous and mostly free:</p>
+        <img src="/blog/why-speed-apps-slow-your-store-down-2.webp" alt="Clean web page window with removed plugin blocks in a bin beside it" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <ol>
         <li><strong>Load the hero image first, never lazily.</strong> Your largest contentful paint is usually the big image at the top of the homepage or product page. Browsers are often told to lazy load it, which delays the one element that decides how fast the page feels. Owners report dramatic results from this single correction: in one widely discussed case, fixing the hero image loading took the largest contentful paint from 3.5 seconds to 1.2 seconds.</li>
         <li><strong>Right size every image.</strong> Upload images at the size they display, compressed. A 4000 pixel photo shown at 800 pixels is four times the work for no benefit.</li>
@@ -5707,8 +5728,10 @@ export const blogPosts = [
         </tbody>
       </table>
       <p>These are genuine advantages, and they cluster in one kind of business: large, complex, often B2B, with the technical staff to run serious software. Community debate usually puts the revenue border somewhere around eight figures a year, with B2B complexity able to pull the border lower. Treat that figure as market talk rather than a rule, but the shape of it is right: the more your store resembles an enterprise system, the more Magento's case strengthens.</p>
+        <img src="/blog/shopify-vs-magento-when-magento-still-wins-1.webp" alt="Control panel with many open dials switches and levers" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <h2 id="where-does-shopify-win">Where does Shopify win?</h2>
       <p>Shopify wins the running of the store. Hosting is handled and fast. Security patches are Shopify's job, applied without your involvement. The platform updates underneath you without a developer project every time. Checkout is maintained, tested and improved by the platform, including the fraud screening most stores could never build. For a store without a technical team, these are not conveniences; they are the difference between a store that is looked after and a store that is quietly rotting.</p>
+        <img src="/blog/shopify-vs-magento-when-magento-still-wins-2.webp" alt="Calendar losing coins through a crack beside an intact calendar with a shield" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <p>The cost argument owners actually make is about maintenance, not licence fees, since Magento's software itself can be free. In community discussions, one owner reported paying $7,000 a month to maintain a Magento store against about $2,000 a month for Shopify Plus, and migration projects were quoted in ranges like $15,000 to $30,000, with one owner reporting maintenance costs down 70 percent after moving. Those are individual reports, not benchmarks, but they explain why the migration question keeps coming from Magento owners rather than the other way round: the pain is the monthly retainer for standing still, and it grows with every extension and customization the store carries.</p>
       <h2 id="what-decides-it-for-most-stores">What decides it for most stores?</h2>
       <ul>
@@ -5764,8 +5787,10 @@ export const blogPosts = [
         <li><strong>Check the cart address.</strong> Visiting the store's address with /cart at the end opens Shopify's familiar cart page structure on a Shopify store.</li>
       </ul>
       <p>Any two of these together are conclusive. The checkout test alone is nearly always enough on its own.</p>
+        <img src="/blog/how-to-tell-if-a-website-is-built-on-shopify-1.webp" alt="Browser window with a code panel and one highlighted line under a magnifier" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <h2 id="how-do-you-find-out-which-theme-a-store-uses">How do you find out which theme a store uses?</h2>
       <p>The theme name sits in the page source, in the Shopify.theme entry mentioned above, and the detector tool reads the same place automatically. Knowing the theme name tells you the starting point of the design, which is genuinely useful research: if three stores you admire all began from the same theme, that theme deserves a look for your own build.</p>
+        <img src="/blog/how-to-tell-if-a-website-is-built-on-shopify-2.webp" alt="Row of houses with the same architecture and different finishes" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <p>Keep the finding in proportion, though. The theme is the foundation, not the house. A well customized store may share almost nothing visible with its theme's demo, and a poor store can sit on an excellent theme. When owners tell us they want "that store's theme", the useful conversation is about what the store actually does well: its product photography, its page structure, its trust signals. Those are choices, and choices copy better than themes do. Our <a href="/blog/shopify-redesign-signs-2026">guide to redesign signs</a> covers how to judge whether your own store needs that level of change.</p>
       <h2 id="what-can-you-not-tell-from-the-outside">What can you not tell from the outside?</h2>
       <p>Honesty about the limits saves wasted research. You cannot see a store's sales, its conversion rate or its traffic from outside, whatever any tool implies. You cannot reliably tell which plan a store is on, since most plan differences live in the admin and in rates, not on the storefront. You can sometimes spot individual apps from their visible widgets and code footprints, but never the full list, and never what the store pays for them. And you cannot see the part that usually matters most: the supplier, the margins and the advertising behind the storefront. Two stores can share a theme and a product type while one earns and the other loses, and the difference is invisible from the pavement.</p>
@@ -5824,6 +5849,7 @@ export const blogPosts = [
         </tbody>
       </table>
       <p>Two rows deserve a sentence each. The WooCommerce cost line surprises people because the software is free; the bill arrives as hosting, plugins and maintenance time instead, which is why our guide to <a href="/blog/export-shopify-to-woocommerce">moving between Shopify and WooCommerce</a> counts three years of costs, not three months. And the Shopify fee line is the one owners most often misread, so we worked it in full in our guide to <a href="/blog/shopify-fees-explained">Shopify fees and the 5.6 percent question</a>: the per order percentage is a blend you can lower, not a fixed tax.</p>
+        <img src="/blog/which-platform-should-your-store-be-on-1.webp" alt="Five different doors in a row with warm light behind them" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <h2 id="how-do-you-choose-based-on-where-your-store-is-now">How do you choose based on where your store is now?</h2>
       <ul>
         <li><strong>Starting out.</strong> Shopify, unless your business is really a content site with a shop attached, in which case WooCommerce keeps everything in one WordPress home. Start cheap, keep the setup simple, and spend your energy on the product and the first traffic. The platform decision can be revisited when there is revenue to protect; the product decision cannot.</li>
@@ -5836,6 +5862,7 @@ export const blogPosts = [
       </ul>
       <h2 id="when-does-switching-platforms-make-sense">When does switching platforms make sense?</h2>
       <p>Switching makes sense when the platform is the problem: when its costs, limits or upkeep are measurably hurting the store, and when the new platform removes that specific problem. It does not make sense when the store is the problem. Low sales caused by a weak offer, thin product pages or no traffic will follow you to any platform, and a migration will spend real money to learn that. Platform moves also carry real work and real risk: every URL changes, so a redirect map protects your search positions, some data and features will not move one to one, and high revenue stores often run both platforms in parallel for a month or two to make the switch safely.</p>
+        <img src="/blog/which-platform-should-your-store-be-on-2.webp" alt="Half built bridge between two cliffs with a checklist and measuring tape" style="height: auto; border-radius: 16px; display: inline-block; border: 1px solid rgba(255,255,255,0.1); max-width: 100%;" />
       <p>The owners who switch well share one habit: they can name, in a sentence, the problem the move solves, in numbers if possible. "Our maintenance retainer costs more than the new platform and a maintenance plan combined" is a reason. "A nicer platform" is not. If you cannot write that sentence yet, the next step is not a migration quote, it is a diagnosis of the store you have.</p>
       <h2 id="faqs">Frequently asked questions</h2>
       <p><strong>Which platform should your store be on?</strong>
