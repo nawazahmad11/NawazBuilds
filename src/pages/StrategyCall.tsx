@@ -27,6 +27,7 @@ const StrategyCallForm = () => { // Name changed to match purpose
   const [form, setForm] = useState({
     name: "",
     email: "",
+    website: "",
     whatsapp: "",
     hasStore: "",
     revenueGoal: "",
@@ -61,7 +62,7 @@ const StrategyCallForm = () => { // Name changed to match purpose
       revenue_goal: form.revenueGoal,
       ready_to_invest: form.readyToInvest,
       package_selected: selectedPlan,
-      customer_message: form.message,
+      customer_message: form.website ? `Store: ${form.website}\n\n${form.message}` : form.message,
       source,
       funnel_step: "booking",
     });
@@ -153,6 +154,22 @@ const StrategyCallForm = () => { // Name changed to match purpose
                   placeholder="you@company.com"
                 />
               </div>
+            </div>
+
+            {/* Store URL (optional) */}
+            <div>
+              <label className="text-sm font-medium mb-1.5 block">Your Store URL (optional)</label>
+              <div className="relative">
+                <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-white/40" />
+                <input
+                  type="url"
+                  value={form.website}
+                  onChange={(e) => handleChange("website", e.target.value)}
+                  className="w-full bg-secondary/50 border border-white/10 rounded-lg py-3 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/50 outline-none transition-all"
+                  placeholder="https://yourstore.com"
+                />
+              </div>
+              <p className="text-xs text-white/50 mt-1.5">We reply within 1 business day.</p>
             </div>
 
             {/* WhatsApp */}
