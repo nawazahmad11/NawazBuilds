@@ -50,6 +50,10 @@ const staticSeo: Record<string, SeoEntry> = {
     title: "Contact Nawaz Builds | Shopify Design and Development",
     description: "Contact Nawaz Builds for Shopify store design, development, migration or maintenance. Email info@nawazbuilds.com or book a strategy call.",
   },
+  "/services/shopify-development-services-usa": { title: "Shopify Development Services in the USA | Nawaz Builds", description: "Shopify design, development, migration and maintenance for US brands, delivered remotely. Full store design $299, maintenance $99 per month." },
+  "/services/shopify-development-services-uk": { title: "Shopify Development Services in the UK | Nawaz Builds", description: "Shopify design, development, migration and maintenance for UK brands, delivered remotely. Full store design $299, maintenance $99 per month." },
+  "/services/shopify-development-services-australia": { title: "Shopify Development Services in Australia | Nawaz Builds", description: "Shopify design, development, migration and maintenance for Australian brands, delivered remotely. Full store design $299, maintenance $99 per month." },
+  "/services/shopify-development-services-canada": { title: "Shopify Development Services in Canada | Nawaz Builds", description: "Shopify design, development, migration and maintenance for Canadian brands, delivered remotely. Full store design $299, maintenance $99 per month." },
   "/blog": {
     title: "Shopify Growth Blog | Nawaz Builds",
     description:

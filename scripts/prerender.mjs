@@ -36,6 +36,10 @@ const EXTRA_ROUTES = [
   "/pricing",
   "/about",
   "/contact",
+  "/services/shopify-development-services-usa",
+  "/services/shopify-development-services-uk",
+  "/services/shopify-development-services-australia",
+  "/services/shopify-development-services-canada",
 ];
 
 const routes = [...new Set([...loadRoutesFromSitemap(), ...EXTRA_ROUTES])];

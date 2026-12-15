@@ -125,6 +125,10 @@ const Footer = () => {
                 <li><Link to="/services/shopify-app-development-services" className="hover:text-[#f9a825] transition-colors">App Development</Link></li>
                 <li><Link to="/services/shopify-plus-development-services" className="hover:text-[#f9a825] transition-colors">Plus Development</Link></li>
                 <li><Link to="/services/shopify-development-services-dubai" className="hover:text-[#f9a825] transition-colors">Dubai</Link></li>
+                <li><Link to="/services/shopify-development-services-usa" className="hover:text-[#f9a825] transition-colors">USA</Link></li>
+                <li><Link to="/services/shopify-development-services-uk" className="hover:text-[#f9a825] transition-colors">UK</Link></li>
+                <li><Link to="/services/shopify-development-services-australia" className="hover:text-[#f9a825] transition-colors">Australia</Link></li>
+                <li><Link to="/services/shopify-development-services-canada" className="hover:text-[#f9a825] transition-colors">Canada</Link></li>
                 <li><Link to="/services/app-api-sync" className="hover:text-[#f9a825] transition-colors">Integration & App Sync</Link></li>
                 <li><Link to="/services/checkout-flow" className="hover:text-[#f9a825] transition-colors">Checkout Flow</Link></li>
                 <li><Link to="/services/mobile-first-ux" className="hover:text-[#f9a825] transition-colors">Mobile First UX</Link></li>

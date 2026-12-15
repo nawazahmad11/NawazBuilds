@@ -21,6 +21,10 @@ const NotFound = lazy(() => import("./pages/NotFound"));
 const Pricing = lazy(() => import("./pages/Pricing"));
 const About = lazy(() => import("./pages/About"));
 const Contact = lazy(() => import("./pages/Contact"));
+const ShopifyUsa = lazy(() => import("./pages/ShopifyUsa"));
+const ShopifyUk = lazy(() => import("./pages/ShopifyUk"));
+const ShopifyAustralia = lazy(() => import("./pages/ShopifyAustralia"));
+const ShopifyCanada = lazy(() => import("./pages/ShopifyCanada"));
 const BlogPage = lazy(() => import("./pages/BlogPage"));
 
 const BlogPostDetail = lazy(() => import("./pages/BlogPostDetail"));
@@ -81,6 +85,10 @@ const App = () => (
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/services/shopify-development-services-usa" element={<ShopifyUsa />} />
+          <Route path="/services/shopify-development-services-uk" element={<ShopifyUk />} />
+          <Route path="/services/shopify-development-services-australia" element={<ShopifyAustralia />} />
+          <Route path="/services/shopify-development-services-canada" element={<ShopifyCanada />} />
 
           {/* Conversion thank you page */}
           <Route path="/thank-you" element={<ThankYouDone />} />
