@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -13,47 +14,47 @@ import SeoManager from "./components/SeoManager";
 // Pages
 import Home from "./pages/Home";
 
-import StrategyCallForm from "./pages/StrategyCall";
-import ThankYouDone from "./components/ThankYouDone";
+const StrategyCallForm = lazy(() => import("./pages/StrategyCall"));
+const ThankYouDone = lazy(() => import("./components/ThankYouDone"));
 
-import NotFound from "./pages/NotFound";
-import BlogPage from "./pages/BlogPage";
+const NotFound = lazy(() => import("./pages/NotFound"));
+const BlogPage = lazy(() => import("./pages/BlogPage"));
 
-import BlogPostDetail from "./pages/BlogPostDetail";
-import ToolsPage from "./pages/Tools";
+const BlogPostDetail = lazy(() => import("./pages/BlogPostDetail"));
+const ToolsPage = lazy(() => import("./pages/Tools"));
 
-import AuditPopup from "./components/AuditPopup";
-import WhatsAppButton from "./components/WhatsAppButton";
+const AuditPopup = lazy(() => import("./components/AuditPopup"));
+const WhatsAppButton = lazy(() => import("./components/WhatsAppButton"));
 
-import CaseStudyDetail from "./pages/CaseStudyDetail";
+const CaseStudyDetail = lazy(() => import("./pages/CaseStudyDetail"));
 
-import PrivacyPolicy from "./pages/PrivacyPolicy";
-import TermsOfService from "./pages/TermsOfService";
-import RefundPolicy from "./pages/RefundPolicy";
+const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
+const TermsOfService = lazy(() => import("./pages/TermsOfService"));
+const RefundPolicy = lazy(() => import("./pages/RefundPolicy"));
 
-import ShopifyLiquidService from './pages/services/ShopifyLiquidService';
+const ShopifyLiquidService = lazy(() => import("./pages/services/ShopifyLiquidService"));
 
-import MobileFirstUxService from './pages/services/mobile-first-ux';
-import VisualStorytellingService from './pages/services/visual-storytelling';
-import AppApiSyncService from './pages/services/app-api-sync';
-import CheckoutFlowService from './pages/services/checkout-flow';
-import ShopifyMaintenanceServices from './pages/services/shopify-maintenance-services';
-import ShopifyStoreAudit from './pages/services/shopify-store-audit';
-import ShopifyMigrationServices from './pages/services/shopify-migration-services';
-import ShopifyThemeCustomizationServices from './pages/services/shopify-theme-customization-services';
-import ShopifyConsultingServices from './pages/services/shopify-consulting-services';
-import ShopifySpeedOptimizationServices from './pages/services/shopify-speed-optimization-services';
-import ShopifyStoreManagementServices from './pages/services/shopify-store-management-services';
-import ShopifyDevelopmentServices from './pages/services/shopify-development-services';
-import HireShopifyDeveloper from './pages/services/hire-shopify-developer';
-import ShopifyAppDevelopmentServices from './pages/services/shopify-app-development-services';
-import ShopifyPlusDevelopmentServices from './pages/services/shopify-plus-development-services';
-import ShopifyDevelopmentServicesDubai from './pages/services/shopify-development-services-dubai';
-import MagentoToShopifyMigration from './pages/services/magento-to-shopify-migration';
-import WooCommerceToShopifyMigration from './pages/services/woocommerce-to-shopify-migration';
-import BigCommerceToShopifyMigration from './pages/services/bigcommerce-to-shopify-migration';
-import WixSquarespaceToShopifyMigration from './pages/services/wix-squarespace-to-shopify-migration';
-import ShopifyDevelopmentPartnerForAgencies from './pages/services/shopify-development-partner-for-agencies';
+const MobileFirstUxService = lazy(() => import("./pages/services/mobile-first-ux"));
+const VisualStorytellingService = lazy(() => import("./pages/services/visual-storytelling"));
+const AppApiSyncService = lazy(() => import("./pages/services/app-api-sync"));
+const CheckoutFlowService = lazy(() => import("./pages/services/checkout-flow"));
+const ShopifyMaintenanceServices = lazy(() => import("./pages/services/shopify-maintenance-services"));
+const ShopifyStoreAudit = lazy(() => import("./pages/services/shopify-store-audit"));
+const ShopifyMigrationServices = lazy(() => import("./pages/services/shopify-migration-services"));
+const ShopifyThemeCustomizationServices = lazy(() => import("./pages/services/shopify-theme-customization-services"));
+const ShopifyConsultingServices = lazy(() => import("./pages/services/shopify-consulting-services"));
+const ShopifySpeedOptimizationServices = lazy(() => import("./pages/services/shopify-speed-optimization-services"));
+const ShopifyStoreManagementServices = lazy(() => import("./pages/services/shopify-store-management-services"));
+const ShopifyDevelopmentServices = lazy(() => import("./pages/services/shopify-development-services"));
+const HireShopifyDeveloper = lazy(() => import("./pages/services/hire-shopify-developer"));
+const ShopifyAppDevelopmentServices = lazy(() => import("./pages/services/shopify-app-development-services"));
+const ShopifyPlusDevelopmentServices = lazy(() => import("./pages/services/shopify-plus-development-services"));
+const ShopifyDevelopmentServicesDubai = lazy(() => import("./pages/services/shopify-development-services-dubai"));
+const MagentoToShopifyMigration = lazy(() => import("./pages/services/magento-to-shopify-migration"));
+const WooCommerceToShopifyMigration = lazy(() => import("./pages/services/woocommerce-to-shopify-migration"));
+const BigCommerceToShopifyMigration = lazy(() => import("./pages/services/bigcommerce-to-shopify-migration"));
+const WixSquarespaceToShopifyMigration = lazy(() => import("./pages/services/wix-squarespace-to-shopify-migration"));
+const ShopifyDevelopmentPartnerForAgencies = lazy(() => import("./pages/services/shopify-development-partner-for-agencies"));
 
 const queryClient = new QueryClient();
 
@@ -66,6 +67,7 @@ const App = () => (
         <SeoManager />
         <ScrollToTop />
         <Header />
+        <Suspense fallback={null}>
         <Routes>
           {/* Homepage */}
           <Route path="/" element={<Home />} />
@@ -121,6 +123,7 @@ const App = () => (
           {/* 404 - Always keep this at the very bottom */}
           <Route path="*" element={<NotFound />} />
         </Routes>
+        </Suspense>
         <Footer />
 
         <AuditPopup />
