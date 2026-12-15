@@ -5878,5 +5878,200 @@ export const blogPosts = [
       <h2 id="still-unsure-get-your-own-store-checked-first">Still unsure? Get your own store checked first</h2>
       <p>Platform debates stay abstract until someone looks at your actual store. Our <a href="/services/shopify-store-audit">free Shopify store audit</a> reviews design, speed and the buying journey, and for stores on other platforms we will say plainly whether your problems are platform problems or store problems. If a move is genuinely right, our <a href="/services/shopify-migration-services">migration services</a> handle it with the redirect and checking work done properly. If it is not, you will have saved the cost of learning that the expensive way.</p>
       `
+    },
+    {
+      id: "shopify-development-agency-guide",
+      title: "Shopify Development Agency: What to Expect Before You Hire",
+      date: "December 15, 2026",
+      author: "Nawaz Ahmad",
+      category: "SHOPIFY DEVELOPMENT",
+      readTime: "5 min read",
+      image: "/blog/shopify-development-agency-cover.webp",
+      toc: [
+        { id: "what-does-a-shopify-development-agency-actually-do", title: "What does a Shopify development agency actually do?" },
+        { id: "what-should-you-check-before-you-hire", title: "What should you check before you hire?" },
+        { id: "how-do-you-compare-two-agencies-fairly", title: "How do you compare two agencies fairly?" },
+        { id: "what-does-a-good-build-process-look-like", title: "What does a good build process look like?" },
+        { id: "how-much-should-you-budget", title: "How much should you budget?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "ready-to-talk-to-a-shopify-development-agency", title: "Ready to talk to a Shopify development agency?" }
+      ],
+      content: `
+<p>A Shopify development agency should turn your store problems into a clear build plan, with the scope, timeline and price in writing before work starts. That is the short answer. The rest of this guide shows you how to judge an agency before you hire one, what a good process looks like, and which warning signs mean you should walk away.</p>
+<h2 id="what-does-a-shopify-development-agency-actually-do">What does a Shopify development agency actually do?</h2>
+<p>A development agency builds and improves the working parts of your store. That includes theme work, custom sections, product and collection page changes, checkout related work within Shopify limits, app setup and integration, speed fixes, and migrations from other platforms. Good agencies also plan the work in the right order, so design, content and technical setup support each other instead of fighting each other.</p>
+<p>What an agency should not do is sell you work you do not need. If a free theme and a small change solve your problem, a honest agency says so. If your real problem is traffic or product pricing, development alone will not fix it, and a honest agency says that too.</p>
+<h2 id="what-should-you-check-before-you-hire">What should you check before you hire?</h2>
+<p>Check the process first and the portfolio second. A beautiful portfolio tells you what a store looks like. The process tells you whether your project will finish on time and whether you will understand what you paid for.</p>
+<table><thead><tr><th>Check</th><th>Good sign</th><th>Warning sign</th></tr></thead><tbody>
+<tr><td>Scope</td><td>Pages, features and exclusions written clearly</td><td>Vague promises with no written scope</td></tr>
+<tr><td>Price</td><td>Fixed price or clear rate before work starts</td><td>Price only after work has started</td></tr>
+<tr><td>Timeline</td><td>Milestones with dates and review points</td><td>One final date with no checkpoints</td></tr>
+<tr><td>Proof</td><td>Real stores with project detail you can verify</td><td>Screenshots with no store names or links</td></tr>
+<tr><td>Access</td><td>They ask for staff access with limited permissions</td><td>They ask for your owner password</td></tr>
+<tr><td>Support</td><td>Clear maintenance path after launch</td><td>No plan for updates or fixes after launch</td></tr>
+</tbody></table>
+<h2 id="how-do-you-compare-two-agencies-fairly">How do you compare two agencies fairly?</h2>
+<p>Give both agencies the same brief and compare the same things. Ask each one what is included, what is excluded, how many revision rounds you get, who will actually do the work, and what happens if something breaks after launch. The cheaper quote is often cheaper because something important is missing, such as mobile testing, speed work, or training for your team.</p>
+<p>Also ask what they need from you. A good agency asks for your product data, brand assets, shipping rules and payment setup early. If nobody asks about these things, the launch date will slip later when the missing pieces appear.</p>
+<h2 id="what-does-a-good-build-process-look-like">What does a good build process look like?</h2>
+<p>First comes a short audit or discovery call, so the agency understands your store, your products and your goals. Next comes a written plan with scope, price and timeline. Then the build happens on a draft theme or a development store, never directly on your live theme without a backup. You review the work at agreed points, test on mobile and desktop, and only then does the new theme go live.</p>
+<p>After launch, the work is not finished. Apps update, themes update, and small issues appear when real customers use the store. That is why we pair development with <a href="/services/shopify-maintenance-services">Shopify maintenance services</a>, so the store stays fast, updated and selling.</p>
+<h2 id="how-much-should-you-budget">How much should you budget?</h2>
+<p>Budget depends on scope, not on the word agency. A focused theme build costs far less than a fully custom build with integrations. At NawazBuilds, full store design starts at a published $299 on a strong theme foundation, and larger custom work is priced by scope after a short review. Whatever agency you choose, insist on seeing the starting price and what changes it. Our guide on <a href="/blog/shopify-store-development-cost">Shopify store development cost</a> explains the main cost drivers in plain language.</p>
+<h2 id="faqs">Frequently asked questions</h2>
+<h3>Do I need an agency, or is a freelancer enough?</h3>
+<p>For one defined task, a freelancer can be enough. For a full build, a migration, or ongoing work across design, development and maintenance, an agency gives you one accountable team. Our comparison of <a href="/blog/shopify-agency-vs-shopify-developer">Shopify agency vs Shopify developer</a> helps you decide.</p>
+<h3>How long does a typical build take?</h3>
+<p>It depends on scope and how ready your content is. A focused store build can move quickly when products, images and policies are ready. Custom features and integrations add time. Any agency should give you milestones, not only a final date.</p>
+<h3>Will my store stay online during the build?</h3>
+<p>Yes, when the work is done properly. Development happens on a draft theme or a separate development store, and your live store keeps selling until you approve the switch.</p>
+<h2 id="ready-to-talk-to-a-shopify-development-agency">Ready to talk to a Shopify development agency?</h2>
+<p>Our <a href="/services/shopify-development-services">Shopify development services</a> start with a clear scope and a fixed plan, so you know what will be built, what it costs, and when it will be ready. Tell us about your store and we will reply with honest next steps.</p>
+`
+    },
+    {
+      id: "hire-shopify-developer-guide",
+      title: "Hire a Shopify Developer: Questions to Ask First",
+      date: "December 15, 2026",
+      author: "Nawaz Ahmad",
+      category: "SHOPIFY DEVELOPMENT",
+      readTime: "3 min read",
+      image: "/blog/hire-shopify-developer-cover.webp",
+      toc: [
+        { id: "what-should-you-define-before-you-hire", title: "What should you define before you hire?" },
+        { id: "which-questions-should-you-ask-first", title: "Which questions should you ask first?" },
+        { id: "how-do-you-check-a-developer-is-genuine", title: "How do you check a developer is genuine?" },
+        { id: "what-should-the-agreement-cover", title: "What should the agreement cover?" },
+        { id: "when-is-a-developer-not-enough", title: "When is a developer not enough?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "hire-a-shopify-developer-with-a-clear-scope", title: "Hire a Shopify developer with a clear scope" }
+      ],
+      content: `
+<p>Hiring a Shopify developer works best when the task, the access and the success measure are clear before work starts. Most bad hiring experiences are not caused by bad developers. They are caused by a vague brief, no testing plan, and no agreement about what done means. This guide gives you the questions to ask first, so you hire with confidence.</p>
+<h2 id="what-should-you-define-before-you-hire">What should you define before you hire?</h2>
+<p>Write down the exact task in one or two sentences. Then write down how you will know it works. For example, the task might be a new product page section, and success means it looks right on mobile, loads fast, and does not break the add to cart button. When success is defined, both sides can test the same thing.</p>
+<p>Also decide what access the developer needs. Shopify staff accounts let you grant limited permissions. A professional developer will never ask for your owner password, and you should never share it.</p>
+<h2 id="which-questions-should-you-ask-first">Which questions should you ask first?</h2>
+<table><thead><tr><th>Question</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>Have you done this exact task before?</td><td>Theme work, app work and checkout work are different skills</td></tr>
+<tr><td>How will you test the work?</td><td>Mobile, checkout and speed must be checked before launch</td></tr>
+<tr><td>Will you work on a draft theme?</td><td>Your live store should never be the testing ground</td></tr>
+<tr><td>What access do you need?</td><td>Least access keeps your store and customer data safe</td></tr>
+<tr><td>What is included and excluded?</td><td>Clear scope prevents surprise charges later</td></tr>
+<tr><td>What happens if something breaks?</td><td>You need a fix path after the work goes live</td></tr>
+</tbody></table>
+<h2 id="how-do-you-check-a-developer-is-genuine">How do you check a developer is genuine?</h2>
+<p>Ask for live store links, not only screenshots, and ask what part of each store they personally built. Ask how they handle theme updates after custom code is added, because custom code that blocks future updates becomes expensive later. A genuine developer answers these questions plainly and in writing.</p>
+<p>Start small when you can. One defined task with a clear success measure tells you more about working together than any sales call. If the small task goes well, larger work becomes a much safer decision.</p>
+<h2 id="what-should-the-agreement-cover">What should the agreement cover?</h2>
+<p>Cover the scope, the price or rate, the timeline, the number of revision rounds, and who owns the finished work. Cover testing too. Agree that the work will be checked on mobile and desktop, and that checkout will be tested before anything goes live. Put it in writing, even for small tasks. Short written agreements prevent most disputes.</p>
+<h2 id="when-is-a-developer-not-enough">When is a developer not enough?</h2>
+<p>A single developer suits a defined task. A full store build, a platform migration, or ongoing design, development and maintenance usually needs a team with one accountable lead. If your list keeps growing beyond one task, read our guide on <a href="/blog/shopify-development-agency-guide">what to expect from a Shopify development agency</a> before you hire.</p>
+<h2 id="faqs">Frequently asked questions</h2>
+<h3>Should I hire by the hour or by the project?</h3>
+<p>Project pricing suits defined tasks with a clear finish line. Hourly pricing suits open ended investigation and ongoing support. Either way, agree the scope and the reporting rhythm before work starts.</p>
+<h3>What access should I give a Shopify developer?</h3>
+<p>Give a staff account with only the permissions the task needs. Remove or reduce access when the work is finished. Never share your owner login.</p>
+<h3>How do I protect my live store during development?</h3>
+<p>Ask for work on a duplicate or draft theme, with a backup of the current theme kept untouched. Publish only after you have reviewed and tested the changes.</p>
+<h2 id="hire-a-shopify-developer-with-a-clear-scope">Hire a Shopify developer with a clear scope</h2>
+<p>Our <a href="/services/hire-shopify-developer">hire Shopify developer</a> page explains scope, process and how we test before launch. Send us the task and we will reply with a clear plan and price.</p>
+`
+    },
+    {
+      id: "shopify-maintenance-services-guide",
+      title: "Shopify Maintenance Services: What Should Be Included",
+      date: "December 15, 2026",
+      author: "Nawaz Ahmad",
+      category: "SHOPIFY MAINTENANCE",
+      readTime: "3 min read",
+      image: "/blog/shopify-maintenance-services-cover.webp",
+      toc: [
+        { id: "why-does-a-shopify-store-need-maintenance", title: "Why does a Shopify store need maintenance?" },
+        { id: "what-should-a-maintenance-service-include", title: "What should a maintenance service include?" },
+        { id: "what-should-maintenance-not-promise", title: "What should maintenance not promise?" },
+        { id: "how-often-should-maintenance-happen", title: "How often should maintenance happen?" },
+        { id: "how-much-does-shopify-maintenance-cost", title: "How much does Shopify maintenance cost?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "keep-your-store-fast-updated-and-selling", title: "Keep your store fast, updated and selling" }
+      ],
+      content: `
+<p>Shopify maintenance is the small regular work that keeps your store fast, updated and selling after launch. It prevents the expensive emergencies that happen when themes, apps and settings are left alone for months. This guide explains what a maintenance service should include, what it should not include, and how to judge whether a plan is worth paying for.</p>
+<h2 id="why-does-a-shopify-store-need-maintenance">Why does a Shopify store need maintenance?</h2>
+<p>Shopify handles the platform itself, including hosting and security updates. Your theme, your apps, your content and your settings are still yours to look after. Apps change their code, themes release new versions, and small errors creep in when products, discounts and pages are edited over time. Left alone, these small issues slow the store down and quietly cost sales. Our article on <a href="/blog/what-happens-when-nobody-maintains-your-shopify-store">what happens when nobody maintains your Shopify store</a> shows the pattern in detail.</p>
+<h2 id="what-should-a-maintenance-service-include">What should a maintenance service include?</h2>
+<table><thead><tr><th>Task</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>Theme and app updates</td><td>Compatibility, security and new features</td></tr>
+<tr><td>Speed checks</td><td>Slow pages lose buyers, especially on mobile</td></tr>
+<tr><td>Backup and monitoring</td><td>Fast recovery when something breaks</td></tr>
+<tr><td>Broken link and error checks</td><td>Dead pages waste traffic you already earned</td></tr>
+<tr><td>Checkout and form testing</td><td>The money path must work every day</td></tr>
+<tr><td>Small content and design fixes</td><td>Quick changes without a new project each time</td></tr>
+<tr><td>Monthly report in plain language</td><td>You see what was done and what needs attention</td></tr>
+</tbody></table>
+<h2 id="what-should-maintenance-not-promise">What should maintenance not promise?</h2>
+<p>Maintenance keeps a store healthy. It does not by itself create traffic, fix weak products, or replace marketing. A honest provider separates care work from growth work, so you know what each payment is for. If a plan promises sales growth from updates alone, ask hard questions before you pay.</p>
+<h2 id="how-often-should-maintenance-happen">How often should maintenance happen?</h2>
+<p>Monthly is the right rhythm for most stores. It is frequent enough to catch app and theme changes, and light enough to stay affordable. Stores with heavy custom code, frequent campaigns, or many apps may need checks more often. The plan should state the rhythm clearly, along with how urgent issues are handled between scheduled checks.</p>
+<h2 id="how-much-does-shopify-maintenance-cost">How much does Shopify maintenance cost?</h2>
+<p>Cost depends on store size, custom code, and how much hands on work is included each month. At NawazBuilds, <a href="/services/shopify-maintenance-services">Shopify maintenance services</a> start at $99 per month with a clear task list and a plain language report. You can also read <a href="/blog/what-is-included-in-shopify-maintenance-plan">what is included in a Shopify maintenance plan</a> to compare any provider on equal terms.</p>
+<h2 id="faqs">Frequently asked questions</h2>
+<h3>Can I maintain my Shopify store myself?</h3>
+<p>Yes, if you have the time and a checklist. The risk is not difficulty, it is consistency. Most owners stop checking after a busy month, and small issues grow in the background.</p>
+<h3>Does maintenance include new features?</h3>
+<p>Small fixes and small changes are usually included. Larger features are scoped as separate development work, so the monthly price stays predictable.</p>
+<h3>What happens if my store breaks between checks?</h3>
+<p>A good plan explains the urgent path in advance, including response expectations and how backups are used to recover quickly.</p>
+<h2 id="keep-your-store-fast-updated-and-selling">Keep your store fast, updated and selling</h2>
+<p>If you want the checks done every month without thinking about them, our <a href="/services/shopify-maintenance-services">Shopify maintenance services</a> start at $99 per month. Tell us about your store and we will confirm the right plan.</p>
+`
+    },
+    {
+      id: "shopify-agency-vs-shopify-developer",
+      title: "Shopify Agency vs Shopify Developer: Which Do You Need?",
+      date: "December 15, 2026",
+      author: "Nawaz Ahmad",
+      category: "SHOPIFY DEVELOPMENT",
+      readTime: "3 min read",
+      image: "/blog/shopify-agency-vs-developer-cover.webp",
+      toc: [
+        { id: "what-is-the-real-difference", title: "What is the real difference?" },
+        { id: "which-one-fits-your-need", title: "Which one fits your need?" },
+        { id: "how-does-cost-compare", title: "How does cost compare?" },
+        { id: "what-about-support-after-launch", title: "What about support after launch?" },
+        { id: "how-do-you-decide-in-ten-minutes", title: "How do you decide in ten minutes?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "talk-to-a-shopify-agency-that-gives-straight-answers", title: "Talk to a Shopify agency that gives straight answers" }
+      ],
+      content: `
+<p>A Shopify agency suits full builds and ongoing growth. A single developer suits one defined task. That is the short answer, and for many store owners it is enough to decide. This guide goes deeper, so you can match the choice to your scope, your budget and the support you need after launch.</p>
+<h2 id="what-is-the-real-difference">What is the real difference?</h2>
+<p>A developer is one specialist. You brief them, you manage them, and you check the work. An agency is a team with one accountable lead. Design, development, testing and maintenance sit under one roof, and the agency manages the order of work for you. The difference is not talent. The difference is how much management and how many skills your project needs.</p>
+<h2 id="which-one-fits-your-need">Which one fits your need?</h2>
+<table><thead><tr><th>Your need</th><th>Better fit</th><th>Why</th></tr></thead><tbody>
+<tr><td>One theme fix or small feature</td><td>Developer</td><td>Defined task, fast to brief and test</td></tr>
+<tr><td>Full store build or redesign</td><td>Agency</td><td>Design, build and testing must move together</td></tr>
+<tr><td>Migration from another platform</td><td>Agency</td><td>Data, redirects, design and launch risk in one plan</td></tr>
+<tr><td>Monthly updates and small fixes</td><td>Agency maintenance plan</td><td>Regular rhythm with reporting, no chasing</td></tr>
+<tr><td>Urgent single bug</td><td>Developer</td><td>Smallest path to a tested fix</td></tr>
+<tr><td>Ongoing growth work</td><td>Agency</td><td>One team learns your store over time</td></tr>
+</tbody></table>
+<h2 id="how-does-cost-compare">How does cost compare?</h2>
+<p>A developer often looks cheaper per hour. The full cost includes your management time, testing, and the risk that one person becomes unavailable mid project. An agency price usually includes planning, testing and support, which is why quotes look different even for similar sounding work. Compare written scope, not hourly rates. At NawazBuilds, full store design starts at a published $299 and maintenance starts at $99 per month, so you can see the starting point before any call.</p>
+<h2 id="what-about-support-after-launch">What about support after launch?</h2>
+<p>Ask both options the same question. What happens when an app update breaks a page two months from now? A developer may help if they are available. An agency with a maintenance plan already has your store documented, backed up and checked monthly. For stores that sell every day, that continuity is often the deciding factor. Our guide to <a href="/blog/shopify-maintenance-services-guide">Shopify maintenance services</a> explains what that care should include.</p>
+<h2 id="how-do-you-decide-in-ten-minutes">How do you decide in ten minutes?</h2>
+<p>Write your task list down. If it is one item with a clear finish line, hire a developer and use our <a href="/blog/hire-shopify-developer-guide">questions to ask before you hire</a>. If the list touches design, development, content and ongoing care, talk to an agency and judge them by the checks in our <a href="/blog/shopify-development-agency-guide">Shopify development agency guide</a>. Honest providers will tell you when the other option fits you better.</p>
+<h2 id="faqs">Frequently asked questions</h2>
+<h3>Can I start with a developer and move to an agency later?</h3>
+<p>Yes. Many stores do exactly that. Keep your theme backups, app list and change notes tidy, and the handover becomes simple.</p>
+<h3>Is an agency always more expensive?</h3>
+<p>Not always. For larger scope, one coordinated team often costs less than several separate freelancers plus your management time. For one small task, a developer is usually the leaner choice.</p>
+<h3>What if I am not sure what I need?</h3>
+<p>Start with a store audit. A clear list of problems and priorities makes the agency versus developer decision obvious.</p>
+<h2 id="talk-to-a-shopify-agency-that-gives-straight-answers">Talk to a Shopify agency that gives straight answers</h2>
+<p>NawazBuilds is a <a href="/services/shopify-development-services">Shopify development agency</a> with founder led work and published starting prices. Tell us what your store needs and we will tell you plainly whether an agency, a developer, or a small fix is the right next step.</p>
+`
     }
 ];
