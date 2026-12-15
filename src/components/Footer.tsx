@@ -85,6 +85,10 @@ const Footer = () => {
                 <li><button onClick={() => scrollToSection("services")} className="hover:text-[#f9a825] transition-colors">Development</button></li>
                 <li><button onClick={() => scrollToSection("performance")} className="hover:text-[#f9a825] transition-colors">Optimization</button></li>
                 <li><Link to="/case-studies" className="hover:text-[#f9a825] transition-colors">Case Studies</Link></li>
+                <li><Link to="/blog" className="hover:text-[#f9a825] transition-colors">Blog</Link></li>
+                <li><Link to="/tools" className="hover:text-[#f9a825] transition-colors">Free Tools</Link></li>
+                <li><Link to="/strategy-call" className="hover:text-[#f9a825] transition-colors">Book a Strategy Call</Link></li>
+                <li><a href="https://www.rankvelt.com/shopify-seo-services" className="hover:text-[#f9a825] transition-colors">Shopify SEO by RankVelt</a></li>
               </ul>
             </div>
 
@@ -122,6 +126,11 @@ const Footer = () => {
                 <li><Link to="/services/checkout-flow" className="hover:text-[#f9a825] transition-colors">Checkout Flow</Link></li>
                 <li><Link to="/services/mobile-first-ux" className="hover:text-[#f9a825] transition-colors">Mobile First UX</Link></li>
                 <li><Link to="/services/visual-storytelling" className="hover:text-[#f9a825] transition-colors">Visual Storytelling</Link></li>
+                <li><Link to="/services/shopify-development-partner-for-agencies" className="hover:text-[#f9a825] transition-colors">Development Partner for Agencies</Link></li>
+                <li><Link to="/services/magento-to-shopify-migration" className="hover:text-[#f9a825] transition-colors">Magento to Shopify</Link></li>
+                <li><Link to="/services/woocommerce-to-shopify-migration" className="hover:text-[#f9a825] transition-colors">WooCommerce to Shopify</Link></li>
+                <li><Link to="/services/bigcommerce-to-shopify-migration" className="hover:text-[#f9a825] transition-colors">BigCommerce to Shopify</Link></li>
+                <li><Link to="/services/wix-squarespace-to-shopify-migration" className="hover:text-[#f9a825] transition-colors">Wix and Squarespace to Shopify</Link></li>
               </ul>
             </div>
 
