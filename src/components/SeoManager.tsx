@@ -38,6 +38,18 @@ const staticSeo: Record<string, SeoEntry> = {
     description: "Your strategy call request has been received.",
     noindex: true,
   },
+  "/pricing": {
+    title: "Shopify Pricing | Nawaz Builds",
+    description: "Published Shopify pricing from Nawaz Builds: full store design $299 one time and maintenance $99 per month. No hidden quote process.",
+  },
+  "/about": {
+    title: "About Nawaz Builds | Shopify Design and Development Studio",
+    description: "Nawaz Builds is a Shopify design and development studio founded by Nawaz Ahmad. Store design, custom development, migration and maintenance.",
+  },
+  "/contact": {
+    title: "Contact Nawaz Builds | Shopify Design and Development",
+    description: "Contact Nawaz Builds for Shopify store design, development, migration or maintenance. Email info@nawazbuilds.com or book a strategy call.",
+  },
   "/blog": {
     title: "Shopify Growth Blog | Nawaz Builds",
     description:

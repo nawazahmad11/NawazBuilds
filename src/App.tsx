@@ -18,6 +18,9 @@ const StrategyCallForm = lazy(() => import("./pages/StrategyCall"));
 const ThankYouDone = lazy(() => import("./components/ThankYouDone"));
 
 const NotFound = lazy(() => import("./pages/NotFound"));
+const Pricing = lazy(() => import("./pages/Pricing"));
+const About = lazy(() => import("./pages/About"));
+const Contact = lazy(() => import("./pages/Contact"));
 const BlogPage = lazy(() => import("./pages/BlogPage"));
 
 const BlogPostDetail = lazy(() => import("./pages/BlogPostDetail"));
@@ -75,6 +78,9 @@ const App = () => (
 
           {/* Strategy Call Form */}
           <Route path="/strategy-call" element={<StrategyCallForm />} />
+          <Route path="/pricing" element={<Pricing />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
 
           {/* Conversion thank you page */}
           <Route path="/thank-you" element={<ThankYouDone />} />

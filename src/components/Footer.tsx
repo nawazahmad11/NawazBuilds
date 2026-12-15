@@ -86,6 +86,9 @@ const Footer = () => {
                 <li><button onClick={() => scrollToSection("performance")} className="hover:text-[#f9a825] transition-colors">Optimization</button></li>
                 <li><Link to="/case-studies" className="hover:text-[#f9a825] transition-colors">Case Studies</Link></li>
                 <li><Link to="/blog" className="hover:text-[#f9a825] transition-colors">Blog</Link></li>
+                <li><Link to="/pricing" className="hover:text-[#f9a825] transition-colors">Pricing</Link></li>
+                <li><Link to="/about" className="hover:text-[#f9a825] transition-colors">About</Link></li>
+                <li><Link to="/contact" className="hover:text-[#f9a825] transition-colors">Contact</Link></li>
                 <li><Link to="/tools" className="hover:text-[#f9a825] transition-colors">Free Tools</Link></li>
                 <li><Link to="/strategy-call" className="hover:text-[#f9a825] transition-colors">Book a Strategy Call</Link></li>
                 <li><a href="https://www.rankvelt.com/shopify-seo-services" className="hover:text-[#f9a825] transition-colors">Shopify SEO by RankVelt</a></li>

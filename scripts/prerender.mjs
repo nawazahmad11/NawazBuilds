@@ -33,6 +33,9 @@ const EXTRA_ROUTES = [
   "/strategy-call",
   "/thank-you",
   "/funnel/step1",
+  "/pricing",
+  "/about",
+  "/contact",
 ];
 
 const routes = [...new Set([...loadRoutesFromSitemap(), ...EXTRA_ROUTES])];
