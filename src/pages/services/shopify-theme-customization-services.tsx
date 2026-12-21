@@ -27,6 +27,14 @@ export default function ShopifyThemeCustomizationServices() {
         {
             q: "Do you build fully custom Shopify themes as well?",
             a: "Yes. When a premium theme cannot express your brand or your product pages need layouts no theme offers, we design and build a custom theme in Liquid. That is theme development, and it sits at the bigger end of this same service."
+        },
+        {
+            q: "What does a Shopify theme development company do?",
+            a: "A Shopify theme development company builds and customises your theme, sections and templates, tested on a duplicate theme before going live."
+        },
+        {
+            q: "Do you offer custom Shopify theme development services?",
+            a: "Yes. Custom sections, product page changes and theme features are built in Liquid and tested before publishing to your live store."
         }
     ];
 
@@ -170,6 +178,15 @@ export default function ShopifyThemeCustomizationServices() {
                     </div>
                 </div>
             </section>
+            {/* Related services */}
+            <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
+                <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
+                <ul className="space-y-2 text-zinc-400">
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/shopify-development-services">Shopify development services</a></li>
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/custom-liquid-development">Custom Liquid development</a></li>
+                </ul>
+            </section>
+
 
             {/* FAQ */}
             <section className="py-20 max-w-3xl mx-auto px-6 border-t border-zinc-900">

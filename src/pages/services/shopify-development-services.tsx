@@ -35,6 +35,14 @@ export default function ShopifyDevelopmentServices() {
         {
             q: "Are you an agency or a freelancer?",
             a: "NawazBuilds is a small Shopify development company. You work directly with the developer who builds your store, and projects run with a written scope and quote like agency work, without account managers in between."
+        },
+        {
+            q: "What do Shopify development services include?",
+            a: "Shopify development services cover theme builds, custom Liquid features, app integration, checkout work and fixes, scoped in writing before work starts."
+        },
+        {
+            q: "How much do Shopify development services cost?",
+            a: "Cost depends on scope and theme condition. You get a written scope and exact price after a strategy call, before anything starts."
         }
     ];
 
@@ -185,6 +193,15 @@ export default function ShopifyDevelopmentServices() {
                     <p>A build from us is technically clean for search from day one: sensible page structure, fast theme code, and titles and descriptions you can edit yourself. Ongoing SEO, the keyword work, content and monthly cycle that grows rankings over time, is a separate discipline. It is handled by our sister agency, RankVelt, whose <a href="https://www.rankvelt.com/shopify-seo-services" className="text-amber-500 hover:underline">Shopify SEO services</a> are built for exactly that, and our <a href="/blog/shopify-seo-checklist" className="text-amber-500 hover:underline">Shopify SEO checklist</a> shows you the basics if you want to run them yourself first.</p>
                 </div>
             </section>
+            {/* Related services */}
+            <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
+                <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
+                <ul className="space-y-2 text-zinc-400">
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/hire-shopify-developer">Hire a Shopify developer</a></li>
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/shopify-maintenance-services">Shopify maintenance services</a></li>
+                </ul>
+            </section>
+
 
 {/* FAQ */}
             <section className="py-20 max-w-3xl mx-auto px-6 border-t border-zinc-900">

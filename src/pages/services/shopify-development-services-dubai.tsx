@@ -31,6 +31,14 @@ export default function ShopifyDevelopmentServicesDubai() {
         {
             q: "Why choose a remote specialist instead of a Dubai agency?",
             a: "Fit and focus. A general local agency splits attention across many platforms and services. We do one thing, Shopify, and the developer you speak to is the developer who writes your code. If you need a team physically present in Dubai, we are not that, and we would rather say it here than after a contract."
+        },
+        {
+            q: "Do you build Shopify stores for beauty and fashion brands in Dubai?",
+            a: "Yes. Beauty and fashion stores in Dubai and the UAE get product pages, shade and size variants, and checkout setup built around how those customers buy."
+        },
+        {
+            q: "Can a Shopify agency outside the UAE work with Dubai brands?",
+            a: "Yes. Lahore is one hour behind Dubai, calls fit your working day, and every piece of work is scoped and approved in writing."
         }
     ];
 
@@ -150,6 +158,15 @@ export default function ShopifyDevelopmentServicesDubai() {
                     <p>The second limit is scope. We are a Shopify specialist studio, not a full service marketing agency. We build and look after stores. If you need ad buying, photography or a brand campaign in the UAE market, you need partners for those, and your store will be ready for them when they arrive.</p>
                 </div>
             </section>
+            {/* Related services */}
+            <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
+                <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
+                <ul className="space-y-2 text-zinc-400">
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/shopify-development-services">Shopify development services</a></li>
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/shopify-maintenance-services">Shopify maintenance services</a></li>
+                </ul>
+            </section>
+
 
             {/* FAQ */}
             <section className="py-20 max-w-3xl mx-auto px-6 border-t border-zinc-900">

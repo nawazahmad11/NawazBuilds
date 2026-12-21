@@ -35,6 +35,14 @@ export default function ShopifyDevelopmentPartnerForAgencies() {
         {
             q: "Do you support the store after handover?",
             a: "Yes, if you want it. Our published maintenance plan is $99 a month per store, and partner agencies either resell that care under their own brand or pass the arrangement to the client with our blessing. Bug fixes found shortly after launch are handled as part of the build, not billed as new work."
+        },
+        {
+            q: "Do you offer white label Shopify development for agencies?",
+            a: "Yes. White label Shopify development means we build under your brand, you keep the client relationship, and work is scoped in writing before it starts."
+        },
+        {
+            q: "Can agencies hire white label Shopify developers per project?",
+            a: "Yes. Agencies can bring us in per project or for steady overflow, with one contact person and clear delivery dates."
         }
     ];
 
@@ -212,6 +220,15 @@ export default function ShopifyDevelopmentPartnerForAgencies() {
                     <p>If the partnership ever ends, everything already delivered stays delivered, and we will hand your team a clean summary of any store we have touched, so nothing about your clients' builds lives only in our heads.</p>
                 </div>
             </section>
+            {/* Related services */}
+            <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
+                <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
+                <ul className="space-y-2 text-zinc-400">
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/hire-shopify-developer">Hire dedicated Shopify developers</a></li>
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/shopify-development-services">Shopify development services</a></li>
+                </ul>
+            </section>
+
 
             {/* FAQ */}
             <section className="py-20 max-w-3xl mx-auto px-6 border-t border-zinc-900">

@@ -35,6 +35,14 @@ export default function HireShopifyDeveloper() {
         {
             q: "Should I hire a Shopify developer or a Shopify expert?",
             a: "The two labels overlap, and stores use them for the same job: someone who can build and fix things in a Shopify store properly. What actually matters is not the label. It is who writes your code, whether the work is tested on a duplicate theme before it touches your live store, and whether you can reach that person directly when something breaks. Judge any hire, including us, on those three things."
+        },
+        {
+            q: "Can I hire dedicated Shopify developers for ongoing work?",
+            a: "Yes. You can hire a dedicated Shopify developer for steady weekly work, with one named person who knows your store and scopes every batch in writing first."
+        },
+        {
+            q: "Are Shopify developers for hire available for one task?",
+            a: "Yes. Many owners start with one scoped fix or feature, then continue only if the fit is right."
         }
     ];
 
@@ -166,6 +174,15 @@ export default function HireShopifyDeveloper() {
                     </div>
                 </div>
             </section>
+            {/* Related services */}
+            <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
+                <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
+                <ul className="space-y-2 text-zinc-400">
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/shopify-development-services">Shopify development services</a></li>
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/shopify-maintenance-services">Shopify support and maintenance</a></li>
+                </ul>
+            </section>
+
 
             {/* FAQ */}
             <section className="py-20 max-w-3xl mx-auto px-6 border-t border-zinc-900">

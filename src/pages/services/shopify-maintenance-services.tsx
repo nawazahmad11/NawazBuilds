@@ -27,6 +27,14 @@ export default function ShopifyMaintenanceServices() {
         {
             q: "How do we start?",
             a: "Book a strategy call and show us your store. We run the first health check, share what we find, and only then talk about a monthly plan. If your store is already healthy, we will say so."
+        },
+        {
+            q: "What do Shopify maintenance packages include?",
+            a: "Shopify maintenance packages cover updates, bug fixes, small theme changes and checks, scoped clearly so you know what is included each month."
+        },
+        {
+            q: "What are Shopify support and maintenance services?",
+            a: "Shopify support and maintenance services keep your store updated, fix issues as they appear, and handle small improvements without hiring in house."
         }
     ];
 
@@ -206,6 +214,15 @@ export default function ShopifyMaintenanceServices() {
                     <p>The pattern we see again and again is simple. Stores rarely fail in one big moment. They slow down, collect small errors and lose sales one quiet week at a time. Monthly care is how you stop that slide.</p>
                 </div>
             </section>
+            {/* Related services */}
+            <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
+                <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
+                <ul className="space-y-2 text-zinc-400">
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/shopify-store-audit">Shopify store audit</a></li>
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/hire-shopify-developer">Hire a Shopify developer</a></li>
+                </ul>
+            </section>
+
 
             {/* FAQ */}
             <section className="py-20 max-w-3xl mx-auto px-6 border-t border-zinc-900">

@@ -31,6 +31,14 @@ export default function ShopifyPlusDevelopmentServices() {
         {
             q: "Our store is not on Plus. Can you still help?",
             a: "Yes. Most of our development work is on standard Shopify plans, and some stores honestly should stay there. If your volumes and needs do not justify Plus fees yet, we will say so and point you to our general development services instead."
+        },
+        {
+            q: "What do Shopify Plus developers do?",
+            a: "Shopify Plus developers build checkout customisations, B2B and Markets setup, and custom features inside what Plus allows, tested before publishing."
+        },
+        {
+            q: "What is custom Shopify Plus development?",
+            a: "Custom Shopify Plus development means building features your theme and apps cannot do, using Liquid, Functions and checkout extensions where the platform allows."
         }
     ];
 
@@ -150,6 +158,15 @@ export default function ShopifyPlusDevelopmentServices() {
                     <p>Plus earns its fee when checkout control, automation and B2B are real needs rather than ambitions. If that is your store, the features in this page stop being plan perks and start removing daily work. And if your need is broader than Plus alone, our <a href="/services/shopify-development-services" className="text-amber-500 hover:underline">Shopify development services</a> cover the full build underneath it.</p>
                 </div>
             </section>
+            {/* Related services */}
+            <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
+                <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
+                <ul className="space-y-2 text-zinc-400">
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/hire-shopify-developer">Hire Shopify Plus developers</a></li>
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/shopify-development-services">Shopify development services</a></li>
+                </ul>
+            </section>
+
 
             {/* FAQ */}
             <section className="py-20 max-w-3xl mx-auto px-6 border-t border-zinc-900">

@@ -39,6 +39,14 @@ export default function ShopifyMigrationServices() {
         {
             q: "Do you migrate BigCommerce, Squarespace or Wix stores?",
             a: "Yes, we migrate all three. Products, customers and content move, and designs are rebuilt as Shopify themes. Platform specific features are mapped to apps or native Shopify features before the move. Customer passwords cannot move for security reasons, so customers receive an activation invite."
+        },
+        {
+            q: "What does a Shopify migration agency do?",
+            a: "A Shopify migration agency moves your products, customers, orders and URLs to Shopify with redirects planned, so rankings and sales are protected."
+        },
+        {
+            q: "How long does Shopify migration take?",
+            a: "Timing depends on catalogue size and data quality. You get a written plan and timeline before the move starts."
         }
     ];
 
@@ -320,6 +328,15 @@ export default function ShopifyMigrationServices() {
                     </div>
                 </div>
             </section>
+            {/* Related services */}
+            <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
+                <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
+                <ul className="space-y-2 text-zinc-400">
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/magento-to-shopify-migration">Magento to Shopify migration</a></li>
+                    <li><a className="text-amber-500 hover:text-amber-400" href="/services/woocommerce-to-shopify-migration">WooCommerce to Shopify migration</a></li>
+                </ul>
+            </section>
+
 
             {/* FAQ */}
             <section className="py-20 max-w-3xl mx-auto px-6 border-t border-zinc-900">

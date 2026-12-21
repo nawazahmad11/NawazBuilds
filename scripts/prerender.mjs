@@ -34,6 +34,8 @@ const EXTRA_ROUTES = [
   "/thank-you",
   "/funnel/step1",
   "/pricing",
+  "/tools",
+  "/case-studies",
   "/about",
   "/contact",
   "/services/shopify-development-services-usa",
