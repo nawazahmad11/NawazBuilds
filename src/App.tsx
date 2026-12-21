@@ -57,6 +57,10 @@ const HireShopifyDeveloper = lazy(() => import("./pages/services/hire-shopify-de
 const ShopifyAppDevelopmentServices = lazy(() => import("./pages/services/shopify-app-development-services"));
 const ShopifyPlusDevelopmentServices = lazy(() => import("./pages/services/shopify-plus-development-services"));
 const ShopifyDevelopmentServicesDubai = lazy(() => import("./pages/services/shopify-development-services-dubai"));
+const BeautyShopifyAgencyDubai = lazy(() => import("./pages/services/beauty-shopify-agency-dubai"));
+const FashionShopifyAgencyDubai = lazy(() => import("./pages/services/fashion-shopify-agency-dubai"));
+const BeautyShopifyAgencyUae = lazy(() => import("./pages/services/beauty-shopify-agency-uae"));
+const FashionShopifyAgencyUae = lazy(() => import("./pages/services/fashion-shopify-agency-uae"));
 const MagentoToShopifyMigration = lazy(() => import("./pages/services/magento-to-shopify-migration"));
 const WooCommerceToShopifyMigration = lazy(() => import("./pages/services/woocommerce-to-shopify-migration"));
 const BigCommerceToShopifyMigration = lazy(() => import("./pages/services/bigcommerce-to-shopify-migration"));
@@ -128,6 +132,10 @@ const App = () => (
           <Route path="/services/shopify-app-development-services" element={<ShopifyAppDevelopmentServices />} />
           <Route path="/services/shopify-plus-development-services" element={<ShopifyPlusDevelopmentServices />} />
           <Route path="/services/shopify-development-services-dubai" element={<ShopifyDevelopmentServicesDubai />} />
+          <Route path="/services/beauty-shopify-agency-dubai" element={<BeautyShopifyAgencyDubai />} />
+          <Route path="/services/fashion-shopify-agency-dubai" element={<FashionShopifyAgencyDubai />} />
+          <Route path="/services/beauty-shopify-agency-uae" element={<BeautyShopifyAgencyUae />} />
+          <Route path="/services/fashion-shopify-agency-uae" element={<FashionShopifyAgencyUae />} />
           <Route path="/services/magento-to-shopify-migration" element={<MagentoToShopifyMigration />} />
           <Route path="/services/woocommerce-to-shopify-migration" element={<WooCommerceToShopifyMigration />} />
           <Route path="/services/bigcommerce-to-shopify-migration" element={<BigCommerceToShopifyMigration />} />

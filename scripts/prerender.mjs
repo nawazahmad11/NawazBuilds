@@ -36,6 +36,10 @@ const EXTRA_ROUTES = [
   "/pricing",
   "/tools",
   "/case-studies",
+  "/services/beauty-shopify-agency-dubai",
+  "/services/fashion-shopify-agency-dubai",
+  "/services/beauty-shopify-agency-uae",
+  "/services/fashion-shopify-agency-uae",
   "/about",
   "/contact",
   "/services/shopify-development-services-usa",
@@ -116,7 +120,7 @@ async function launchBrowser() {
   const isVercel = Boolean(process.env.VERCEL);
 
   if (isVercel) {
-    console.log("Vercel environment detected — using @sparticuz/chromium");
+    console.log("Vercel environment detected - using @sparticuz/chromium");
 
     return puppeteerCore.launch({
       args: chromium.args,
@@ -125,7 +129,7 @@ async function launchBrowser() {
     });
   }
 
-  console.log("Local environment detected — using full puppeteer");
+  console.log("Local environment detected - using full puppeteer");
 
   return puppeteerFull.launch({
     args: ["--no-sandbox", "--disable-setuid-sandbox"],

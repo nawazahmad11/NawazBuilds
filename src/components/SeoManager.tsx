@@ -166,6 +166,26 @@ const staticSeo: Record<string, SeoEntry> = {
     description:
       "Shopify web development services for Dubai and UAE brands, delivered remotely by a specialist studio: builds, migrations, Plus work and ongoing care.",
   },
+  "/services/beauty-shopify-agency-dubai": {
+    title: "Beauty Shopify Agency in Dubai | NawazBuilds",
+    description:
+      "Beauty Shopify agency support for Dubai brands: shade variants, routine bundles, product education pages and UAE checkout setup, delivered remotely.",
+  },
+  "/services/fashion-shopify-agency-dubai": {
+    title: "Fashion Shopify Agency in Dubai | NawazBuilds",
+    description:
+      "Fashion Shopify agency support for Dubai brands: size guides, fit filters, collection drops, exchanges and UAE checkout setup, delivered remotely.",
+  },
+  "/services/beauty-shopify-agency-uae": {
+    title: "Beauty Shopify Agency in the UAE | NawazBuilds",
+    description:
+      "Beauty Shopify agency support for UAE brands selling across the Emirates and Gulf: shade variants, routines, bundles and local checkout setup.",
+  },
+  "/services/fashion-shopify-agency-uae": {
+    title: "Fashion Shopify Agency in the UAE | NawazBuilds",
+    description:
+      "Fashion Shopify agency support for UAE brands selling across the Emirates and Gulf: fit confidence, drops, exchanges and local checkout setup.",
+  },
   "/services/magento-to-shopify-migration": {
     title: "Magento to Shopify Migration Services | NawazBuilds",
     description:
