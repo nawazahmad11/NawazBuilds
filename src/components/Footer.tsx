@@ -105,6 +105,12 @@ const Footer = () => {
                 <li><Link to="/tools/legal-policy-generator"  className="hover:text-[#f9a825] transition-colors">Policy Generator</Link></li>
                 <li><Link to="/tools/business-name-generator" className="hover:text-[#f9a825] transition-colors">Name Generator</Link></li>
                 <li><Link to="/tools/shopify-theme-detector" className="hover:text-[#f9a825] transition-colors">Theme Detector</Link></li>
+                <li><Link to="/tools/break-even-roas-calculator" className="hover:text-[#f9a825] transition-colors">Break-Even ROAS Calculator</Link></li>
+                <li><Link to="/tools/landed-cost-calculator" className="hover:text-[#f9a825] transition-colors">Landed Cost Calculator</Link></li>
+                <li><Link to="/tools/shopify-store-checker" className="hover:text-[#f9a825] transition-colors">Shopify Store Checker</Link></li>
+                <li><Link to="/tools/reorder-point-calculator" className="hover:text-[#f9a825] transition-colors">Reorder Point Calculator</Link></li>
+                <li><Link to="/tools/migration-cost-estimator" className="hover:text-[#f9a825] transition-colors">Migration Cost Estimator</Link></li>
+                <li><Link to="/tools/theme-update-risk-checker" className="hover:text-[#f9a825] transition-colors">Theme Update Risk Checker</Link></li>
               </ul>
             </div>
 

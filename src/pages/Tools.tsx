@@ -204,9 +204,10 @@ const ToolsPage = () => {
           
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {allTools.map((tool, index) => (
-              <div 
+              <a
                 key={index}
-                onClick={() => handleToolClick(tool.slug, tool.toolType)}
+                href={`/tools/${tool.slug}`}
+                onClick={(e) => { e.preventDefault(); handleToolClick(tool.slug, tool.toolType); }}
                 className={`
                   group p-6 bg-[#0a0a0a] border rounded-3xl transition-all duration-300 cursor-pointer
                   ${activeTool === tool.toolType 
@@ -229,7 +230,7 @@ const ToolsPage = () => {
                 <p className="text-xs text-white/30 leading-relaxed font-medium">
                   {tool.desc}
                 </p>
-              </div>
+              </a>
             ))}
           </div>
         </div>
