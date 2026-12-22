@@ -22,7 +22,7 @@ export default function FashionShopifyAgencyUae() {
         },
         {
             q: "How is pricing set?",
-            a: "Every project is scoped in writing with an exact price first. Published pricing includes full store design at $299 one time and maintenance at $99 per month."
+            a: "Every project is scoped in writing with an exact price first. Published pricing includes Starter Store at $279 one time, Growth Store at $479 and maintenance from $89 per month."
         },
         {
             q: "What happens after launch?",
@@ -122,6 +122,19 @@ export default function FashionShopifyAgencyUae() {
                     <p>If you need people physically present in the Emirates, a local agency is the right call. If you need a Shopify specialist who understands fashion catalogues and Gulf selling structure, that is this page.</p>
                 </div>
             </section>
+            {/* Proof and pricing */}
+            <section className="py-16 bg-zinc-950 border-y border-zinc-900">
+                <div className="max-w-4xl mx-auto px-6">
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What proof and pricing can you check first?</h2>
+                    <div className="space-y-5 text-zinc-400 leading-relaxed">
+                        <p>Recent fashion retail work includes <a href="/case-studies/kith-store" className="text-amber-500 hover:underline">Kith Store</a> and <a href="/case-studies/District99" className="text-amber-500 hover:underline">District99</a>, plus a <a href="/case-studies/clothing-store" className="text-amber-500 hover:underline">clothing store</a> build, where collections, size variants and mobile buying carry the sale.</p>
+                        <p>Pricing is published, not quoted in the dark. Starter Store is $279, about AED 1,025, for up to 20 products and 5 pages. Growth Store is $479, about AED 1,760, for up to 50 products and 10 pages. Maintenance starts at $89 per month with up to 4 small changes, and there is no long term contract. Full limits are on the <a href="/pricing" className="text-amber-500 hover:underline">pricing page</a>.</p>
+                        <p>We are a studio based in Lahore serving Dubai and UAE clients fully remotely, one hour behind Dubai, so calls and replies fit your working day. No Dubai office is claimed, and no local client list is invented. Judge the finished stores above and the written scope you receive before paying anything.</p>
+                    </div>
+                </div>
+            </section>
+
+
 
             <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
                 <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
