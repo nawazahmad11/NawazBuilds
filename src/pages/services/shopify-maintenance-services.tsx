@@ -230,6 +230,48 @@ export default function ShopifyMaintenanceServices() {
                     <p>The pattern we see again and again is simple. Stores rarely fail in one big moment. They slow down, collect small errors and lose sales one quiet week at a time. Monthly care is how you stop that slide.</p>
                 </div>
             </section>
+            {/* Sample monthly report */}
+            <section className="py-16 bg-zinc-950 border-y border-zinc-900">
+                <div className="max-w-4xl mx-auto px-6">
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What does the monthly report actually look like?</h2>
+                    <p className="text-zinc-400 leading-relaxed mb-8">This is a sample report, with example entries, so you can see the format before you join. Your report carries your store, your checks and your changes, in plain language.</p>
+                    <div className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 md:p-8 space-y-6">
+                        <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-zinc-800 pb-4">
+                            <p className="font-bold text-white">Monthly Store Health Report</p>
+                            <p className="text-sm text-zinc-500">Sample, example entries only</p>
+                        </div>
+                        <div>
+                            <h3 className="font-semibold text-zinc-200 mb-3">Checks completed this month</h3>
+                            <ul className="space-y-2 text-sm text-zinc-400">
+                                <li>Theme update checked on a duplicate theme, published after review</li>
+                                <li>App updates reviewed, one unused app flagged for removal</li>
+                                <li>Backup restore point confirmed before changes</li>
+                                <li>Checkout test order completed from cart to payment confirmation</li>
+                                <li>Broken links, error pages and missing images swept, none left open</li>
+                                <li>Speed scores recorded for homepage, a collection page and a product page, compared with last month</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 className="font-semibold text-zinc-200 mb-3">Changes made for you</h3>
+                            <ul className="space-y-2 text-sm text-zinc-400">
+                                <li>Example: homepage banner updated for the new collection</li>
+                                <li>Example: product page text and price updated on request</li>
+                                <li>Changes used this month shown against your plan limit, 4 on Care and 10 on Growth</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 className="font-semibold text-zinc-200 mb-3">Watch list for next month</h3>
+                            <ul className="space-y-2 text-sm text-zinc-400">
+                                <li>Example: one app adding script weight, removal recommended</li>
+                                <li>Example: hero image heavier than it should be, compression planned</li>
+                                <li>If a check finds nothing wrong, the report says that too. A quiet month is a result, not a missing report</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p className="text-zinc-400 leading-relaxed mt-6">Maintenance Care is $89 per month and Maintenance Growth is $179 per month, both with this report every month and no long term contract. Full limits are on the <a href="/pricing" className="text-amber-500 hover:underline">pricing page</a>.</p>
+                </div>
+            </section>
+
             {/* Related services */}
             <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
                 <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
