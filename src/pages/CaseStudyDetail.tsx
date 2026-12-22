@@ -1510,6 +1510,13 @@ import React, { useState, useEffect } from 'react';
                     <div className="lg:col-span-5 lg:sticky lg:top-32">
                       <span className="text-[#f9a825] text-[12px] font-black uppercase tracking-[0.4em] mb-6 block ">{project.category}</span>
                       <h1 className="text-7xl md:text-7xl font-black uppercase leading-[0.85] mb-16 tracking-tighter">{project.title}.</h1>
+                      {project.projectType && project.year && (
+                        <div className="flex flex-wrap items-center gap-3 mb-16 -mt-8">
+                          <span className="px-4 py-2 rounded-full bg-[#f9a825] text-black text-[11px] font-black uppercase tracking-[0.2em]">{project.projectType}</span>
+                          <span className="px-4 py-2 rounded-full border border-white/20 text-white/80 text-[11px] font-black uppercase tracking-[0.2em]">Work completed: {project.year}</span>
+                          <p className="w-full text-white/50 text-sm font-light">Store link shared on request during a call, to respect client privacy.</p>
+                        </div>
+                      )}
                       
                       {/* Structured Content: Problem, Solution, Result */}
                       <div className="space-y-14 mb-20">
@@ -1668,6 +1675,12 @@ import React, { useState, useEffect } from 'react';
                         </div>
                     </div>
                     )}
+
+                <div className="mt-20 p-10 rounded-[2.5rem] bg-white/[0.03] border border-white/10 text-center">
+                  <h2 className="text-3xl font-black uppercase tracking-tight mb-4">Want a store built like this?</h2>
+                  <p className="text-white/70 font-light mb-8">Starter Store $279 one time. Growth Store $479 one time. Scope and limits are published before you pay anything.</p>
+                  <Link to="/pricing" className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#f9a825] text-black text-[12px] font-black uppercase tracking-[0.2em] hover:bg-white transition-colors">See pricing <ArrowRight size={16} /></Link>
+                </div>
         
                 </div>
               </div>

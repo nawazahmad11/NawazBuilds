@@ -3,6 +3,8 @@ export interface CaseStudy {
     title: string;
     subtitle: string;
     category: string;
+    projectType?: string;
+    year?: string;
     // longDescription: string;
 
     problem: string[];
@@ -71,6 +73,8 @@ export const caseStudies: CaseStudy[] = [
         title: "District 99",
         subtitle: "High-end Streetwear.",
         category: "Streetwear",
+        projectType: "Client project",
+        year: "2025",
         // longDescription: "District 99 had a really cool brand and great clothes, but their website was a mess. They were getting a lot of clicks from Instagram and TikTok, but nobody was actually buying anything.",
         
         problem: [ "District 99 was getting good traffic from Instagram and TikTok. But the website was not turning visitors into buyers. People were landing on the store and leaving quickly. The site did not feel trustworthy or smooth to use.",
@@ -140,6 +144,8 @@ export const caseStudies: CaseStudy[] = [
         title: "Urban Threads",
         subtitle: "Street Style.",
         category: "Clothing",
+        projectType: "Client project",
+        year: "2026",
         
         problem: 
         [
@@ -208,6 +214,8 @@ export const caseStudies: CaseStudy[] = [
       title: "Lumina Gems",
       subtitle: "Luxury Jewelry.",
       category: "Luxury",
+      projectType: "Client project",
+      year: "2026",
     //   longDescription: "Elegant gold-themed store for high-end buyers with premium product interactions.",
 
     problem: 
@@ -269,6 +277,8 @@ export const caseStudies: CaseStudy[] = [
       title: "Saha Garden",
       subtitle: "Master Barbers.",
       category: "Service",
+      projectType: "Client project",
+      year: "2026",
     //   longDescription: "Service-oriented layout for professional grooming salons with booking focus.",
 
 
@@ -333,6 +343,8 @@ export const caseStudies: CaseStudy[] = [
         title: "Kith Editorial",
         subtitle: "Foottwear & Lifestyle.",
         category: "Fashion",
+        projectType: "Client project",
+        year: "2024",
         // longDescription: "A high-end editorial commerce experience featuring multi-layered navigation and immersive brand storytelling inspired by Kith NYC.",
 
         problem: 
