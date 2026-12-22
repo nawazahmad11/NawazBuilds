@@ -272,6 +272,85 @@ export default function ShopifyMaintenanceServices() {
                 </div>
             </section>
 
+            {/* Sample app audit and customization register */}
+            <section className="py-16 max-w-4xl mx-auto px-6">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What do the app audit and customization register look like?</h2>
+                <p className="text-zinc-400 leading-relaxed mb-8">These are samples, with example entries only. Your app audit lists your apps, and your register records every change made to your store, so nothing is changed without a record you can check.</p>
+                <h3 className="text-2xl font-bold tracking-tight mb-4">Sample app audit</h3>
+                <div className="overflow-x-auto rounded-xl border border-zinc-800 mb-10">
+                    <table className="w-full text-sm text-left">
+                        <thead>
+                            <tr className="bg-zinc-900/80">
+                                <th className="px-4 py-3 font-semibold text-zinc-200">App</th>
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Job</th>
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Verdict</th>
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Reason</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example: reviews app</td>
+                                <td className="px-4 py-3 text-zinc-400">Collects and shows product reviews</td>
+                                <td className="px-4 py-3 text-zinc-400">Keep</td>
+                                <td className="px-4 py-3 text-zinc-400">Reviews are showing on product pages and shoppers use them</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example: popup app</td>
+                                <td className="px-4 py-3 text-zinc-400">Email signup popup</td>
+                                <td className="px-4 py-3 text-zinc-400">Remove</td>
+                                <td className="px-4 py-3 text-zinc-400">Popup is switched off but its script still loads on every page</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example: currency app</td>
+                                <td className="px-4 py-3 text-zinc-400">Shows prices in local currency</td>
+                                <td className="px-4 py-3 text-zinc-400">Replace</td>
+                                <td className="px-4 py-3 text-zinc-400">Shopify Markets can do this job natively, with one less script</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example: shipping app</td>
+                                <td className="px-4 py-3 text-zinc-400">Calculates delivery rates</td>
+                                <td className="px-4 py-3 text-zinc-400">Keep</td>
+                                <td className="px-4 py-3 text-zinc-400">Rates match your zones and checkout testing passes</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3 className="text-2xl font-bold tracking-tight mb-4">Sample customization register</h3>
+                <div className="overflow-x-auto rounded-xl border border-zinc-800">
+                    <table className="w-full text-sm text-left">
+                        <thead>
+                            <tr className="bg-zinc-900/80">
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Date</th>
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Change</th>
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Where</th>
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Tested</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example date</td>
+                                <td className="px-4 py-3 text-zinc-400">Homepage banner updated for the new collection</td>
+                                <td className="px-4 py-3 text-zinc-400">Homepage hero section</td>
+                                <td className="px-4 py-3 text-zinc-400">Desktop and mobile checked</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example date</td>
+                                <td className="px-4 py-3 text-zinc-400">Unused popup app removed and leftover script cleaned</td>
+                                <td className="px-4 py-3 text-zinc-400">Theme code and app list</td>
+                                <td className="px-4 py-3 text-zinc-400">Product page and cart checked</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example date</td>
+                                <td className="px-4 py-3 text-zinc-400">Theme update applied on a duplicate theme, then published</td>
+                                <td className="px-4 py-3 text-zinc-400">Live theme</td>
+                                <td className="px-4 py-3 text-zinc-400">Checkout test order completed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p className="text-zinc-400 leading-relaxed mt-6">Both records come with Maintenance Care at $89 per month and Maintenance Growth at $179 per month, alongside the monthly report above. Full limits are on the <a href="/pricing" className="text-amber-500 hover:underline">pricing page</a>.</p>
+            </section>
+
             {/* Related services */}
             <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
                 <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>

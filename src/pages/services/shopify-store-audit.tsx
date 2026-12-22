@@ -134,6 +134,51 @@ export default function ShopifyStoreAudit() {
                 </div>
             </section>
 
+            {/* Sample audit excerpt */}
+            <section className="py-16 max-w-4xl mx-auto px-6">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What does the audit report actually look like?</h2>
+                <p className="text-zinc-400 leading-relaxed mb-8">This is a sample audit excerpt, with example findings only, so you can see the format before you book. A real audit checks your store and lists the evidence for each finding, so you can see exactly where each problem was found.</p>
+                <div className="overflow-x-auto rounded-xl border border-zinc-800">
+                    <table className="w-full text-sm text-left">
+                        <thead>
+                            <tr className="bg-zinc-900/80">
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Finding</th>
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Evidence</th>
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Impact</th>
+                                <th className="px-4 py-3 font-semibold text-zinc-200">Fix order</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example: shipping cost shown late</td>
+                                <td className="px-4 py-3 text-zinc-400">Shipping price first appears at the last checkout step, not on the product page or cart</td>
+                                <td className="px-4 py-3 text-zinc-400">Shoppers who feel surprised at checkout leave before paying</td>
+                                <td className="px-4 py-3 text-zinc-400">Fix now</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example: variant images missing</td>
+                                <td className="px-4 py-3 text-zinc-400">Choosing a colour or size does not change the product photo on the pages checked</td>
+                                <td className="px-4 py-3 text-zinc-400">Shoppers cannot confirm what they are buying, so they hesitate or order the wrong variant</td>
+                                <td className="px-4 py-3 text-zinc-400">Fix now</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example: app script weight</td>
+                                <td className="px-4 py-3 text-zinc-400">Unused apps still load scripts on every page, including pages where they do nothing</td>
+                                <td className="px-4 py-3 text-zinc-400">Pages feel slower on mobile, where most shoppers are</td>
+                                <td className="px-4 py-3 text-zinc-400">Fix soon</td>
+                            </tr>
+                            <tr className="border-t border-zinc-800">
+                                <td className="px-4 py-3 font-medium text-zinc-200">Example: mobile sticky bar covering price</td>
+                                <td className="px-4 py-3 text-zinc-400">At the smallest phone width, the sticky buy bar sits over the price and rating</td>
+                                <td className="px-4 py-3 text-zinc-400">The two details shoppers check first are hidden at the moment of decision</td>
+                                <td className="px-4 py-3 text-zinc-400">Fix soon</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p className="text-zinc-400 leading-relaxed mt-6">Your report follows this same shape: finding, evidence, impact and fix order, in plain language. Fixing is quoted separately after you read it, and small fixes can run through <a href="/services/shopify-maintenance-services" className="text-amber-500 hover:underline">monthly maintenance</a> at $89 or $179 per month.</p>
+            </section>
+
             {/* Process */}
             <section className="py-16 bg-zinc-950 border-y border-zinc-900">
                 <div className="max-w-4xl mx-auto px-6">
