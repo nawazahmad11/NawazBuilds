@@ -22,7 +22,7 @@ export default function ShopifyDevelopmentServicesDubai() {
         },
         {
             q: "How is the price set, and what do we sign?",
-            a: "Every project is scoped in writing before work starts: what will be built and the exact price for it, with no open ended hourly billing. You review the build on a duplicate of your store before anything is published. The arrangement is the same one our US and UK clients work under."
+            a: "Published prices in US dollars: Starter Store $279, about AED 1,025, Growth Store $479, about AED 1,760, Custom Development from $949, and maintenance from $89 per month. The scope and exact price are agreed in writing before work starts, with 50 percent to start and 50 percent before launch."
         },
         {
             q: "What happens after our store launches?",
@@ -158,6 +158,32 @@ export default function ShopifyDevelopmentServicesDubai() {
                     <p>The second limit is scope. We are a Shopify specialist studio, not a full service marketing agency. We build and look after stores. If you need ad buying, photography or a brand campaign in the UAE market, you need partners for those, and your store will be ready for them when they arrive.</p>
                 </div>
             </section>
+            {/* Pricing for UAE stores */}
+            <section className="py-16 bg-zinc-950 border-y border-zinc-900">
+                <div className="max-w-4xl mx-auto px-6">
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What does Shopify development cost for a Dubai store?</h2>
+                    <p className="text-zinc-400 leading-relaxed mb-8">Published prices, the same as every client pays, shown in US dollars with approximate dirham equivalents. No Dubai office means no Dubai office costs in your quote.</p>
+                    <div className="overflow-x-auto rounded-2xl border border-zinc-900">
+                        <table className="w-full text-left text-sm">
+                            <thead>
+                                <tr className="border-b border-zinc-900 text-zinc-300">
+                                    <th className="px-4 py-3">Package</th>
+                                    <th className="px-4 py-3">Price</th>
+                                    <th className="px-4 py-3">Limits</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-zinc-400">
+                                <tr className="border-b border-zinc-900"><td className="px-4 py-3 font-semibold text-zinc-200">Starter Store</td><td className="px-4 py-3">$279, about AED 1,025</td><td className="px-4 py-3">Up to 20 products, 5 pages, 2 revision rounds, 13 to 15 days delivery</td></tr>
+                                <tr className="border-b border-zinc-900"><td className="px-4 py-3 font-semibold text-zinc-200">Growth Store</td><td className="px-4 py-3">$479, about AED 1,760</td><td className="px-4 py-3">Up to 50 products, 10 pages, 3 revision rounds, 13 to 15 days delivery</td></tr>
+                                <tr className="border-b border-zinc-900"><td className="px-4 py-3 font-semibold text-zinc-200">Custom Development</td><td className="px-4 py-3">From $949</td><td className="px-4 py-3">Large catalogs, migrations and custom functionality, quoted in writing first</td></tr>
+                                <tr><td className="px-4 py-3 font-semibold text-zinc-200">Maintenance</td><td className="px-4 py-3">From $89 per month</td><td className="px-4 py-3">Up to 4 small changes a month on Care, up to 10 on Growth at $179, cancel any month</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p className="text-zinc-400 leading-relaxed mt-6">Your store is set up for the UAE from the start: dirham pricing, the payment gateways your trade licence can use, shipping zones for the Emirates and the Gulf, and tax settings that match your VAT position. Beauty and fashion brands can also see our <a href="/services/beauty-shopify-agency-dubai" className="text-amber-500 hover:underline">beauty Shopify agency Dubai</a> and <a href="/services/fashion-shopify-agency-dubai" className="text-amber-500 hover:underline">fashion Shopify agency Dubai</a> pages. Full limits are on the <a href="/pricing" className="text-amber-500 hover:underline">pricing page</a>.</p>
+                </div>
+            </section>
+
             {/* Related services */}
             <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
                 <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
