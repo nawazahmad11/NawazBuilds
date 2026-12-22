@@ -14,11 +14,11 @@ const PLAN_RATES: Record<string, { label: string; processingPct: number; process
 };
 
 const ProfitCalculator = () => {
-  const [sellingPrice, setSellingPrice] = useState<number>(0);
-  const [productCost, setProductCost] = useState<number>(0);
-  const [adSpend, setAdSpend] = useState<number>(0);
-  const [shipping, setShipping] = useState<number>(0);
-  const [other, setOther] = useState<number>(0);
+  const [sellingPrice, setSellingPrice] = useState<number>(60);
+  const [productCost, setProductCost] = useState<number>(22);
+  const [adSpend, setAdSpend] = useState<number>(9);
+  const [shipping, setShipping] = useState<number>(6);
+  const [other, setOther] = useState<number>(2);
 
   const [plan, setPlan] = useState<string>("basic");
   const [processingPct, setProcessingPct] = useState<number>(PLAN_RATES.basic.processingPct);
@@ -75,6 +75,7 @@ const ProfitCalculator = () => {
             Shopify <span className="text-[#f9a825]">Profit</span> Calculator
           </h2>
           <p className="text-white/70 text-[10px] font-black uppercase tracking-[4px]">Fees, Margin and ROI in One Place</p>
+          <p className="text-white/50 text-sm mt-4 max-w-2xl mx-auto leading-relaxed">Sample numbers are filled in so you can see the result straight away. Change them to match one order from your store. This tool runs in your browser only, nothing you type is sent or stored.</p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-10">
@@ -87,24 +88,24 @@ const ProfitCalculator = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="space-y-2">
                 <label className={labelCls}>Selling Price ($)</label>
-                <input type="number" onChange={(e) => setSellingPrice(Number(e.target.value))} className={inputCls} placeholder="0.00" />
+                <input type="number" value={sellingPrice} onChange={(e) => setSellingPrice(Number(e.target.value))} className={inputCls} placeholder="0.00" />
               </div>
               <div className="space-y-2">
                 <label className={labelCls}>Product Cost ($)</label>
-                <input type="number" onChange={(e) => setProductCost(Number(e.target.value))} className={inputCls} placeholder="0.00" />
+                <input type="number" value={productCost} onChange={(e) => setProductCost(Number(e.target.value))} className={inputCls} placeholder="0.00" />
               </div>
               <div className="space-y-2">
                 <label className={labelCls}>Ad Spend ($)</label>
-                <input type="number" onChange={(e) => setAdSpend(Number(e.target.value))} className={inputCls} placeholder="0.00" />
+                <input type="number" value={adSpend} onChange={(e) => setAdSpend(Number(e.target.value))} className={inputCls} placeholder="0.00" />
               </div>
               <div className="space-y-2">
                 <label className={labelCls}>Shipping ($)</label>
-                <input type="number" onChange={(e) => setShipping(Number(e.target.value))} className={inputCls} placeholder="0.00" />
+                <input type="number" value={shipping} onChange={(e) => setShipping(Number(e.target.value))} className={inputCls} placeholder="0.00" />
               </div>
             </div>
             <div className="space-y-2 pt-2">
               <label className={labelCls}>Other Costs ($)</label>
-              <input type="number" onChange={(e) => setOther(Number(e.target.value))} className="w-full bg-white/5 border border-white/10 rounded-2xl px-5 py-4 text-white focus:border-[#f9a825] outline-none transition-all placeholder:text-white/25" placeholder="Apps, packaging, taxes..." />
+              <input type="number" value={other} onChange={(e) => setOther(Number(e.target.value))} className="w-full bg-white/5 border border-white/10 rounded-2xl px-5 py-4 text-white focus:border-[#f9a825] outline-none transition-all placeholder:text-white/25" placeholder="Apps, packaging, taxes..." />
             </div>
 
             {/* SHOPIFY FEES */}
@@ -222,6 +223,15 @@ const ProfitCalculator = () => {
                     <p className="text-xl font-black text-white/60 tracking-tighter">{margin.toFixed(1)}%</p>
                 </div>
             </div>
+        </div>
+      </div>
+
+      <div className="max-w-6xl mx-auto mt-8 bg-white/[0.02] border border-white/5 p-6 rounded-[24px]">
+        <h3 className="text-white font-black text-xs uppercase tracking-widest mb-4">How This Calculator Works</h3>
+        <div className="space-y-3 text-white/60 text-sm leading-relaxed">
+          <p>Net profit is selling price minus product cost, ad spend, shipping, other costs and Shopify fees. Margin is net profit divided by selling price. Card processing is charged on the amount the customer pays, and the gateway fee applies only with an external payment gateway, so it starts at 0.</p>
+          <p>Limits: this is a per order view. It does not include returns, chargebacks, taxes you remit, staff time or fixed monthly costs like your Shopify plan and apps, unless you add them under Other Costs. Fee defaults are US Shopify Payments rates and stay editable, because rates differ by country.</p>
+          <p>If the margin is thin, the fix is usually price, product page conversion or cost, in that order. See <a href="/pricing" className="text-[#f9a825] hover:underline">published pricing</a> for a store build, or our <a href="/services/shopify-development-services" className="text-[#f9a825] hover:underline">Shopify development services</a> if the store itself needs work.</p>
         </div>
       </div>
 

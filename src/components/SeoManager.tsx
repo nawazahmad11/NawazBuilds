@@ -62,7 +62,7 @@ const staticSeo: Record<string, SeoEntry> = {
   "/tools": {
     title: "Free Shopify Tools | Nawaz Builds",
     description:
-      "Free tools for Shopify store owners: profit and fee calculator, break-even ROAS calculator, landed cost calculator, store checker, reorder point calculator, theme detector and more.",
+      "Free tools for Shopify store owners: profit and fee calculator, break-even ROAS calculator, landed cost calculator, store checker, reorder point calculator, migration cost estimator, theme update risk checker, theme detector and more.",
   },
   "/case-studies": {
     title: "Shopify Case Studies | Nawaz Builds",
@@ -252,6 +252,16 @@ const toolSeo: Record<string, SeoEntry> = {
     title: "Reorder Point Calculator | Nawaz Builds",
     description:
       "Calculate your reorder point from daily sales, supplier lead time and safety stock, and see how many days of stock you have left. Free reorder point calculator.",
+  },
+  "migration-cost-estimator": {
+    title: "Shopify Migration Cost Estimator | Nawaz Builds",
+    description:
+      "Estimate the cost of moving from WooCommerce or Magento to Shopify, anchored to published prices: Starter $279, Growth $479 and Custom Development from $949. Free estimator.",
+  },
+  "theme-update-risk-checker": {
+    title: "Shopify Theme Update Risk Checker | Nawaz Builds",
+    description:
+      "Answer six questions to score how risky your next Shopify theme update is, see the reasons, and follow safe update steps. Free risk checker.",
   },
 };
 

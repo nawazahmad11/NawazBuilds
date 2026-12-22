@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import { useParams, useSearchParams, useNavigate } from "react-router-dom"; // useParams aur useNavigate add kiya
 import { 
-  ShoppingBag, Layout, Calculator, ShieldCheck, Target, Truck, ClipboardCheck, RefreshCcw
+  ShoppingBag, Layout, Calculator, ShieldCheck, Target, Truck, ClipboardCheck, RefreshCcw, ArrowRightLeft, AlertTriangle
 } from "lucide-react";
 import NameGenerator from "../components/Tools/NameGenerator";
 import ThemeDetector from "../components/Tools/ThemeDetector"; 
@@ -11,6 +11,8 @@ import BreakEvenRoasCalculator from "../components/Tools/BreakEvenRoasCalculator
 import LandedCostCalculator from "../components/Tools/LandedCostCalculator";
 import StoreChecker from "../components/Tools/StoreChecker";
 import ReorderPointCalculator from "../components/Tools/ReorderPointCalculator";
+import MigrationCostEstimator from "../components/Tools/MigrationCostEstimator";
+import ThemeUpdateRiskChecker from "../components/Tools/ThemeUpdateRiskChecker";
 
 const ToolsPage = () => {
   const { toolName } = useParams(); // SEO Friendly URL slug (/tools/profit-margin-calculator)
@@ -31,6 +33,8 @@ const ToolsPage = () => {
     "landed-cost-calculator": "landed",
     "shopify-store-checker": "checker",
     "reorder-point-calculator": "reorder",
+    "migration-cost-estimator": "migration",
+    "theme-update-risk-checker": "themerisk",
     // Purani support ke liye (Agar koi purane ?tool=calculator link se aaye)
     "calculator": "calculator",
     "policy": "policy",
@@ -58,8 +62,8 @@ const ToolsPage = () => {
 
   const allTools = [
     {
-      title: "Profit Margin Cal",
-      desc: "Calculate net profit, margins, and ROI for your shop.",
+      title: "Profit Margin Calculator",
+      desc: "Net profit and margin after product cost, ads, shipping and Shopify fees, with sample numbers filled in.",
       icon: <Calculator className="w-5 h-5 text-yellow-500" />,
       toolType: "calculator", 
       slug: "profit-margin-calculator", // SEO Friendly Slug
@@ -120,6 +124,22 @@ const ToolsPage = () => {
       toolType: "reorder", 
       slug: "reorder-point-calculator",
       status: "Live"
+    },
+    {
+      title: "Migration Cost Estimator",
+      desc: "Estimate a WooCommerce or Magento move to Shopify against published package prices.",
+      icon: <ArrowRightLeft className="w-5 h-5 text-orange-400" />,
+      toolType: "migration",
+      slug: "migration-cost-estimator",
+      status: "Live"
+    },
+    {
+      title: "Theme Update Risk Checker",
+      desc: "Six questions that score how risky your next theme update is, with safe update steps.",
+      icon: <AlertTriangle className="w-5 h-5 text-amber-400" />,
+      toolType: "themerisk",
+      slug: "theme-update-risk-checker",
+      status: "Live"
     }
   ];
 
@@ -142,6 +162,8 @@ const ToolsPage = () => {
       case "landed": return <LandedCostCalculator />;
       case "checker": return <StoreChecker />;
       case "reorder": return <ReorderPointCalculator />;
+      case "migration": return <MigrationCostEstimator />;
+      case "themerisk": return <ThemeUpdateRiskChecker />;
       default: return <NameGenerator />;
     }
   };
