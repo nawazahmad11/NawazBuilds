@@ -60,14 +60,14 @@ const carePlans = [
   {
     name: "Maintenance Care",
     price: "$89",
-    note: "Per month. Up to 4 small changes each month, theme and app update checks, backup and security checks, checkout testing and a monthly report.",
+    note: "Per month. Up to 4 small changes each month, theme and app update checks, backup and security checks, checkout testing and a monthly report. We reply within 1 business day, and small changes are done in 2 to 3 business days.",
     cta: "Start Maintenance Care",
     pkg: "Maintenance Care ($89/month)",
   },
   {
     name: "Maintenance Growth",
     price: "$179",
-    note: "Per month. Up to 10 changes each month, priority support, product page tweaks, monthly report and a monthly call.",
+    note: "Per month. Up to 10 changes each month, priority support, product page tweaks, monthly report and a monthly call. We reply the same business day, and changes are done in 1 to 2 business days.",
     cta: "Start Maintenance Growth",
     pkg: "Maintenance Growth ($179/month)",
   },
@@ -203,6 +203,9 @@ const Pricing = () => (
           <p><strong className="text-white">Who buys the premium theme?</strong> You do, directly from the theme maker, in your name. That way the licence is yours forever and never tied to us.</p>
           <p><strong className="text-white">What do you need from me to start?</strong> Your product photos, descriptions, prices and logo. The delivery clock starts when your content arrives.</p>
           <p><strong className="text-white">Can I cancel maintenance?</strong> Yes, any month. There is no long term contract on care plans.</p>
+          <p><strong className="text-white">What counts as a small change?</strong> A banner, text, image, price, collection or product update. A new page, a new section or new functionality is not a small change and is quoted separately before we build it.</p>
+          <p><strong className="text-white">What counts as urgent?</strong> Your store is down, checkout is not working, or payments are failing. Urgent issues get priority the same business day on Maintenance Growth, and first in line the next business day on Maintenance Care.</p>
+          <p><strong className="text-white">How fast do you reply?</strong> Within 1 business day on Maintenance Care, and the same business day on Maintenance Growth.</p>
         </div>
       </section>
 

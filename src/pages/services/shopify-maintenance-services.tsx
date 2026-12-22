@@ -9,6 +9,22 @@ export default function ShopifyMaintenanceServices() {
             a: "Maintenance Care is $89 per month for up to 4 small changes, theme and app update checks, backup and security checks, checkout testing and a monthly report. Maintenance Growth is $179 per month for up to 10 changes, priority support, product page tweaks, a monthly report and a monthly call. There is no long term contract, and you can cancel any month."
         },
         {
+            q: "How fast do you reply, and how long does a change take?",
+            a: "On Maintenance Care at $89 per month we reply within 1 business day and small changes are done in 2 to 3 business days. On Maintenance Growth at $179 per month we reply the same business day and changes are done in 1 to 2 business days."
+        },
+        {
+            q: "What counts as urgent?",
+            a: "Urgent means your store is down, checkout is not working, or payments are failing. Urgent issues get priority the same business day on Maintenance Growth, and first in line the next business day on Maintenance Care. Design tweaks and new ideas are normal changes, not urgent."
+        },
+        {
+            q: "What counts as a small change?",
+            a: "A banner, text, image, price, collection or product update counts as a small change. A new page, a new section or new functionality is not a small change. We quote that separately before building it, so there are no surprise bills."
+        },
+        {
+            q: "Can I cancel maintenance?",
+            a: "Yes, any month. There is no long term contract on either care plan. Unused changes do not roll over to the next month."
+        },
+        {
             q: "Can I maintain my Shopify store myself?",
             a: "Yes, if you have the time and some technical confidence. Many owners do the basics and come to us when updates start breaking things. If you would rather spend that time on products and marketing, maintenance is the part worth handing over."
         },
