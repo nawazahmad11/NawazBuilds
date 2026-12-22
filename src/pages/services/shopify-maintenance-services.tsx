@@ -6,7 +6,7 @@ export default function ShopifyMaintenanceServices() {
     const faqs = [
         {
             q: "How much do Shopify maintenance services cost?",
-            a: "The price depends on your store size, your app count and how many small changes you need each month. Book a short strategy call and you get an exact quote for your store. We never quote a generic price that changes later."
+            a: "Maintenance Care is $89 per month for up to 4 small changes, theme and app update checks, backup and security checks, checkout testing and a monthly report. Maintenance Growth is $179 per month for up to 10 changes, priority support, product page tweaks, a monthly report and a monthly call. There is no long term contract, and you can cancel any month."
         },
         {
             q: "Can I maintain my Shopify store myself?",

@@ -40,7 +40,7 @@ const staticSeo: Record<string, SeoEntry> = {
   },
   "/pricing": {
     title: "Shopify Pricing | Nawaz Builds",
-    description: "Published Shopify pricing from Nawaz Builds: full store design $299 one time and maintenance $99 per month. No hidden quote process.",
+    description: "Published Shopify pricing from Nawaz Builds: Starter Store $279 one time, Growth Store $479 and maintenance from $89 per month, with clear limits. No hidden quote process.",
   },
   "/about": {
     title: "About Nawaz Builds | Shopify Design and Development Studio",
@@ -50,10 +50,10 @@ const staticSeo: Record<string, SeoEntry> = {
     title: "Contact Nawaz Builds | Shopify Design and Development",
     description: "Contact Nawaz Builds for Shopify store design, development, migration or maintenance. Email info@nawazbuilds.com or book a strategy call.",
   },
-  "/services/shopify-development-services-usa": { title: "Shopify Development Services in the USA | Nawaz Builds", description: "Shopify design, development, migration and maintenance for US brands, delivered remotely. Full store design $299, maintenance $99 per month." },
-  "/services/shopify-development-services-uk": { title: "Shopify Development Services in the UK | Nawaz Builds", description: "Shopify design, development, migration and maintenance for UK brands, delivered remotely. Full store design $299, maintenance $99 per month." },
-  "/services/shopify-development-services-australia": { title: "Shopify Development Services in Australia | Nawaz Builds", description: "Shopify design, development, migration and maintenance for Australian brands, delivered remotely. Full store design $299, maintenance $99 per month." },
-  "/services/shopify-development-services-canada": { title: "Shopify Development Services in Canada | Nawaz Builds", description: "Shopify design, development, migration and maintenance for Canadian brands, delivered remotely. Full store design $299, maintenance $99 per month." },
+  "/services/shopify-development-services-usa": { title: "Shopify Development Services in the USA | Nawaz Builds", description: "Shopify design, development, migration and maintenance for US brands, delivered remotely. Starter Store $279, Growth Store $479, maintenance from $89 per month." },
+  "/services/shopify-development-services-uk": { title: "Shopify Development Services in the UK | Nawaz Builds", description: "Shopify design, development, migration and maintenance for UK brands, delivered remotely. Starter Store $279, Growth Store $479, maintenance from $89 per month." },
+  "/services/shopify-development-services-australia": { title: "Shopify Development Services in Australia | Nawaz Builds", description: "Shopify design, development, migration and maintenance for Australian brands, delivered remotely. Starter Store $279, Growth Store $479, maintenance from $89 per month." },
+  "/services/shopify-development-services-canada": { title: "Shopify Development Services in Canada | Nawaz Builds", description: "Shopify design, development, migration and maintenance for Canadian brands, delivered remotely. Starter Store $279, Growth Store $479, maintenance from $89 per month." },
   "/blog": {
     title: "Shopify Growth Blog | Nawaz Builds",
     description:
@@ -109,7 +109,7 @@ const staticSeo: Record<string, SeoEntry> = {
   "/services/shopify-maintenance-services": {
     title: "Shopify Maintenance Services for Growing Stores | NawazBuilds",
     description:
-      "Ongoing Shopify maintenance services from $99 per month, covering updates, backups, security checks, small fixes and a monthly health report.",
+      "Ongoing Shopify maintenance services from $89 per month, covering updates, backups, security checks, small fixes and a monthly health report.",
   },
   "/services/shopify-store-audit": {
     title: "Shopify Store Audit: Find What Is Costing You Sales | NawazBuilds",
