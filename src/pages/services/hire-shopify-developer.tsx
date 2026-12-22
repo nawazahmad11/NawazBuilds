@@ -22,7 +22,7 @@ export default function HireShopifyDeveloper() {
         },
         {
             q: "How much does it cost to hire a Shopify developer?",
-            a: "It depends on the work, so the honest answer is a written one. After a first call you get the scope and the exact price, before anything starts. There is no open ended hourly meter, and additions are priced and approved before they are built, not discovered on an invoice."
+            a: "Published starting points: monthly maintenance from $89 per month for up to 4 small changes, a Starter Store build at $279, Growth Store at $479, and Custom Development from $949. A single task is scoped in writing and quoted exactly after a first call, before anything starts. There is no open ended hourly meter."
         },
         {
             q: "What makes one developer's quote higher than another's for the same job?",
@@ -43,6 +43,18 @@ export default function HireShopifyDeveloper() {
         {
             q: "Are Shopify developers for hire available for one task?",
             a: "Yes. Many owners start with one scoped fix or feature, then continue only if the fit is right."
+        },
+        {
+            q: "How fast will I hear back after hiring?",
+            a: "On Maintenance Care we reply within 1 business day, and on Maintenance Growth the same business day. Urgent issues, store down, checkout not working or payments failing, get priority the same business day on Growth."
+        },
+        {
+            q: "Do I own the code and the store after the work?",
+            a: "Yes. Your store, domain, theme licence and apps stay in your name, and access is handed back to you when the work is done. The code we write lives in your theme, owned by you."
+        },
+        {
+            q: "Can I start small before committing to ongoing work?",
+            a: "Yes, and we recommend it. Start with one scoped task or one month of maintenance. There is no long term contract, so you can judge the communication and the work before committing to more."
         }
     ];
 
@@ -174,6 +186,57 @@ export default function HireShopifyDeveloper() {
                     </div>
                 </div>
             </section>
+            {/* Ways to hire, with prices */}
+            <section className="py-16 max-w-4xl mx-auto px-6">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What are the ways to hire, and what do they cost?</h2>
+                <p className="text-zinc-400 leading-relaxed mb-8">Four clear routes, depending on how much work your store needs. No open ended hourly meter on any of them.</p>
+                <div className="overflow-x-auto rounded-2xl border border-zinc-900">
+                    <table className="w-full text-left text-sm">
+                        <thead>
+                            <tr className="border-b border-zinc-900 text-zinc-300">
+                                <th className="px-5 py-4">Route</th>
+                                <th className="px-5 py-4">Price</th>
+                                <th className="px-5 py-4">Best for</th>
+                            </tr>
+                        </thead>
+                        <tbody className="text-zinc-400">
+                            <tr className="border-b border-zinc-900">
+                                <td className="px-5 py-4 font-semibold text-zinc-200">Single task</td>
+                                <td className="px-5 py-4">Quoted in writing first</td>
+                                <td className="px-5 py-4">One bug, one section, one checkout problem. The low risk way to test the fit</td>
+                            </tr>
+                            <tr className="border-b border-zinc-900">
+                                <td className="px-5 py-4 font-semibold text-zinc-200">Maintenance Care</td>
+                                <td className="px-5 py-4">$89 per month</td>
+                                <td className="px-5 py-4">Up to 4 small changes a month, updates, checks and a monthly report. Cancel any month</td>
+                            </tr>
+                            <tr className="border-b border-zinc-900">
+                                <td className="px-5 py-4 font-semibold text-zinc-200">Maintenance Growth</td>
+                                <td className="px-5 py-4">$179 per month</td>
+                                <td className="px-5 py-4">Up to 10 changes a month, priority support, same business day replies and a monthly call</td>
+                            </tr>
+                            <tr>
+                                <td className="px-5 py-4 font-semibold text-zinc-200">Store build</td>
+                                <td className="px-5 py-4">$279 Starter, $479 Growth</td>
+                                <td className="px-5 py-4">A complete new store or rebuild with clear product, page and revision limits</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p className="text-zinc-400 leading-relaxed mt-6">Full limits are on the <a href="/pricing" className="text-amber-500 hover:underline">pricing page</a>. Custom development for large catalogs and migrations starts from $949.</p>
+            </section>
+
+            {/* Proof */}
+            <section className="py-16 bg-zinc-950 border-y border-zinc-900">
+                <div className="max-w-4xl mx-auto px-6">
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What work can you check before hiring?</h2>
+                    <div className="space-y-5 text-zinc-400 leading-relaxed">
+                        <p>Check finished stores, not promises. Recent work includes a <a href="/case-studies/jewelry-store" className="text-amber-500 hover:underline">jewelry store</a>, a <a href="/case-studies/clothing-store" className="text-amber-500 hover:underline">clothing store</a> and fashion retail builds such as <a href="/case-studies/kith-store" className="text-amber-500 hover:underline">Kith Store</a> and <a href="/case-studies/District99" className="text-amber-500 hover:underline">District99</a>.</p>
+                        <p>However you hire, the working rules stay the same. Work is tested on a duplicate theme before it touches your live store, every batch is scoped in writing and approved by you first, and your store, domain, theme licence and apps stay in your name.</p>
+                    </div>
+                </div>
+            </section>
+
             {/* Related services */}
             <section className="py-12 max-w-3xl mx-auto px-6 border-t border-zinc-900">
                 <h2 className="text-2xl font-bold mb-4">Related Shopify services</h2>
