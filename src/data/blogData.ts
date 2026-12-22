@@ -6073,5 +6073,338 @@ export const blogPosts = [
 <h2 id="talk-to-a-shopify-agency-that-gives-straight-answers">Talk to a Shopify agency that gives straight answers</h2>
 <p>NawazBuilds is a <a href="/services/shopify-development-services">Shopify development agency</a> with founder led work and published starting prices. Tell us what your store needs and we will tell you plainly whether an agency, a developer, or a small fix is the right next step.</p>
 `
+    },
+    {
+      id: "shopify-theme-customization-cost",
+      title: "Shopify Theme Customization Cost: What Each Change Really Costs",
+      date: "December 23, 2026",
+      author: "Nawaz Ahmad",
+      category: "SHOPIFY DEVELOPMENT",
+      readTime: "5 min read",
+      image: "/blog/shopify-theme-customization-cost-cover.webp",
+      toc: [
+        { id: "what-it-costs", title: "What Each Change Costs" },
+        { id: "what-drives-cost", title: "What Drives the Cost" },
+        { id: "editor-or-developer", title: "Editor or Developer" },
+        { id: "red-flags", title: "Red Flags to Avoid" },
+        { id: "faqs", title: "Common Questions" },
+        { id: "next-step", title: "Get a Clear Quote" }
+      ],
+      content: `
+<p>Shopify theme customization cost depends on the size of the change, not on how simple it looks on screen. A small change can sit inside a maintenance plan at $89 per month, an extra page is $39 with us, and a full build is $279 for a Starter Store or $479 for a Growth Store. Custom work starts from $949. This guide shows what each level includes, what makes a quote go up or down, and what you can safely do yourself in the theme editor.</p>
+<p>Quotes differ because some price only the visible change, while others include backup, mobile layout, and testing. The prices below are our real published prices, also on our <a href="/pricing">pricing page</a>.</p>
+<h2 id="what-it-costs">How much does each type of Shopify theme change cost?</h2>
+<p>Small changes are cheapest inside a monthly plan. Pages, revisions, and app setups have fixed extra prices. A full build is a package because it includes design, setup, product loading, and testing together.</p>
+<table>
+<thead>
+<tr><th>Type of change</th><th>Example</th><th>Our price</th><th>Notes</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Small change</strong></td><td>Text, colour, spacing, banner, menu link</td><td>Inside Maintenance Care at $89/mo</td><td>4 small changes a month, reply within 1 business day. One off work is quoted first.</td></tr>
+<tr><td><strong>More small changes</strong></td><td>Regular tweaks through the month</td><td>Maintenance Growth at $179/mo</td><td>10 changes a month, same day reply.</td></tr>
+<tr><td><strong>Extra page</strong></td><td>About, FAQ, or landing page</td><td>$39 per page</td><td>Matched to your theme and checked on mobile.</td></tr>
+<tr><td><strong>Extra product</strong></td><td>Product with images and options</td><td>$4 per product</td><td>For catalogs past the package limit.</td></tr>
+<tr><td><strong>Extra revision</strong></td><td>One more design round</td><td>$25 per revision</td><td>Starter includes 2 revisions. Growth includes 3.</td></tr>
+<tr><td><strong>App setup</strong></td><td>Install, configure, and test one app</td><td>$25 per app</td><td>Includes cart and speed checks.</td></tr>
+<tr><td><strong>Rush delivery</strong></td><td>Faster build turnaround</td><td>$79</td><td>Only where scope and content allow it.</td></tr>
+<tr><td><strong>Starter Store</strong></td><td>20 products, 5 pages</td><td>$279</td><td>2 revisions, usually 13 to 15 days with content ready.</td></tr>
+<tr><td><strong>Growth Store</strong></td><td>50 products, 10 pages</td><td>$479</td><td>3 revisions, for bigger catalogs and more pages.</td></tr>
+<tr><td><strong>Custom build</strong></td><td>Custom sections or features</td><td>From $949</td><td>Quoted from a written scope.</td></tr>
+</tbody>
+</table>
+<p>The pattern is simple. Settings your theme already has are cheap. New behaviour, such as a bundle builder, costs more. If a quote does not explain your level, ask before paying.</p>
+<h2 id="what-drives-cost">What makes a customization quote go up or down?</h2>
+<p>Five things drive almost every quote: theme condition, custom features, apps, content readiness, and testing. Understanding them helps you read any quote and see where money is spent well.</p>
+<h3>Is your theme clean or heavily edited?</h3>
+<p>A clean theme is fast to work on. Years of edits and old app code slow every change, because each one must be checked against what is already there. Sometimes a fresh copy costs less than more patching.</p>
+<h3>Does the feature already exist in your theme?</h3>
+<p>Turning on a section your theme includes is quick. Building a new section your team can edit takes longer, because it needs settings and mobile rules. Behaviour based on product data or cart rules takes longer still. Our <a href="/services/shopify-theme-customization-services">Shopify theme customization services</a> page shows where editor work ends and custom development begins.</p>
+<h3>How many apps touch the same page?</h3>
+<p>Reviews, size chart, and sticky cart apps may all change the product page at once, so all need checking after an edit. Fewer apps usually mean lower cost and a faster store.</p>
+<h3>Is your content ready before work starts?</h3>
+<p>Late or changing photos, prices, and text stretch timelines and waste revisions. Starter at $279 covers 20 products and 5 pages in 13 to 15 days, assuming content is ready.</p>
+<h3>How much testing does the change need?</h3>
+<p>A footer text change needs a quick look. A product page change needs phone and desktop checks with variants and sold out items. A cart change needs a test order. Good developers price this in. If a quote is very cheap, ask what testing is included.</p>
+<h2 id="editor-or-developer">What can you do in the editor, and what needs a developer?</h2>
+<p>The editor handles colours, fonts, section order, images, and most text. If your theme has a setting for it, use the setting. It costs nothing and survives updates better than code. Pay a developer when there is no setting for what you want, when mobile layout breaks, when speed suffers, or when the change touches the cart or product options. Our guide on <a href="/blog/dawn-theme-editor-vs-custom-code">Dawn theme editor vs custom code</a> covers that decision task by task.</p>
+<p>Many stores use a middle path. The editor covers day to day changes, and a maintenance plan covers the small jobs that pile up. Care at $89 per month covers 4 small changes with a reply within 1 business day. Growth at $179 per month covers 10 changes with a same day reply. Our <a href="/services/shopify-maintenance-services">Shopify maintenance services</a> page explains what counts as a small change.</p>
+<h2 id="red-flags">What are the red flags when you hire for theme work?</h2>
+<p>Walk away from offers with no written scope, edits on your live theme with no backup, a request for your owner password, or unlimited changes for a low fixed price. None of these is needed for honest work.</p>
+<ul>
+<li><strong>No written scope:</strong> Pages, features, revisions, and price should be listed, even if the document is short.</li>
+<li><strong>Live theme edits:</strong> Work belongs on a duplicate theme first. Customers should never see half finished changes.</li>
+<li><strong>Owner password requests:</strong> Shopify staff and collaborator access is enough. Nobody needs your owner login.</li>
+<li><strong>Unlimited promises:</strong> Unlimited revisions usually means rushed work or quiet limits later.</li>
+<li><strong>No testing mentioned:</strong> If mobile, cart, and checkout checks are never mentioned, they may not happen.</li>
+</ul>
+<p>A cheap quote is not always wrong. It should explain itself.</p>
+<h2 id="faqs">Frequently asked questions about theme customization cost</h2>
+<h3>How much does a small Shopify theme change cost?</h3>
+<p>With us, small changes sit inside Maintenance Care at $89 per month for 4 changes, or Growth at $179 per month for 10 changes. One off work outside a plan is quoted first, so you approve the price before work starts.</p>
+<h3>Is a rebuild cheaper than many small customizations?</h3>
+<p>Sometimes, yes. Patching an old, slow theme month after month can pass the cost of a Starter Store at $279 or a Growth Store at $479, and a rebuild leaves you with a cleaner theme to maintain.</p>
+<h3>Why do custom features cost more than design changes?</h3>
+<p>Design changes move things that exist. Custom features create new behaviour, with editor settings, edge cases like sold out products, and device testing. That is why custom builds start from $949.</p>
+<h3>Can preparing content myself reduce the cost?</h3>
+<p>Yes. Ready photos, final prices, and finished text keep a build inside its package. Extra products are $4, extra pages $39, and extra revisions $25, so knowing your counts first avoids surprises.</p>
+<h3>Is app setup charged separately?</h3>
+<p>App setup is $25 per app with us, covering install, configuration, and theme and cart checks. Some apps also charge their own monthly fee, paid to the app maker.</p>
+<h2 id="next-step">How do you get a clear quote for your store?</h2>
+<p>Write down the change, the page it belongs on, and what success looks like on a phone. Send it via our <a href="/pricing">pricing page</a> or <a href="/services/shopify-theme-customization-services">theme customization service</a> page. We will tell you honestly whether it is an editor setting, a maintenance change, or custom work, with the price agreed before work starts and a duplicate theme used first.</p>
+`
+    },
+    {
+      id: "dawn-theme-editor-vs-custom-code",
+      title: "Dawn Theme Editor vs Custom Code: Which One Do You Need?",
+      date: "December 23, 2026",
+      author: "Nawaz Ahmad",
+      category: "DESIGN",
+      readTime: "5 min read",
+      image: "/blog/dawn-theme-editor-vs-custom-code-cover.webp",
+      toc: [
+        { id: "when-editor-enough", title: "When the Editor Is Enough" },
+        { id: "when-code-needed", title: "When Custom Code Is Needed" },
+        { id: "decision-table", title: "Task by Task Decision Table" },
+        { id: "risks-of-code", title: "Risks of Code Edits" },
+        { id: "duplicate-theme-rule", title: "The Duplicate Theme Rule" },
+        { id: "brief-a-developer", title: "How to Brief a Developer" },
+        { id: "faqs", title: "Common Questions" },
+        { id: "next-step", title: "Choose the Right Route" }
+      ],
+      content: `
+<p>Use the Dawn theme editor whenever Dawn already has a setting or section for what you want, and use custom code only when the editor cannot do the job. Editor changes are free, safe, and survive theme updates. Custom Liquid can build almost anything, but it needs a backup, testing, and care at update time. This guide shows where that line sits, task by task, so you do not pay for code you do not need.</p>
+<p>Dawn is Shopify free theme, and it is more capable than many owners realise. Problems start where a store wants a layout or rule Dawn does not offer.</p>
+<h2 id="when-editor-enough">When is the Dawn theme editor enough?</h2>
+<p>The editor is enough when your change is about content, order, colour, or choosing between options Dawn provides. If a setting, section, or block controls it, stay in the editor. You can preview, undo, and publish with no risk to checkout and no developer bill.</p>
+<ul>
+<li><strong>Brand basics:</strong> Logo, colours, fonts, and button style live in theme settings.</li>
+<li><strong>Homepage layout:</strong> Add, remove, and reorder banners, featured collections, testimonials, and FAQs.</li>
+<li><strong>Product page blocks:</strong> Show or hide vendor, quantity selector, share buttons, and collapsible rows.</li>
+<li><strong>Collection pages:</strong> Grid columns, filters, sorting, and hover images.</li>
+<li><strong>Header and footer:</strong> Menus, announcement bar, newsletter signup, and payment icons.</li>
+<li><strong>Custom CSS box:</strong> Small spacing or text size tweaks on one section, without editing theme files.</li>
+</ul>
+<p>Editor work also updates well, because settings carry across Dawn updates more smoothly than hand edited code.</p>
+<h2 id="when-code-needed">When do you need custom Liquid code instead?</h2>
+<p>You need custom code when the job depends on rules, data, or layouts Dawn does not offer. If a change must react to the cart, the collection, stock levels, or what a customer bought before, that is Liquid territory. So is a section Dawn does not have, built so your team can still edit it in the editor.</p>
+<p>Examples include bundle builders, size guides by product type, and badges only on sale products. Our <a href="/services/custom-liquid-development">custom Liquid development</a> service covers this level.</p>
+<p>Editor changes cost your time only. Code is quoted from a scope, inside packages such as Starter at $279, Growth at $479, or Custom from $949. See our <a href="/blog/shopify-theme-customization-cost">customization cost guide</a> and <a href="/pricing">pricing page</a>.</p>
+<h2 id="decision-table">Which tasks belong in the editor, and which need code?</h2>
+<p>Check your task here before hiring anyone. Editor tasks are worth trying yourself on a duplicate theme. Code tasks need a clear brief, covered below.</p>
+<table>
+<thead>
+<tr><th>Task</th><th>Editor or code</th><th>Why</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Colours, fonts, or logo</strong></td><td>Editor</td><td>Built in theme settings.</td></tr>
+<tr><td><strong>Reorder homepage sections</strong></td><td>Editor</td><td>Drag and drop in the editor.</td></tr>
+<tr><td><strong>FAQ or testimonial section</strong></td><td>Editor</td><td>Dawn includes suitable sections.</td></tr>
+<tr><td><strong>Small spacing tweak</strong></td><td>Editor first</td><td>The custom CSS box handles it safely.</td></tr>
+<tr><td><strong>Badge only on sale products</strong></td><td>Code</td><td>Needs a rule reading price data.</td></tr>
+<tr><td><strong>Size guide by product type</strong></td><td>Code</td><td>Needs logic reading product data.</td></tr>
+<tr><td><strong>Bundle builder</strong></td><td>Code</td><td>New behaviour Dawn does not include.</td></tr>
+<tr><td><strong>Custom landing layout</strong></td><td>Code</td><td>Best built as an editable section.</td></tr>
+<tr><td><strong>Checkout layout changes</strong></td><td>Neither on standard plans</td><td>Shopify controls checkout. Settings and apps cover most needs.</td></tr>
+<tr><td><strong>Speed problems</strong></td><td>Review first</td><td>Often apps and image sizes, before any code.</td></tr>
+</tbody>
+</table>
+<h2 id="risks-of-code">What are the risks of editing Dawn code?</h2>
+<p>The main risks are updates overwriting edits, no backup when something breaks, slower pages from heavy code, and checkout limits code cannot change. Custom code is still a good tool. It just needs a process.</p>
+<h3>Will a Dawn update overwrite my custom code?</h3>
+<p>It can. Shopify copies settings and templates where it can, but hand edited files may not update automatically, and you will be warned about them. More edits mean more update work. Before updating, run our <a href="/tools/theme-update-risk-checker">theme update risk checker</a> and keep a list of custom changes to reapply and test.</p>
+<h3>What happens if code breaks with no backup?</h3>
+<p>A broken product page or cart stays broken in front of customers while you hunt for the mistake. A duplicate theme takes a minute to make and turns a crisis into a switch back. Editing your only live theme with no copy risks your sales.</p>
+<h3>Can custom code slow my store down?</h3>
+<p>Yes, if it loads extra scripts or large assets on every page. Good custom code is often lighter than an app doing the same job. Ask what the code loads, and whether it can load only on pages that need it.</p>
+<h3>Can code change the Shopify checkout?</h3>
+<p>On standard plans, no. Shopify controls checkout, and theme code cannot redesign it. Branding settings and apps cover most needs. Treat promises of a fully custom checkout on a standard plan with caution.</p>
+<h2 id="duplicate-theme-rule">Why should every change start on a duplicate theme?</h2>
+<p>Every change, editor or code, should start on a duplicate of your live theme. Build there, preview on phone and desktop, place a test order, and publish only when the change is proven. Customers never see half finished work, and the previous theme remains ready to switch back to.</p>
+<p>Name duplicates with date and purpose, and keep the last good theme until the new one trades safely.</p>
+<h2 id="brief-a-developer">How do you brief a developer so code work goes well?</h2>
+<p>Name the page, exact behaviour, and edge cases. Screenshots help. Ask for a written scope with price and testing steps.</p>
+<ul>
+<li><strong>Page and device:</strong> Where the change belongs, and whether it shows on phone, desktop, or both.</li>
+<li><strong>Exact behaviour:</strong> What a customer should see and do, step by step.</li>
+<li><strong>Edge cases:</strong> Sold out items, missing images, long names, empty cart.</li>
+<li><strong>Editing afterwards:</strong> Editor settings for your team, or fixed code?</li>
+<li><strong>Access:</strong> Collaborator or staff access only. Never your owner password.</li>
+<li><strong>Acceptance check:</strong> How you will test, including a test order, before launch.</li>
+</ul>
+<p>For small regular jobs, maintenance may beat one off quotes. Care is $89 per month for 4 small changes, reply within 1 business day. Growth is $179 per month for 10 changes, same day reply. See our <a href="/pricing">pricing page</a> for details.</p>
+<h2 id="faqs">Frequently asked questions about Dawn editor vs custom code</h2>
+<h3>Can I run a serious store on Dawn with no custom code?</h3>
+<p>Yes. Many stores trade well on Dawn with editor settings, good photography, and clear content. Code earns its place when a feature will help customers buy.</p>
+<h3>Is the custom CSS box in Dawn safe to use?</h3>
+<p>For small style tweaks, yes. It keeps changes in one visible place. Keep rules short and note what each does, so they make sense at update time.</p>
+<h3>Should I hire a developer or install an app?</h3>
+<p>Apps suit standard features needed quickly. Code suits exact processes or cases where app weight hurts speed. App setup with us is $25 per app, including theme checks.</p>
+<h3>How do I know if my theme is safe to update?</h3>
+<p>Check edited files, backups, and whether custom features are documented. Our <a href="/tools/theme-update-risk-checker">theme update risk checker</a> gives a quick read before you update.</p>
+<h3>What if a developer already edited my live theme?</h3>
+<p>Duplicate the theme now, list known changes, and test product page, cart, and checkout on a phone. Then decide whether to tidy the code or rebuild it as editable sections.</p>
+<h2 id="next-step">How do you choose the right route for your store?</h2>
+<p>Start in the editor, on a duplicate theme, and see how far Dawn takes you. If a rule, feature, or layout is missing, that is the moment for custom code, briefed clearly and built for easy editing. For a second opinion, see our <a href="/services/custom-liquid-development">custom Liquid development</a> service and <a href="/pricing">pricing</a>, then send us the task. We will say honestly whether it is an editor job, a maintenance change, or real development.</p>
+`
+    },
+    {
+      id: "shopify-app-cleanup-guide",
+      title: "Shopify App Cleanup Guide: Keep, Remove or Replace?",
+      date: "December 23, 2026",
+      author: "Nawaz Ahmad",
+      category: "SPEED",
+      readTime: "5 min read",
+      image: "/blog/shopify-app-cleanup-guide-cover.webp",
+      toc: [
+        { id: "why-apps-slow-your-store", title: "Why do apps slow your store down?" },
+        { id: "keep-remove-or-replace", title: "How do you decide to keep, remove or replace an app?" },
+        { id: "leftover-code-after-uninstall", title: "What happens to app code after you uninstall?" },
+        { id: "safe-removal-order", title: "What is the safe order for removing apps?" },
+        { id: "monthly-app-review", title: "How often should you review your apps?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "get-help-with-your-app-cleanup", title: "Get help with your app cleanup" }
+      ],
+      content: `
+        <p>A Shopify app cleanup means going through every installed app and making one clear decision for each: keep it because it earns its place, remove it because it does nothing useful, or replace it with a lighter option or a built in Shopify feature.</p>
+
+        <h2 id="why-apps-slow-your-store">Why do apps slow your store down?</h2>
+        <p>Many apps work by adding their own JavaScript and CSS files to your theme. Those files load in the visitor browser, often on every page, even where the app does nothing. A reviews widget might only show on product pages, but its script can still load on the home page, collection pages and the cart.</p>
+        <p>That combined load is script weight: file size, number of requests, scripts blocking content, and background activity from popups, chat widgets and pixels. One heavy app rarely ruins a store. Stacking ten of them on a mid range phone does.</p>
+        <p>Not every app adds storefront scripts. Admin only apps, such as order printing or inventory reports, usually have no effect on visitor speed. During a cleanup, admin only apps are a cost question, while storefront apps are a cost and speed question.</p>
+
+        <h2 id="keep-remove-or-replace">How do you decide to keep, remove or replace an app?</h2>
+        <p>Open your apps list in Shopify admin and ask four questions about each app. What job does it do? When did it last do that job? Does Shopify or your theme already do it? What breaks if it goes away tomorrow? If you cannot name the job, or the job ended months ago, remove it. If the job is real but Shopify or your theme now covers it, replace it with the built in option. If the job is real, current and not covered elsewhere, keep it.</p>
+        <p>The rows below are examples based on common app types, not a verdict on any specific app, because the right answer depends on your store.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Example app type</th>
+              <th>Keep, remove or replace</th>
+              <th>Why</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Example: reviews app</strong></td><td>Keep</td><td>Reviews support buying decisions. Keep one reviews app only and remove any second one from an old test.</td></tr>
+            <tr><td><strong>Example: popup app from a past sale</strong></td><td>Remove</td><td>The campaign ended but the script still loads everywhere. Reinstall later if needed, or use your email platform form.</td></tr>
+            <tr><td><strong>Example: announcement bar app</strong></td><td>Replace</td><td>Most modern themes include an announcement bar with no extra app script.</td></tr>
+            <tr><td><strong>Example: currency converter app</strong></td><td>Replace</td><td>Shopify Markets handles local currencies natively for many stores. Check Markets before paying for a converter.</td></tr>
+            <tr><td><strong>Example: live chat nobody answers</strong></td><td>Remove</td><td>An unanswered chat hurts trust and adds weight. A clear contact page serves visitors better.</td></tr>
+            <tr><td><strong>Example: admin only reporting app</strong></td><td>Keep or remove on cost</td><td>It does not slow the storefront. Keep it only if someone reads the reports.</td></tr>
+          </tbody>
+        </table>
+        <p>Watch for duplicates. Two apps doing the same job, such as two review systems or two upsell tools, is a common cleanup finding. Keep the one holding your data, export what you need from the other, and remove the spare.</p>
+
+        <h2 id="leftover-code-after-uninstall">What happens to app code after you uninstall?</h2>
+        <p>Uninstalling stops billing and removes app access, but it does not always remove everything the app added to your theme. Apps using theme app extensions are cleaner, because their blocks switch off when the app goes. Older apps, and apps that asked you to paste code into theme files, can leave snippets or script tags behind. Leftover code can keep loading files or show broken widgets.</p>
+        <p>Before uninstalling, check the app help docs for removal instructions. Good apps say exactly what to delete from the theme. If code was added to files like theme.liquid or a product template, remove it as part of the uninstall, not weeks later. Our <a href="/services/shopify-maintenance-services">Shopify maintenance services</a> cover this kind of careful cleanup, tested before it reaches your live theme.</p>
+
+        <h2 id="safe-removal-order">What is the safe order for removing apps?</h2>
+        <p>Remove apps one at a time and test after each removal. First duplicate your live theme so you always have a clean copy to roll back to. Start with the removals you are most sure about, such as ended campaign tools and obvious duplicates. Save risky ones, like anything touching subscriptions or product options, for last with extra testing.</p>
+        <p>After each uninstall, walk the store as a customer would. Load the home page, a collection page and a product page. Add a product to the cart, change the quantity, and go through checkout as far as you can, or place a test order if your setup allows it. Check on your phone too. If something looks wrong, it was the last app removed.</p>
+        <p>Theme changes carry similar risk, which is why we built a free <a href="/tools/theme-update-risk-checker">theme update risk checker</a>. It helps you see what might break before you update or heavily edit a theme, so cleanup work and theme work do not collide.</p>
+
+        <h2 id="monthly-app-review">How often should you review your apps?</h2>
+        <p>Once a month is enough for most stores, and it takes about fifteen minutes once the first cleanup is done. Check each app against the same four questions, and compare what it costs with what it returned. Watch apps installed during a sale, because those stay after their job ends, and note what you removed and when.</p>
+        <p>Set one rule for new installs: whoever installs an app writes down why, plus a date to review it. This habit fits naturally into a maintenance routine. Our Maintenance Care plan at $89/mo includes 4 small changes a month, and Maintenance Growth at $179/mo includes 10 changes, a practical way to hand this review to someone who will actually do it. See our <a href="/pricing">pricing page</a> for full details.</p>
+
+        <h2 id="faqs">Frequently asked questions</h2>
+        <h3>How many apps should a Shopify store have?</h3>
+        <p>There is no magic number. Twelve apps that all earn their place can be faster than six heavy storefront widgets. Judge each app by its job and the scripts it adds, not the total count.</p>
+        <h3>Will removing apps definitely make my store faster?</h3>
+        <p>Removing storefront apps that load scripts on every page usually helps, especially duplicates and ended campaign tools. Removing admin only apps saves money but does not change visitor speed. Measure before and after.</p>
+        <h3>What should I export before uninstalling an app?</h3>
+        <p>Anything you cannot recreate: reviews, loyalty points, subscription records or form submissions. After uninstall, getting data back depends on the app developer, so export first.</p>
+        <h3>Can leftover app code break my checkout?</h3>
+        <p>Checkout is controlled by Shopify, so theme leftovers rarely break payment. They more often break product pages, carts and widgets. Still test the full path to checkout after every removal.</p>
+        <h3>Should I remove an app or just disable it?</h3>
+        <p>Disabling a widget in app settings may hide it while its script still loads. If you do not need the app, uninstall it properly and clean up any theme code it added.</p>
+
+        <h2 id="get-help-with-your-app-cleanup">Get help with your app cleanup</h2>
+        <p>If your apps list has grown beyond what you can confidently untangle, we can audit it with you, flag keep, remove and replace decisions, and handle removals and leftover code safely on a duplicate theme first. Start with our <a href="/services/shopify-maintenance-services">Shopify maintenance services</a>, or see the plans on our <a href="/pricing">pricing page</a>.</p>
+      `
+    },
+    {
+      id: "shopify-product-page-not-converting",
+      title: "Shopify Product Page Not Converting? Fix in This Order",
+      date: "December 23, 2026",
+      author: "Nawaz Ahmad",
+      category: "CONVERSION",
+      readTime: "5 min read",
+      image: "/blog/shopify-product-page-not-converting-cover.webp",
+      toc: [
+        { id: "traffic-but-no-sales", title: "Why do you get traffic but no sales?" },
+        { id: "price-and-shipping-clarity", title: "Is your price and shipping clear before checkout?" },
+        { id: "images-and-variants", title: "Do your images and variants answer buyer questions?" },
+        { id: "trust-signals", title: "Can a stranger trust your store enough to pay?" },
+        { id: "mobile-and-speed", title: "What breaks the product page on mobile?" },
+        { id: "checkout-friction", title: "Where does checkout lose people?" },
+        { id: "fix-order", title: "What order should you fix things in?" },
+        { id: "faqs", title: "Frequently asked questions" },
+        { id: "get-a-second-pair-of-eyes", title: "Get a second pair of eyes on your product page" }
+      ],
+      content: `
+        <p>If your Shopify product page gets traffic but few sales, the cause is usually not one big flaw. It is a short chain of small doubts: shipping cost is unclear, photos do not show scale, the size selector is confusing, or the returns policy is nowhere to be found. This is a diagnostic checklist in fix order. For the design side, see our post on <a href="/blog/high-converting-product-pages">high converting product pages</a>.</p>
+
+        <h2 id="traffic-but-no-sales">Why do you get traffic but no sales?</h2>
+        <p>Traffic with no sales means people are interested enough to click, then something on the page stops them. Before changing anything, check where visitors stop. In Shopify analytics, compare sessions, added to cart and reached checkout for the same period. If many people view products but few add to cart, the problem is on the product page: price, images, variants or trust. If people add to cart but do not check out, look at shipping costs, delivery times and checkout friction.</p>
+        <p>Also check the traffic itself. If one source bounces instantly while others browse, targeting may be the issue. Fix the page problems below either way, because they affect ready to buy visitors too.</p>
+
+        <h2 id="price-and-shipping-clarity">Is your price and shipping clear before checkout?</h2>
+        <p>The most common silent killer is a surprise at checkout. The visitor accepts the product price, clicks through, then meets a shipping fee or delivery estimate they did not expect, and leaves. Put the key facts on the product page: the price, whether shipping is free or what it costs, and a realistic delivery timeframe. If free shipping starts over a threshold, show how close the cart is to reaching it.</p>
+        <p>Check price presentation too. A compare at price should be a real previous price, not an invented one. If taxes or duties may be added later for international buyers, a short honest note beats a checkout surprise.</p>
+
+        <h2 id="images-and-variants">Do your images and variants answer buyer questions?</h2>
+        <p>Online, photos do the job that picking the product up does in a shop. Blurry images, supplier photos every competitor also uses, or one front shot for a detailed product all create doubt. Clear phone photos on a plain background, plus one shot showing size against a hand, beat a polished render.</p>
+        <p>Variants cause quiet losses too. The selected size or colour should be obvious, sold out options clearly marked rather than selectable, and choosing a variant should update the photo and price so the visitor knows the choice registered. Put any size guide next to the selector, not in a footer link.</p>
+
+        <h2 id="trust-signals">Can a stranger trust your store enough to pay?</h2>
+        <p>A first time visitor is deciding whether your store is real. Genuine, specific reviews near the buy button help, and reviews should never be invented. A clear returns policy matters just as much: how long buyers have, who pays return shipping, and how refunds work, in plain language and linked from the product page. A monitored email address shows a human stands behind the store.</p>
+        <p>Consistency matters too. Name, price and delivery promise should match across ad, page and cart. A mismatch reads as carelessness, and carelessness makes people careful with their card.</p>
+
+        <h2 id="mobile-and-speed">What breaks the product page on mobile?</h2>
+        <p>Most product page visits happen on phones, so test yours on a real phone, not a resized desktop window. A common problem is a sticky add to cart bar covering the variant selector, price or returns link as the visitor scrolls.</p>
+        <p>Speed is part of the same test. Heavy images and too many app scripts make the page feel broken on mobile data, and visitors leave before the buy button appears. Compress product images and remove apps that load on the product page without earning their place. Our free <a href="/tools/shopify-store-checker">Shopify store checker</a> gives a quick outside view of common store issues.</p>
+
+        <h2 id="checkout-friction">Where does checkout lose people?</h2>
+        <p>If add to cart numbers look healthy but orders do not, walk your own checkout as a guest. Count the steps, look for forced account creation, and check that expected payment options are on, including accelerated options like Shop Pay where available. Confirm discount codes work if you promote them, and that checkout shipping rates match what the product page promised.</p>
+        <p>Test error paths too: wrong card, incomplete address, sold out variant in cart. Error messages should say exactly what to fix.</p>
+
+        <h2 id="fix-order">What order should you fix things in?</h2>
+        <p>Work down this table in order. Later fixes cannot rescue a page where shipping is a surprise.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Fix</th>
+              <th>Why first</th>
+              <th>Effort</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Shipping cost and delivery time on the product page</strong></td><td>Removes the biggest checkout surprise, which loses ready buyers.</td><td>Low: theme text or a page block.</td></tr>
+            <tr><td><strong>Variant selector clarity</strong></td><td>A confused size or colour choice stops add to cart entirely.</td><td>Low to medium: theme settings or small code change.</td></tr>
+            <tr><td><strong>Returns policy and contact details linked from the page</strong></td><td>Answers the trust question for first time visitors.</td><td>Low: write once, link everywhere.</td></tr>
+            <tr><td><strong>Mobile sticky bar and tap targets</strong></td><td>Most traffic is mobile, and a bar covering content blocks decisions.</td><td>Medium: theme adjustment and phone testing.</td></tr>
+            <tr><td><strong>Product images showing scale and detail</strong></td><td>Photos replace handling the product, but reshoots take longer.</td><td>Medium: a focused phone photo session.</td></tr>
+            <tr><td><strong>Page speed cleanup</strong></td><td>Helps every page, but rarely the single reason for zero sales.</td><td>Medium: image compression and app review.</td></tr>
+            <tr><td><strong>Checkout walkthrough and payment options</strong></td><td>Fixes losses after add to cart, once the page converts.</td><td>Low: settings check plus a test order.</td></tr>
+          </tbody>
+        </table>
+        <p>Change one group at a time and watch add to cart and checkout numbers for a fair period before judging.</p>
+
+        <h2 id="faqs">Frequently asked questions</h2>
+        <h3>How long should I wait before judging a product page fix?</h3>
+        <p>Long enough for a meaningful number of sessions. Judge on add to cart rate first, because it moves before orders do.</p>
+        <h3>Is my price simply too high?</h3>
+        <p>Possibly, but test clarity first. Many pages lose buyers to shipping surprises, not the headline price.</p>
+        <h3>Do I need reviews before a product page can convert?</h3>
+        <p>No. New products sell without reviews when the rest of the page is clear and honest. Show reviews when you have real ones, and lean on returns, contact details and good photos meanwhile. Never invent reviews.</p>
+        <h3>Should the add to cart button be sticky on mobile?</h3>
+        <p>It can help on long pages, as long as it never covers the price, variant selector or key links. Test the full scroll on your own phone. If the bar hides decision making content, shrink or remove it.</p>
+        <h3>What if traffic is low as well as conversion?</h3>
+        <p>Fix the page basics first anyway. They are cheap and every future visitor benefits. Then work on traffic quality. More visitors to a page with a shipping surprise only scales the problem.</p>
+
+        <h2 id="get-a-second-pair-of-eyes">Get a second pair of eyes on your product page</h2>
+        <p>If you have worked through this checklist and sales still do not match your traffic, an outside review can spot what familiarity hides. Our <a href="/services/shopify-store-audit">Shopify store audit</a> walks your product pages, cart and checkout as a buyer would and reports fixes in priority order. Start with the free <a href="/tools/shopify-store-checker">Shopify store checker</a>, and see options on our <a href="/pricing">pricing page</a>, from Starter at $279 and Growth at $479 to Custom from $949.</p>
+      `
     }
 ];
