@@ -8,7 +8,7 @@ const PolicyGenerator = () => {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   
   const [formData, setFormData] = useState({
-    storeName: "",
+    storeName: "Your Store",
     email: "",
     websiteUrl: "",
     refundDays: "30",
@@ -177,6 +177,13 @@ These terms are governed by the laws of the jurisdiction where the business is r
                 <p className="text-white/65 text-sm leading-relaxed">{f.detail}</p>
               </div>
             ))}
+          </div>
+
+          <div className="max-w-3xl mb-16 rounded-2xl border border-white/5 bg-white/[0.02] p-6 space-y-3">
+            <p className="text-white/70 text-sm leading-relaxed">How it works: policy text is assembled in your browser from the store details and options you enter, covering privacy, refunds and terms in plain sections you can copy into Shopify.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Limits: this is a template, not legal advice. Have a qualified professional review your policies for your country, products and data practices before you rely on them.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Privacy: this generator runs in your browser. Your store details are not sent or stored.</p>
+            <p className="text-sm"><a href="/pricing" className="text-[#f9a825] hover:underline font-semibold">Ready to build? Starter Store is $279 with clear limits</a></p>
           </div>
 
           <div className="max-w-3xl">

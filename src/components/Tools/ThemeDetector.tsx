@@ -185,6 +185,13 @@ const ThemeDetector = () => {
           </div>
 
           {/* FAQ SECTION (With Accordion Logic) */}
+          <div className="max-w-3xl mb-16 rounded-2xl border border-white/5 bg-white/[0.02] p-6 space-y-3">
+            <p className="text-white/70 text-sm leading-relaxed">How it works: enter a store URL and the tool reads the public page code for theme fingerprints and common app scripts, then reports the likely theme and detected apps.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Limits: detection is based on public code signals. Heavily customised themes and apps that load quietly may be missed or matched to their base theme.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Privacy: only the store URL you enter is fetched and checked. Nothing else is sent or stored.</p>
+            <p className="text-sm"><a href="/services/shopify-theme-customization-services" className="text-[#f9a825] hover:underline font-semibold">See Shopify theme customization services</a></p>
+          </div>
+
           <div className="max-w-3xl">
             <div className="flex items-center gap-4 mb-10">
               <HelpCircle className="text-[#f9a825]" size={32} />

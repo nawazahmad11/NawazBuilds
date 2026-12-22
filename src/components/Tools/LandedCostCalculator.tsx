@@ -3,11 +3,11 @@ import { HelpCircle, ChevronDown, Calculator, ArrowRight, PieChart, Info, Trendi
 import toolData from "../../data/tool-content.json";
 
 const LandedCostCalculator = () => {
-  const [unitCost, setUnitCost] = useState<number>(0);
-  const [units, setUnits] = useState<number>(0);
-  const [freight, setFreight] = useState<number>(0);
-  const [dutyPct, setDutyPct] = useState<number>(0);
-  const [otherFees, setOtherFees] = useState<number>(0);
+  const [unitCost, setUnitCost] = useState<number>(8);
+  const [units, setUnits] = useState<number>(500);
+  const [freight, setFreight] = useState<number>(900);
+  const [dutyPct, setDutyPct] = useState<number>(5);
+  const [otherFees, setOtherFees] = useState<number>(250);
   const [targetMargin, setTargetMargin] = useState<number>(40);
 
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -171,6 +171,13 @@ const LandedCostCalculator = () => {
                 <p className="text-white/65 text-sm leading-relaxed">{f.detail}</p>
               </div>
             ))}
+          </div>
+
+          <div className="max-w-3xl mb-16 rounded-2xl border border-white/5 bg-white/[0.02] p-6 space-y-3">
+            <p className="text-white/70 text-sm leading-relaxed">How it works: landed cost per unit is unit cost plus freight, duty and other fees spread across the units in the shipment. The suggested price then applies your target margin to that true cost.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Limits: duty and freight vary by country, carrier and product class. Check your actual rates before ordering, and add warehousing or returns costs if they apply.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Privacy: this calculator runs in your browser. Nothing you type is sent or stored.</p>
+            <p className="text-sm"><a href="/pricing" className="text-[#f9a825] hover:underline font-semibold">See published pricing, Starter Store $279 and Growth Store $479</a></p>
           </div>
 
           <div className="max-w-3xl">

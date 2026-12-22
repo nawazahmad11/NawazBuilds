@@ -3,10 +3,10 @@ import { HelpCircle, ChevronDown, Calculator, ArrowRight, PieChart, Info, Trendi
 import toolData from "../../data/tool-content.json";
 
 const BreakEvenRoasCalculator = () => {
-  const [sellingPrice, setSellingPrice] = useState<number>(0);
-  const [productCost, setProductCost] = useState<number>(0);
-  const [shippingCost, setShippingCost] = useState<number>(0);
-  const [otherCost, setOtherCost] = useState<number>(0);
+  const [sellingPrice, setSellingPrice] = useState<number>(60);
+  const [productCost, setProductCost] = useState<number>(22);
+  const [shippingCost, setShippingCost] = useState<number>(6);
+  const [otherCost, setOtherCost] = useState<number>(2);
   const [feesPct, setFeesPct] = useState<number>(3.2);
 
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -166,6 +166,13 @@ const BreakEvenRoasCalculator = () => {
                 <p className="text-white/65 text-sm leading-relaxed">{f.detail}</p>
               </div>
             ))}
+          </div>
+
+          <div className="max-w-3xl mb-16 rounded-2xl border border-white/5 bg-white/[0.02] p-6 space-y-3">
+            <p className="text-white/70 text-sm leading-relaxed">How it works: break even ROAS is your selling price divided by the profit left on one order before ad spend, after product, shipping, other costs and payment fees. Ads must return at least that multiple to cover the order.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Limits: a per order view. It does not include returns, taxes, fixed overheads or repeat purchases unless you add them to other costs.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Privacy: this calculator runs in your browser. Nothing you type is sent or stored.</p>
+            <p className="text-sm"><a href="/pricing" className="text-[#f9a825] hover:underline font-semibold">See published pricing, Starter Store $279 and Growth Store $479</a></p>
           </div>
 
           <div className="max-w-3xl">

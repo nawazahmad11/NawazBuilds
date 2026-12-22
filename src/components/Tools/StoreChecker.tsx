@@ -193,6 +193,13 @@ const StoreChecker = () => {
             ))}
           </div>
 
+          <div className="max-w-3xl mb-16 rounded-2xl border border-white/5 bg-white/[0.02] p-6 space-y-3">
+            <p className="text-white/70 text-sm leading-relaxed">How it works: work through the checklist honestly and the score shows where your store stands across speed, product pages, trust and checkout, with the weakest areas first.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Limits: this is a self check, not a full audit. It cannot see your analytics, theme code or checkout settings, so treat the score as a starting list, not a verdict.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Privacy: this checker runs in your browser. Your answers are not sent or stored.</p>
+            <p className="text-sm"><a href="/services/shopify-store-audit" className="text-[#f9a825] hover:underline font-semibold">Want the full picture? See the Shopify store audit</a></p>
+          </div>
+
           <div className="max-w-3xl">
             <div className="flex items-center gap-4 mb-10">
               <HelpCircle className="text-[#f9a825]" size={32} />

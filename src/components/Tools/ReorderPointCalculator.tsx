@@ -3,10 +3,10 @@ import { HelpCircle, ChevronDown, Calculator, ArrowRight, PieChart, Info, Trendi
 import toolData from "../../data/tool-content.json";
 
 const ReorderPointCalculator = () => {
-  const [dailySales, setDailySales] = useState<number>(0);
-  const [leadTime, setLeadTime] = useState<number>(0);
+  const [dailySales, setDailySales] = useState<number>(12);
+  const [leadTime, setLeadTime] = useState<number>(14);
   const [safetyDays, setSafetyDays] = useState<number>(3);
-  const [currentStock, setCurrentStock] = useState<number>(0);
+  const [currentStock, setCurrentStock] = useState<number>(220);
 
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
@@ -146,6 +146,13 @@ const ReorderPointCalculator = () => {
                 <p className="text-white/65 text-sm leading-relaxed">{f.detail}</p>
               </div>
             ))}
+          </div>
+
+          <div className="max-w-3xl mb-16 rounded-2xl border border-white/5 bg-white/[0.02] p-6 space-y-3">
+            <p className="text-white/70 text-sm leading-relaxed">How it works: reorder point is average daily sales multiplied by supplier lead time in days, plus safety stock for the buffer days you choose. When stock falls to that level, it is time to reorder.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Limits: it assumes steady daily sales. Seasonal spikes, promotions and supplier delays need a bigger safety buffer than the sample shows.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Privacy: this calculator runs in your browser. Nothing you type is sent or stored.</p>
+            <p className="text-sm"><a href="/services/shopify-development-services" className="text-[#f9a825] hover:underline font-semibold">See Shopify development services</a></p>
           </div>
 
           <div className="max-w-3xl">

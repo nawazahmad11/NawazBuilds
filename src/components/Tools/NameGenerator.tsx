@@ -3,7 +3,7 @@ import { Copy, Sparkles, Check, HelpCircle, ChevronDown, ShoppingBag, Hash, Spar
 import toolData from "../../data/tool-content.json";
 
 const NameGenerator = () => {
-  const [keyword, setKeyword] = useState("");
+  const [keyword, setKeyword] = useState("Glow");
   const [category, setCategory] = useState("Shopify Business");
   const [results, setResults] = useState<string[]>([]);
   const [copiedIndex, setCopiedIndex] = useState<number | null>(null);
@@ -172,6 +172,13 @@ const NameGenerator = () => {
                 <p className="text-white/65 text-sm leading-relaxed">{f.detail}</p>
               </div>
             ))}
+          </div>
+
+          <div className="max-w-3xl mb-16 rounded-2xl border border-white/5 bg-white/[0.02] p-6 space-y-3">
+            <p className="text-white/70 text-sm leading-relaxed">How it works: names are built in your browser by combining your keyword with brandable prefixes, suffixes and category words, so you can shortlist directions quickly.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Limits: a generated name is a starting point, not a cleared brand. Check domain availability, trademarks and social handles before you commit to one.</p>
+            <p className="text-white/70 text-sm leading-relaxed">Privacy: this generator runs in your browser. Nothing you type is sent or stored.</p>
+            <p className="text-sm"><a href="/pricing" className="text-[#f9a825] hover:underline font-semibold">Ready to build? Starter Store is $279 with clear limits</a></p>
           </div>
 
           <div className="max-w-3xl">
