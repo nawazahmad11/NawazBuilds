@@ -42,7 +42,19 @@ export default function ShopifyDevelopmentServices() {
         },
         {
             q: "How much do Shopify development services cost?",
-            a: "Cost depends on scope and theme condition. You get a written scope and exact price after a strategy call, before anything starts."
+            a: "Published prices: Starter Store $279 one time for up to 20 products and 5 pages, Growth Store $479 for up to 50 products and 10 pages, and Custom Development from $949 for large catalogs, migrations and custom functionality. Maintenance starts at $89 per month. Full limits are on the pricing page, and custom work gets a written scope and exact price before anything starts."
+        },
+        {
+            q: "How long does a Shopify development project take?",
+            a: "Starter and Growth store builds are delivered in 13 to 15 days after your content arrives. Custom development timelines are set in the written scope before work starts, based on catalog size and functionality."
+        },
+        {
+            q: "How many revisions are included?",
+            a: "Starter Store includes 2 revision rounds and Growth Store includes 3. Extra revision rounds are $25 each, priced up front so there are no surprise bills."
+        },
+        {
+            q: "Who owns the store, theme and code after the build?",
+            a: "You do. Your store, domain, theme licence and apps stay in your name, and access is handed back to you when the work is done. Nothing is held hostage to keep you as a client."
         }
     ];
 
@@ -160,6 +172,57 @@ export default function ShopifyDevelopmentServices() {
                         <p>It starts with a strategy call about the outcome, not the code. You describe what the store needs to do. We tell you whether development is the right spend, or whether a setting, an app or a smaller fix solves it.</p>
                         <p>Then the work is scoped in writing: what will be built, what it depends on, and the exact price. Building happens on a duplicate of your live theme, so your store keeps selling while the work is tested. You review on the duplicate before anything goes live.</p>
                         <p>Publishing is a planned step, not a hope. Redirects, apps and checkout are checked against a list, and the old theme stays as a fallback. If you are not sure your store is ready for a build, a <a href="/services/shopify-store-audit" className="text-amber-500 hover:underline">store audit</a> is the smaller first step: it shows what needs development and what does not.</p>
+                    </div>
+                </div>
+            </section>
+
+            {/* Published pricing */}
+            <section className="py-16 max-w-4xl mx-auto px-6">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">How much do Shopify development services cost here?</h2>
+                <p className="text-zinc-400 leading-relaxed mb-8">Published pricing with clear limits, so you can judge the fit before any call. Extra work is priced up front too: extra product $4, extra page $39, extra revision round $25, extra app setup $25.</p>
+                <div className="overflow-x-auto rounded-2xl border border-zinc-900">
+                    <table className="w-full text-left text-sm">
+                        <thead>
+                            <tr className="border-b border-zinc-900 text-zinc-300">
+                                <th className="px-5 py-4">Package</th>
+                                <th className="px-5 py-4">Price</th>
+                                <th className="px-5 py-4">Limits</th>
+                            </tr>
+                        </thead>
+                        <tbody className="text-zinc-400">
+                            <tr className="border-b border-zinc-900">
+                                <td className="px-5 py-4 font-semibold text-zinc-200">Starter Store</td>
+                                <td className="px-5 py-4">$279 one time</td>
+                                <td className="px-5 py-4">Up to 20 products, 5 pages, 5 collections, 2 revision rounds, 13 to 15 days delivery</td>
+                            </tr>
+                            <tr className="border-b border-zinc-900">
+                                <td className="px-5 py-4 font-semibold text-zinc-200">Growth Store</td>
+                                <td className="px-5 py-4">$479 one time</td>
+                                <td className="px-5 py-4">Up to 50 products, 10 pages, 10 collections, 3 revision rounds, 13 to 15 days delivery</td>
+                            </tr>
+                            <tr className="border-b border-zinc-900">
+                                <td className="px-5 py-4 font-semibold text-zinc-200">Custom Development</td>
+                                <td className="px-5 py-4">From $949</td>
+                                <td className="px-5 py-4">Large catalogs, migrations and custom functionality, written scope before work starts</td>
+                            </tr>
+                            <tr>
+                                <td className="px-5 py-4 font-semibold text-zinc-200">Maintenance</td>
+                                <td className="px-5 py-4">From $89 per month</td>
+                                <td className="px-5 py-4">Up to 4 small changes a month on Care, up to 10 on Growth at $179, cancel any month</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p className="text-zinc-400 leading-relaxed mt-6">Payment is 50 percent to start and 50 percent before launch. Full detail, included and not included, is on the <a href="/pricing" className="text-amber-500 hover:underline">pricing page</a>.</p>
+            </section>
+
+            {/* Proof */}
+            <section className="py-16 bg-zinc-950 border-y border-zinc-900">
+                <div className="max-w-4xl mx-auto px-6">
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What does the finished work look like?</h2>
+                    <div className="space-y-5 text-zinc-400 leading-relaxed">
+                        <p>Judge a development company by finished stores, not promises. Recent build work includes a <a href="/case-studies/jewelry-store" className="text-amber-500 hover:underline">jewelry store</a>, a <a href="/case-studies/clothing-store" className="text-amber-500 hover:underline">clothing store</a> and fashion retail builds such as <a href="/case-studies/kith-store" className="text-amber-500 hover:underline">Kith Store</a> and <a href="/case-studies/District99" className="text-amber-500 hover:underline">District99</a>. Each case study shows what was built, so you can see the standard your store would get.</p>
+                        <p>Every build runs on a duplicate theme first, you review before anything goes live, and the old theme stays as a fallback after publishing. Your store, domain, theme licence and apps stay in your name throughout.</p>
                     </div>
                 </div>
             </section>
