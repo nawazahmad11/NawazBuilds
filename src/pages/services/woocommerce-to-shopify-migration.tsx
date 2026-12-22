@@ -311,7 +311,7 @@ export default function WooCommerceToShopifyMigration() {
                             <tr className="border-t border-zinc-800">
                                 <td className="px-4 py-3 font-medium text-zinc-200">Developer upkeep</td>
                                 <td className="px-4 py-3 text-zinc-400">Per fix billing, or a retainer that commonly runs $500 to $2,000 or more a month in the market</td>
-                                <td className="px-4 py-3 text-zinc-400">Changes are smaller and less frequent. Many owners cover them with a maintenance plan like ours at $99 a month</td>
+                                <td className="px-4 py-3 text-zinc-400">Changes are smaller and less frequent. Many owners cover them with a maintenance plan like ours from $89 a month</td>
                             </tr>
                         </tbody>
                     </table>
@@ -345,7 +345,33 @@ export default function WooCommerceToShopifyMigration() {
                 </div>
             </section>
 
-            {/* FAQ */}
+                        {/* Sample redirect map */}
+            <section className="py-16 bg-zinc-950 border-y border-zinc-900">
+                <div className="max-w-4xl mx-auto px-6">
+                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">What does the redirect map look like?</h2>
+                    <p className="text-zinc-400 leading-relaxed mb-8">A sample from the map file you receive and can check before launch. Every important WooCommerce URL is paired with its new Shopify address, with the reason recorded, so nothing is redirected on a guess.</p>
+                    <div className="overflow-x-auto rounded-2xl border border-zinc-900">
+                        <table className="w-full text-left text-sm">
+                            <thead>
+                                <tr className="border-b border-zinc-900 text-zinc-300">
+                                    <th className="px-4 py-3">Old URL</th>
+                                    <th className="px-4 py-3">New Shopify URL</th>
+                                    <th className="px-4 py-3">Why</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr className="border-b border-zinc-900"><td className="px-4 py-3 text-zinc-400">/product/runner-pro/</td><td className="px-4 py-3 text-zinc-400">/products/runner-pro</td><td className="px-4 py-3 text-zinc-400">Product page, same product, new address</td></tr>
+                                <tr className="border-b border-zinc-900"><td className="px-4 py-3 text-zinc-400">/product-category/mens-shoes/</td><td className="px-4 py-3 text-zinc-400">/collections/mens-shoes</td><td className="px-4 py-3 text-zinc-400">Category page, keeps its rankings and links</td></tr>
+                                <tr className="border-b border-zinc-900"><td className="px-4 py-3 text-zinc-400">/how-to-choose-running-shoes/</td><td className="px-4 py-3 text-zinc-400">/blogs/news/how-to-choose-running-shoes</td><td className="px-4 py-3 text-zinc-400">Blog post, content moved in full</td></tr>
+                                <tr className="border-b border-zinc-900"><td className="px-4 py-3 text-zinc-400">/my-account/</td><td className="px-4 py-3 text-zinc-400">/account/login</td><td className="px-4 py-3 text-zinc-400">Customer accounts, shoppers land where they expect</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p className="text-zinc-400 leading-relaxed mt-6">Your full map covers every product, collection, page and post that earns traffic or links, checked before launch and watched in Search Console after. Migration is quoted under Custom Development from $949 after a short audit, with the exact price in writing before work starts. See the <a href="/pricing" className="text-amber-500 hover:underline">pricing page</a> for all packages.</p>
+                </div>
+            </section>
+
+{/* FAQ */}
             <section className="py-20 max-w-3xl mx-auto px-6 border-t border-zinc-900">
                 <div className="text-center mb-12">
                     <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-white mb-2">Frequently Asked Questions</h2>
