@@ -1908,7 +1908,7 @@ export const blogPosts = [
       <p>Added together, those small problems become the real cost. A feature quietly breaks, pages load a little slower, and fewer visitors buy. The rescue job at the end costs far more than steady care would have.</p>
       <h2 id="what-does-monthly-maintenance-actually-cover">What does monthly maintenance actually cover?</h2>
       <p>Monthly maintenance covers theme updates applied to a copy first and checked, app updates and review, and backup checks. It also covers security checks on accounts and permissions, checkout testing with test orders, and broken link and error checks. Speed is watched on key pages, small fixes are handled, and you get a monthly health report.</p>
-      <p>That list is the published scope of our <a href="/services/shopify-maintenance-services">Shopify maintenance services</a>, and plans start at $99 per month. The point of the cycle is simple. Problems get caught while they are still small and cheap to fix.</p>
+      <p>That list is the published scope of our <a href="/services/shopify-maintenance-services">Shopify maintenance services</a>, and plans start at $89 per month. The point of the cycle is simple. Problems get caught while they are still small and cheap to fix.</p>
       <h2 id="faqs">Frequently asked questions</h2>
       <p><strong>Can I maintain my store myself?</strong>
       Yes, if you have the time and the technical confidence. Many owners do the basics well, such as updates, checks and test orders. The key is a regular cycle, not who does the work.</p>
@@ -3403,7 +3403,7 @@ export const blogPosts = [
       Shopify builds these files itself and advises against editing them by hand. The structure is strict, and a small change can make the file fail to import or quietly unlink steps inside it. Import the file unchanged and make your changes in the Flow editor, where the workflow is visual and validated.</p>
       <p><strong>How do I back up my store automations?</strong>
       Export every active workflow whenever one changes, and export the full set before theme changes or app removals. Store the files with your store records, named clearly, and check them occasionally against the workflows your store actually runs.</p>
-      <p>Workflow backups are a small job that prevents a bad week, and they are part of the monthly care in our <a href="/services/shopify-maintenance-services">maintenance plans</a>. For $99 per month, we keep your store updated, backed up and checked, including the automations it depends on, and we report back in plain language. If your store runs on Flow and nobody could say where the backups are, that is the place to start. You can also begin with our <a href="/services/shopify-store-audit">free Shopify store audit</a>, and we will flag the operational risks we find, automations included.</p>
+      <p>Workflow backups are a small job that prevents a bad week, and they are part of the monthly care in our <a href="/services/shopify-maintenance-services">maintenance plans</a>. For $89 per month, we keep your store updated, backed up and checked, including the automations it depends on, and we report back in plain language. If your store runs on Flow and nobody could say where the backups are, that is the place to start. You can also begin with our <a href="/services/shopify-store-audit">free Shopify store audit</a>, and we will flag the operational risks we find, automations included.</p>
       `
     },
 
@@ -4120,7 +4120,7 @@ export const blogPosts = [
       <p>What Shopify does not look after is your particular store. Your theme and its customizations, the apps you installed and the permissions they hold, your product data, your staff accounts and whether anyone could restore your store after a bad edit all belong to you. Shopify will not roll back a product you deleted by mistake, remove the leftover code of an app you uninstalled, or notice that a former freelancer still has full access to your admin. That gap between the platform and your store is exactly what a maintenance package pays for. When a provider describes their service, check that they are selling you the second list, not charging you to watch Shopify do the first one.</p>
       <h2 id=\"how-much-does-shopify-maintenance-cost-per-month\">How much does Shopify maintenance cost per month?</h2>
       <p>Prices for shopify maintenance vary with the size of the store and how much hands on time is included, but the structure matters more than the number. Most packages are priced one of three ways: a fixed monthly fee for a defined task list, a bank of support hours, or a hybrid with tasks included and hours for changes. Fixed fee packages suit most small and mid sized stores because the cost is predictable and the routine work is guaranteed to happen. Published packages across the market range from under a hundred dollars a month for a basic task list to several thousand for large stores with development time included, which is why comparing task lists matters more than comparing headline prices.</p>
-      <p>For a fair comparison, our own maintenance plan is published openly: $99 per month, covering the monthly care tasks in the table above, small fixes, and a plain language report each month. Whatever provider you compare, ask them to put their task list next to their price the same way. A cheaper package that skips backups and testing is not cheaper the first time an update breaks your checkout during a sale. A more expensive one should be able to show you what the extra money buys in hours, response times or included work.</p>
+      <p>For a fair comparison, our own maintenance plan is published openly: $89 per month, covering the monthly care tasks in the table above, small fixes, and a plain language report each month. Whatever provider you compare, ask them to put their task list next to their price the same way. A cheaper package that skips backups and testing is not cheaper the first time an update breaks your checkout during a sale. A more expensive one should be able to show you what the extra money buys in hours, response times or included work.</p>
       <p>Also check what is not included. Emergency work outside hours, major redesigns and new feature builds are commonly excluded, which is fair, as long as it is written down before you sign rather than discovered during your busiest week.</p>
       <h2 id=\"what-is-the-difference-between-support-and-maintenance\">What is the difference between support and maintenance?</h2>
       <p>Maintenance is the scheduled work that stops problems happening. Support is help when something has already gone wrong or when you need a change made. A shopify maintenance service keeps your theme updated, your backups current and your store checked. Support answers the message that says the discount code is not working an hour before your launch email goes out.</p>
@@ -4146,7 +4146,7 @@ export const blogPosts = [
       <p><strong>What should a Shopify maintenance package include?</strong>
       Theme and app updates tested before publishing, backups, uptime monitoring, security and access checks, a small changes allowance, speed and health checks, and a plain language monthly report.</p>
       <p><strong>How much does Shopify maintenance cost per month?</strong>
-      It depends on store size and included time. Published packages range from under a hundred dollars a month for a basic task list to several thousand for large stores with development included. Our published plan is $99 per month. Judge any package by its written task list next to the price, not by price alone.</p>
+      It depends on store size and included time. Published packages range from under a hundred dollars a month for a basic task list to several thousand for large stores with development included. Our published plan is $89 per month. Judge any package by its written task list next to the price, not by price alone.</p>
       <p><strong>Does Shopify not maintain my store for me already?</strong>
       Shopify maintains the platform: hosting, its own security and core updates. It does not maintain your store. Your theme, apps, product data, staff access and backups are your responsibility, and that is the part a maintenance package covers.</p>
       <p><strong>Do I need maintenance if my store is small?</strong>
@@ -4156,7 +4156,7 @@ export const blogPosts = [
       <p><strong>What happens to unused hours in a maintenance package?</strong>
       It depends on the provider. Some roll unused hours into the next month, others let them lapse. It is one of the first things to ask before signing, along with the minimum term and how the provider accesses your store.</p>
       <h2 id=\"hand-the-monthly-routine-over\">Hand the monthly routine over</h2>
-      <p>If your store has gone months without a backup, an update check or an access review, start with our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a> and we will tell you where your store stands. If it needs ongoing care, our <a href=\"/services/shopify-maintenance-services\">maintenance plan</a> covers the full monthly routine for $99 per month, with a plain language report so you always know what was done.</p>
+      <p>If your store has gone months without a backup, an update check or an access review, start with our <a href=\"/services/shopify-store-audit\">free Shopify store audit</a> and we will tell you where your store stands. If it needs ongoing care, our <a href=\"/services/shopify-maintenance-services\">maintenance plan</a> covers the full monthly routine for $89 per month, with a plain language report so you always know what was done.</p>
       `
     },
     {
@@ -4327,7 +4327,7 @@ export const blogPosts = [
         <li><strong>A paid theme license, if you chose one.</strong> Usually a one time cost, separate from any development work on that theme.</li>
         <li><strong>Apps.</strong> Many stores run a handful of paid apps for reviews, email, subscriptions or search. Each looks small; together they become a real monthly line, so count them before launch.</li>
         <li><strong>Your domain.</strong> A small yearly cost, whether bought through Shopify or elsewhere.</li>
-        <li><strong>Ongoing care.</strong> Updates, backups, checks and small changes, done by you in your own time or through a maintenance plan. Ours is a published $99 per month, so this line can be a known number.</li>
+        <li><strong>Ongoing care.</strong> Updates, backups, checks and small changes, done by you in your own time or through a maintenance plan. Ours is a published $89 per month, so this line can be a known number.</li>
         <li><strong>Payment processing.</strong> A percentage of each order plus a fixed fee per transaction, set by your payment provider.</li>
       </ul>
       <p>None of these are hidden costs. They are simply separate from the build quote, and a proper proposal will list them alongside it so your first year budget is real.</p>
@@ -4735,7 +4735,7 @@ export const blogPosts = [
         <li><strong>Your Shopify subscription.</strong> The monthly plan fee is paid to Shopify directly, whichever designer you hire, and continues for as long as the store runs.</li>
         <li><strong>Premium theme licenses and paid apps.</strong> If the design uses a paid theme, its license is a separate purchase, and app subscriptions are billed monthly by their makers. A store with eight apps can spend more on subscriptions in a year than the build cost, so ask for the expected monthly total before launch.</li>
         <li><strong>Product photography and video.</strong> Design assumes usable images exist. New photography is a separate job, whether the studio arranges it or you do.</li>
-        <li><strong>Ongoing maintenance after launch.</strong> Updates, backups, small fixes, and app changes after handover are running costs, not build costs. Our own maintenance runs at $99 per month for stores that want it handled; plenty of owners do it themselves using the training from stage five.</li>
+        <li><strong>Ongoing maintenance after launch.</strong> Updates, backups, small fixes, and app changes after handover are running costs, not build costs. Our own maintenance runs at $89 per month for stores that want it handled; plenty of owners do it themselves using the training from stage five.</li>
         <li><strong>Marketing.</strong> Ads, email campaigns, and search optimization bring people to the store. A design service builds the store they arrive at.</li>
       </ul>
       <p>None of these are hidden charges when a quote is written properly; they are simply separate lines. Ask any provider to list them before you sign, and the comparison between quotes becomes honest.</p>
@@ -5696,7 +5696,7 @@ export const blogPosts = [
       <p><strong>Should I pay for ongoing speed optimization?</strong>
       Ongoing help makes sense as store care: watching load numbers, cleaning up after app changes and keeping images in line as you add products. That is maintenance work, and it is different from a one time score boost. Pay for the watching and the cleaning, not for a number.</p>
       <h2 id="slow-store-and-not-sure-where-the-weight-is">Slow store, and not sure where the weight is?</h2>
-      <p>Start by finding out what is actually heavy. Our <a href="/services/shopify-store-audit">Shopify store audit</a> measures your store and names the specific causes, whether that is the hero image, an app pile up or theme code, in plain language with the numbers attached. If the cause is accumulation over time, our <a href="/services/shopify-maintenance-services">maintenance services</a> keep it from building back up: monthly checks on speed, apps and theme health, at a fixed $99 a month, so the store stays as fast as the day it was cleaned.</p>
+      <p>Start by finding out what is actually heavy. Our <a href="/services/shopify-store-audit">Shopify store audit</a> measures your store and names the specific causes, whether that is the hero image, an app pile up or theme code, in plain language with the numbers attached. If the cause is accumulation over time, our <a href="/services/shopify-maintenance-services">maintenance services</a> keep it from building back up: monthly checks on speed, apps and theme health, at a fixed $89 a month, so the store stays as fast as the day it was cleaned.</p>
       `
     },
     {
@@ -6025,7 +6025,7 @@ export const blogPosts = [
 <h2 id="how-often-should-maintenance-happen">How often should maintenance happen?</h2>
 <p>Monthly is the right rhythm for most stores. It is frequent enough to catch app and theme changes, and light enough to stay affordable. Stores with heavy custom code, frequent campaigns, or many apps may need checks more often. The plan should state the rhythm clearly, along with how urgent issues are handled between scheduled checks.</p>
 <h2 id="how-much-does-shopify-maintenance-cost">How much does Shopify maintenance cost?</h2>
-<p>Cost depends on store size, custom code, and how much hands on work is included each month. At NawazBuilds, <a href="/services/shopify-maintenance-services">Shopify maintenance services</a> start at $99 per month with a clear task list and a plain language report. You can also read <a href="/blog/what-is-included-in-shopify-maintenance-plan">what is included in a Shopify maintenance plan</a> to compare any provider on equal terms.</p>
+<p>Cost depends on store size, custom code, and how much hands on work is included each month. At NawazBuilds, <a href="/services/shopify-maintenance-services">Shopify maintenance services</a> start at $89 per month with a clear task list and a plain language report. You can also read <a href="/blog/what-is-included-in-shopify-maintenance-plan">what is included in a Shopify maintenance plan</a> to compare any provider on equal terms.</p>
 <h2 id="faqs">Frequently asked questions</h2>
 <h3>Can I maintain my Shopify store myself?</h3>
 <p>Yes, if you have the time and a checklist. The risk is not difficulty, it is consistency. Most owners stop checking after a busy month, and small issues grow in the background.</p>
@@ -6034,7 +6034,7 @@ export const blogPosts = [
 <h3>What happens if my store breaks between checks?</h3>
 <p>A good plan explains the urgent path in advance, including response expectations and how backups are used to recover quickly.</p>
 <h2 id="keep-your-store-fast-updated-and-selling">Keep your store fast, updated and selling</h2>
-<p>If you want the checks done every month without thinking about them, our <a href="/services/shopify-maintenance-services">Shopify maintenance services</a> start at $99 per month. Tell us about your store and we will confirm the right plan.</p>
+<p>If you want the checks done every month without thinking about them, our <a href="/services/shopify-maintenance-services">Shopify maintenance services</a> start at $89 per month. Tell us about your store and we will confirm the right plan.</p>
 `
     },
     {
@@ -6068,7 +6068,7 @@ export const blogPosts = [
 <tr><td>Ongoing growth work</td><td>Agency</td><td>One team learns your store over time</td></tr>
 </tbody></table>
 <h2 id="how-does-cost-compare">How does cost compare?</h2>
-<p>A developer often looks cheaper per hour. The full cost includes your management time, testing, and the risk that one person becomes unavailable mid project. An agency price usually includes planning, testing and support, which is why quotes look different even for similar sounding work. Compare written scope, not hourly rates. At NawazBuilds, full store design starts at a published $299 and maintenance starts at $99 per month, so you can see the starting point before any call.</p>
+<p>A developer often looks cheaper per hour. The full cost includes your management time, testing, and the risk that one person becomes unavailable mid project. An agency price usually includes planning, testing and support, which is why quotes look different even for similar sounding work. Compare written scope, not hourly rates. At NawazBuilds, full store design starts at a published $299 and maintenance starts at $89 per month, so you can see the starting point before any call.</p>
 <h2 id="what-about-support-after-launch">What about support after launch?</h2>
 <p>Ask both options the same question. What happens when an app update breaks a page two months from now? A developer may help if they are available. An agency with a maintenance plan already has your store documented, backed up and checked monthly. For stores that sell every day, that continuity is often the deciding factor. Our guide to <a href="/blog/shopify-maintenance-services-guide">Shopify maintenance services</a> explains what that care should include.</p>
 <h2 id="how-do-you-decide-in-ten-minutes">How do you decide in ten minutes?</h2>
