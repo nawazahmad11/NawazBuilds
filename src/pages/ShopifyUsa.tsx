@@ -59,13 +59,13 @@ const process = [
 ];
 
 const ShopifyUsa = () => (
-  <main className="min-h-screen bg-[#0a0f1e] text-white px-6 py-24">
-    <div className="max-w-4xl mx-auto space-y-16">
+  <main className="min-h-screen bg-[#0a0f1e] text-white px-6 py-20">
+    <div className="max-w-6xl mx-auto space-y-20">
       <section className="space-y-6">
         <p className="text-[#f9a825] font-bold tracking-widest uppercase text-sm">
           Shopify Development Agency for US Brands
         </p>
-        <h1 className="text-4xl md:text-5xl font-black leading-tight">
+        <h1 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight">
           Shopify Development Services in the USA
         </h1>
         <p className="text-white/70 text-lg leading-relaxed">
@@ -96,7 +96,18 @@ const ShopifyUsa = () => (
             See full pricing
           </Link>
         </div>
+        <div className="flex flex-wrap gap-3 text-sm text-white/80">
+          <span className="rounded-full border border-white/15 bg-white/5 px-4 py-2">Fixed price in writing</span>
+          <span className="rounded-full border border-white/15 bg-white/5 px-4 py-2">13 to 15 day Starter and Growth builds</span>
+          <span className="rounded-full border border-white/15 bg-white/5 px-4 py-2">Direct developer access</span>
+          <span className="rounded-full border border-white/15 bg-white/5 px-4 py-2">No US office claim</span>
+        </div>
       </section>
+      <aside className="rounded-3xl border border-[#f9a825]/30 bg-gradient-to-br from-[#f9a825]/15 to-white/5 p-8 grid md:grid-cols-3 gap-6 text-center">
+        <div><p className="text-3xl font-black text-[#f9a825]">$279</p><p className="text-white/70 mt-1">Starter Store, one time</p></div>
+        <div><p className="text-3xl font-black text-[#f9a825]">$479</p><p className="text-white/70 mt-1">Growth Store, one time</p></div>
+        <div><p className="text-3xl font-black text-[#f9a825]">From $949</p><p className="text-white/70 mt-1">Custom development</p></div>
+      </aside>
 
       <section className="space-y-6">
         <h2 className="text-3xl font-black">Built for how US shoppers buy</h2>

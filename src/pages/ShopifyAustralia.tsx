@@ -59,16 +59,16 @@ const process = [
 ];
 
 const ShopifyAustralia = () => (
-  <main className="min-h-screen bg-[#0a0f1e] text-white px-6 py-24">
-    <div className="max-w-4xl mx-auto space-y-16">
-      <section className="space-y-6">
-        <p className="text-[#f9a825] font-bold tracking-widest uppercase text-sm">
+  <main className="min-h-screen bg-[#081426] text-white px-6 py-20">
+    <div className="max-w-5xl mx-auto space-y-14">
+      <section className="space-y-7 text-center rounded-[2rem] border border-white/10 bg-gradient-to-b from-white/10 to-white/[0.03] px-6 py-14 md:px-14">
+        <p className="inline-block rounded-full border border-[#f9a825]/40 bg-[#f9a825]/10 px-4 py-2 text-[#f9a825] font-bold tracking-widest uppercase text-xs">
           Shopify Development Agency for Australian Brands
         </p>
-        <h1 className="text-4xl md:text-5xl font-black leading-tight">
+        <h1 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight max-w-3xl mx-auto">
           Shopify Development Services in Australia
         </h1>
-        <p className="text-white/70 text-lg leading-relaxed">
+        <p className="text-white/75 text-lg leading-relaxed max-w-3xl mx-auto">
           NawazBuilds designs, builds, migrates and maintains Shopify stores for
           brands selling in Australia, delivered remotely with published pricing.
           A complete Starter Store is $279 one time, a Growth Store is $479, and
@@ -76,14 +76,14 @@ const ShopifyAustralia = () => (
           dollars, and you work directly with the developer writing your code,
           with the scope and price agreed in writing before work begins.
         </p>
-        <p className="text-white/70 leading-relaxed">
+        <p className="text-white/70 leading-relaxed max-w-3xl mx-auto">
           We are honest about the model: there is no Australian office and no
           sales team. What Australian store owners get instead is agency level
           process without agency layers, pricing published on this page instead
           of a quote call, and a store set up properly for Australian shoppers
           from day one.
         </p>
-        <div className="flex flex-wrap gap-4">
+        <div className="flex flex-wrap gap-4 justify-center">
           <Link
             to="/strategy-call"
             className="inline-block rounded-full bg-[#f9a825] text-black font-bold px-6 py-3"
@@ -97,9 +97,14 @@ const ShopifyAustralia = () => (
             See full pricing
           </Link>
         </div>
+        <div className="grid sm:grid-cols-3 gap-4 pt-2 text-left">
+          <div className="rounded-2xl bg-black/25 border border-white/10 p-5"><p className="font-black text-[#f9a825]">AUD ready</p><p className="text-white/70 text-sm mt-1">Store sells in Australian dollars, GST display set up your way.</p></div>
+          <div className="rounded-2xl bg-black/25 border border-white/10 p-5"><p className="font-black text-[#f9a825]">Metro to regional</p><p className="text-white/70 text-sm mt-1">Postcode shipping zones and honest delivery messaging.</p></div>
+          <div className="rounded-2xl bg-black/25 border border-white/10 p-5"><p className="font-black text-[#f9a825]">Published pricing</p><p className="text-white/70 text-sm mt-1">Starter $279, Growth $479, Custom from $949.</p></div>
+        </div>
       </section>
 
-      <section className="space-y-6">
+      <section className="space-y-6 border-l-2 border-[#f9a825]/50 pl-6">
         <h2 className="text-3xl font-black">Built for how Australian shoppers buy</h2>
         <p className="text-white/70 leading-relaxed">
           A store selling across Australia has setup details a generic theme
