@@ -306,6 +306,16 @@ const ShopifyUsa = () => (
         </p>
       </section>
 
+      <section className="space-y-6 rounded-3xl border border-[#f9a825]/30 bg-[#f9a825]/5 p-8">
+        <h2 className="text-3xl font-black">From my desk: what US stores usually get wrong</h2>
+        <p className="text-white/70 leading-relaxed">In my experience, US stores rarely fail because the homepage is ugly. They leak money in the setup underneath: one shipping promise for the whole country, sales tax settings nobody tested, and product pages that hide delivery cost until checkout. American shoppers compare you with marketplaces that show the full price and delivery date immediately, so every surprise feels like a reason to leave.</p>
+        <p className="text-white/70 leading-relaxed">That is why I test a US build with orders to different states, a free shipping threshold from both sides, and the cart on a phone before launch. Theme customization, custom Liquid features and speed optimization only earn their keep when checkout tells the truth. Boring checks, done early, are what protect the design work.</p>
+        <p className="text-white/60 text-sm">Nawaz Ahmad, founder and developer at NawazBuilds</p>
+        <h3 className="text-2xl font-bold">More questions US owners ask</h3>
+        <p className="text-white/70 leading-relaxed"><strong className="text-white">Should I hire a Shopify developer or use a theme only?</strong> Start with a theme if it fits your products and checkout needs. Hire a developer when theme customization, app integration, migration or speed problems start costing sales.</p>
+        <p className="text-white/70 leading-relaxed"><strong className="text-white">Can you fix a slow Shopify store without a rebuild?</strong> Often yes. We check theme code, app bloat, image weight and scripts first, then recommend a fix, a redesign or a rebuild based on what we find.</p>
+      </section>
+
       <section className="space-y-6">
         <h2 className="text-3xl font-black">Questions US store owners ask</h2>
         <div className="space-y-4">

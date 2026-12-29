@@ -304,6 +304,16 @@ const ShopifyAustralia = () => (
         </p>
       </section>
 
+      <section className="space-y-6 rounded-3xl border border-[#f9a825]/30 bg-[#f9a825]/5 p-8">
+        <h2 className="text-3xl font-black">From my desk: what Australian stores usually get wrong</h2>
+        <p className="text-white/70 leading-relaxed">In my experience, Australian stores get hurt by delivery promises written for Sydney and Melbourne while customers order from regional towns and remote postcodes. Add GST display that does not match how the business sells, and checkout becomes the place trust goes to die. The design can be beautiful and still lose the sale at the shipping step.</p>
+        <p className="text-white/70 leading-relaxed">So I test an Australian build with metro and regional postcodes, Click and Collect where it is offered, and the product page on a phone. Theme customization, custom Liquid features and speed optimization matter, but only after shipping, tax and returns tell the truth.</p>
+        <p className="text-white/60 text-sm">Nawaz Ahmad, founder and developer at NawazBuilds</p>
+        <h3 className="text-2xl font-bold">More questions Australian owners ask</h3>
+        <p className="text-white/70 leading-relaxed"><strong className="text-white">Should I hire a Shopify developer or use a theme only?</strong> Start with a theme if it fits. Hire a developer when theme customization, app integration, migration or speed problems start costing sales.</p>
+        <p className="text-white/70 leading-relaxed"><strong className="text-white">Can you fix a slow Shopify store without a rebuild?</strong> Often yes. We check theme code, app bloat, image weight and scripts first, then recommend a fix, a redesign or a rebuild based on what we find.</p>
+      </section>
+
       <section className="space-y-6">
         <h2 className="text-3xl font-black">Questions Australian store owners ask</h2>
         <div className="space-y-4">

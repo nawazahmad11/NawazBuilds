@@ -91,6 +91,7 @@ export default function ShopifyDevelopmentServicesDubai() {
                     <h1 className="text-4xl md:text-6xl font-bold tracking-tight leading-[1.1] mb-6">
                         Shopify <span className="bg-gradient-to-r from-amber-400 via-orange-500 to-amber-300 bg-clip-text text-transparent">Development</span> Services in Dubai
                     </h1>
+                    <img src="/shopify-uae.webp" alt="Shopify store dashboard with parcels and a UAE map with the Dubai skyline" width={1200} height={675} className="w-full rounded-3xl border border-zinc-800 object-cover mb-8" />
                     <p className="text-lg md:text-xl text-zinc-400 font-normal leading-relaxed max-w-2xl mx-auto mb-6">
                         Our Shopify web development services help Dubai and UAE brands build, rebuild and improve their stores: new builds, custom themes, migrations, app integration and Plus work. NawazBuilds is a specialist studio based in Lahore that serves UAE clients fully remotely, and this page exists to explain exactly how that works.
                     </p>
@@ -156,6 +157,17 @@ export default function ShopifyDevelopmentServicesDubai() {
                 <div className="space-y-5 text-zinc-400 leading-relaxed">
                     <p>There are two, and you should hear them from us first. We cannot sit in your office, and we cannot attend a meeting in Dubai in person. Everything happens by video call, chat and shared documents. For development work, which lives in a browser and a codebase, most clients never feel that limit. If your project genuinely needs people on site, a local agency is the right call.</p>
                     <p>The second limit is scope. We are a Shopify specialist studio, not a full service marketing agency. We build and look after stores. If you need ad buying, photography or a brand campaign in the UAE market, you need partners for those, and your store will be ready for them when they arrive.</p>
+                </div>
+            </section>
+            <section className="py-16 max-w-4xl mx-auto px-6">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">From my desk: what UAE stores usually get wrong</h2>
+                <div className="space-y-5 text-zinc-400 leading-relaxed">
+                    <p>In my experience, UAE stores lose momentum on setup details, not design. Dirham pricing is switched on, but payment gateway eligibility, delivery zones across the Emirates, cash on delivery expectations where they apply, and Arabic and English content structure get decided late. Checkout then becomes a negotiation instead of a purchase.</p>
+                    <p>So I check a UAE build from the shopper side: a Dubai order, an Abu Dhabi order, a wider Gulf order where the store sells there, and the product page on a phone. Theme customization, custom Liquid development, app integration and speed optimization earn their keep only when payment and delivery tell the truth first.</p>
+                    <p className="text-zinc-500 text-sm">Nawaz Ahmad, founder and developer at NawazBuilds</p>
+                    <h3 className="text-2xl font-bold text-white">More questions UAE owners ask</h3>
+                    <p><strong className="text-zinc-200">Should I hire a Shopify developer or use a theme only?</strong> Start with a theme if it fits your products. Hire a developer when theme customization, payment setup, migration or speed problems start costing sales.</p>
+                    <p><strong className="text-zinc-200">Can my UAE store sell in Arabic and English?</strong> Yes. We plan language structure, markets and right to left layout needs before building, so Arabic pages are designed properly instead of bolted on.</p>
                 </div>
             </section>
             {/* Pricing for UAE stores */}
