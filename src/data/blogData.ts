@@ -1019,6 +1019,8 @@ export const blogPosts = [
 
 
 
+      <h2>How do I know if my Shopify store needs a redesign?</h2>
+      <p>Your store needs a redesign when the design itself is costing you sales: visitors arrive but do not buy, the store is slow or hard to use on a phone, and small fixes no longer move the result. One weak sign on its own is not enough. Look for a pattern across speed, mobile usability, trust and conversion, then redesign the parts that block buying instead of changing colours for their own sake.</p>
       <h2 id="faqs">Frequently Asked Questions</h2>
         <div class="faq-accordion">
             <details>
@@ -1249,6 +1251,8 @@ export const blogPosts = [
       <p>If you failed three or fewer checks, fix them yourself this week and retest. If you failed four to ten, you have a real list, and it is worth doing properly in one pass. If you failed more than ten, or your checkout checks failed, get a professional audit before spending another dollar on ads, because ads pour traffic into a leaking bucket.</p>
       <p>That is exactly what our <a href="/services/shopify-store-audit">Shopify Store Audit</a> service does: the same thinking, deeper tools, and a report that ranks every finding by impact, including an honest list of what you can ignore.</p>
       <p>A checklist tells you what is wrong. It does not always tell you why visitors still leave without buying. That second question is conversion work, and our guide on <a href="/blog/why-shopify-store-needs-cro-audit">why your Shopify store needs a CRO audit</a> explains what a conversion audit looks at once the basic checks are done.</p>
+      <h2>How should I audit my store for success?</h2>
+      <p>Audit in the order money is lost: checkout first, then product pages, speed, trust and SEO basics. Write down every failure you can reproduce, fix the group that blocks completed orders first, and measure again before moving to the next group. A successful audit ends with a short ranked fix list, not a long report that nobody acts on.</p>
       <h2 id="faqs">Frequently asked questions</h2>
       <p><strong>How often should I audit my store?</strong>
       Run this checklist every quarter, and after any big change such as a theme update, a redesign or a batch of new apps. Stores drift constantly; the audit is how you notice.</p>
@@ -1361,6 +1365,8 @@ export const blogPosts = [
       <h2 id="what-does-this-checklist-not-cover">What does this checklist not cover?</h2>
       <p>It does not cover deciding whether to migrate at all. That is a business decision about Magento's running costs versus the move, and it deserves an honest review of your current store first. Our <a href="/services/shopify-store-audit">Shopify Store Audit</a> works well as that review, because it examines the store you have before anyone sells you the store you might get.</p>
       <p>It also does not promise the move is quick. A small clean catalog moves in weeks. A store with years of custom data takes longer, and anyone quoting you a fast fixed timeline without seeing your data is guessing. The checklist exists precisely because guessing is how migrations fail.</p>
+      <h2>What are the steps to migrate from Magento 2 to Shopify Plus without losing SEO rankings or order history?</h2>
+      <p>Start with an audit and an SEO baseline, map products, attributes, customers and order history before anything moves, then build the Plus store with real data and a redirect map for every old URL that matters. Test orders, data and redirects before launch, switch in a quiet window, and monitor rankings, 404 errors and orders closely in the weeks after. Order history can be migrated as records, but customer passwords cannot move between platforms, so plan the account activation email as part of launch.</p>
       <h2 id="faqs">Frequently asked questions</h2>
       <p><strong>Can order history be migrated from Magento to Shopify?</strong>
       Yes, order records can be imported so customers and you keep the history. Passwords are the exception: they never migrate, which is why the account activation email is part of the launch plan.</p>
@@ -1539,6 +1545,8 @@ export const blogPosts = [
       <p>The move is well trodden and very doable, with care. Products, customers and order history migrate. Custom attributes need mapping to Shopify metafields, tags or variants. Each Magento extension gets a decision: an app replaces it, it is rebuilt, or it is dropped. URLs change shape, so a full redirect map protects your rankings. Our <a href="/blog/magento-to-shopify-migration-checklist">Magento to Shopify migration checklist</a> walks the whole sequence phase by phase.</p>
       <p>The mistake to avoid is treating the move as a copy job. It is a translation job: the same store, expressed in a platform with different rules. Done that way, most owners end up with a store that feels familiar to customers and dramatically lighter to run. Book a <a href="/strategy-call">strategy call</a> if you want your own store's numbers run through the comparison above before you decide.</p>
       <p>If you have decided the switch makes sense for your store, the practical side is covered by our <a href="/services/magento-to-shopify-migration">Magento to Shopify migration service</a>, which handles the data move, the rebuild and the redirects as one planned project instead of a series of weekend fixes.</p>
+      <h2>What is the three-year total cost of ownership of Shopify Plus versus Magento for a mid-market brand?</h2>
+      <p>There is no honest single figure without your catalog, traffic and custom features, so compare the full three-year bill on both sides. For Shopify Plus, count the subscription, paid apps, theme work and any development you still need. For Magento, count hosting, security patching, version upgrades, extensions and developer time, not just the free software licence. For many mid-market brands the deciding cost is ongoing technical maintenance, which is why the cheaper licence does not always mean the cheaper store to own.</p>
       <h2 id="faqs">Frequently asked questions</h2>
       <p><strong>Is Shopify cheaper than Magento?</strong>
       For most small and mid sized stores, yes, once total cost of ownership is counted rather than licence price. Magento's software is free and its ownership is not: hosting, patching, upgrades and developer time are the bill. Very large or highly custom stores can be the exception.</p>
@@ -2370,6 +2378,8 @@ export const blogPosts = [
       <h2 id="in-what-order-should-you-add-these-apps">In what order should you add these apps?</h2>
       <p>Fix buying confidence first: sizing, then reviews, then returns, because those three decide whether a first time visitor dares to buy. Then recover lost sales with restock alerts. Then grow the basket with bundles, then fix findability with search, then reward repeat buyers with loyalty. And after every install, check your store speed: apps add weight to every page, and a slow clothing store loses the sale the app was meant to win. Our <a href="/services/shopify-store-audit">store audit</a> includes an app review for exactly this reason.</p>
       <p>Choose apps the way you choose stock: for a known customer problem, in the right order, and ruthlessly remove what does not earn its place. If you want a hand reviewing your current stack, that is part of our <a href="/services/shopify-store-management-services">Shopify store management services</a>.</p>
+      <h2>Which Shopify apps are actually worth paying for on apparel stores?</h2>
+      <p>Pay first for the apps that remove a buying doubt: accurate sizing charts, photo reviews and easy returns or exchanges. Image zoom and colour swatches are worth paying for only when your theme does not already handle them well and shoppers need them to judge fabric, fit or colour. If an app does not help a visitor choose a size, trust the product or complete the order, it is not earning its monthly fee.</p>
       <h2 id="faqs">Frequently asked questions</h2>
       <p><strong>How many apps should a clothing store have in total?</strong>
       There is no magic number, but every app must earn its place by solving a named problem. Most healthy clothing stores run a focused stack covering the seven types here, not dozens of overlapping tools.</p>
