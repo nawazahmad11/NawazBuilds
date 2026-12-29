@@ -6416,5 +6416,65 @@ export const blogPosts = [
         <h2 id="get-a-second-pair-of-eyes">Get a second pair of eyes on your product page</h2>
         <p>If you have worked through this checklist and sales still do not match your traffic, an outside review can spot what familiarity hides. Our <a href="/services/shopify-store-audit">Shopify store audit</a> walks your product pages, cart and checkout as a buyer would and reports fixes in priority order. Start with the free <a href="/tools/shopify-store-checker">Shopify store checker</a>, and see options on our <a href="/pricing">pricing page</a>, from Starter at $279 and Growth at $479 to Custom from $949.</p>
       `
+    }    ,
+    {
+      id: "how-much-does-shopify-maintenance-cost",
+      title: "How Much Does Shopify Maintenance Cost?",
+      date: "December 29, 2026",
+      author: "Nawaz Ahmad",
+      category: "SHOPIFY MAINTENANCE",
+      readTime: "6 min read",
+      image: "/blog/how-much-does-shopify-maintenance-cost-cover.webp",
+      toc: [
+        { id: "how-much-does-shopify-maintenance-cost-per-month", title: "How much does Shopify maintenance cost per month?" },
+        { id: "what-drives-the-price-up-or-down", title: "What drives the price up or down?" },
+        { id: "what-should-be-included-at-this-price", title: "What should be included at this price?" },
+        { id: "care-or-growth-which-plan-fits-your-store", title: "Care or Growth, which plan fits your store?" },
+        { id: "how-to-compare-maintenance-quotes-fairly", title: "How to compare maintenance quotes fairly" },
+        { id: "faqs", title: "Frequently asked questions" }
+      ],
+      content: `
+<p>Shopify maintenance at NawazBuilds costs $89 per month on the Care plan or $179 per month on the Growth plan. Care includes 4 small changes a month, a reply within 1 business day, and work usually done in 2 to 3 days. Growth includes 10 small changes a month, a same day reply, and work usually done in 1 to 2 days. Both plans cover the routine monthly care a live store needs, with a plain language report so you can see what was done.</p>
+<p>That is the short answer. The rest of this guide explains what sits behind those two numbers, what makes maintenance cheaper or more expensive with any provider, and how to compare quotes without comparing a task list against a promise. Whether you call it a Shopify maintenance service, Shopify maintenance and support, or ongoing store care, the useful comparison is always the written task list, the change count, and the response time.</p>
+<h2 id="how-much-does-shopify-maintenance-cost-per-month">How much does Shopify maintenance cost per month?</h2>
+<table><thead><tr><th>Plan</th><th>Price</th><th>Small changes included</th><th>Reply time</th><th>Work usually done</th></tr></thead><tbody>
+<tr><td>Maintenance Care</td><td>$89 per month</td><td>4 changes</td><td>Within 1 business day</td><td>2 to 3 days</td></tr>
+<tr><td>Maintenance Growth</td><td>$179 per month</td><td>10 changes</td><td>Same day</td><td>1 to 2 days</td></tr>
+</tbody></table>
+<p>Urgent means the store is down, checkout is broken, or payment is failing. Those three problems jump the queue on either plan, because every hour they stay broken costs real orders. A banner change before a sale is important, but it is planned work, and the plan you choose decides how fast planned work moves.</p>
+<p>You can see both plans beside our build packages on the <a href="/pricing">pricing page</a>, and the full task list on our <a href="/services/shopify-maintenance-services">Shopify maintenance services</a> page.</p>
+<h2 id="what-drives-the-price-up-or-down">What drives the price up or down?</h2>
+<p>Maintenance pricing follows the amount of hands on work, not the name of the package. Four things move the price with almost every provider.</p>
+<p><strong>How many small changes you actually request.</strong> This is the biggest driver. A store that needs one banner swap a month is a different job from a store launching collections, pages and offers every week. That is why our two plans are separated mainly by change count, 4 against 10.</p>
+<p><strong>How much custom code your store carries.</strong> A standard theme with a few apps is quick to update and check. Heavy custom Liquid, custom sections and app code left behind by old installs take longer to test after every update, because more things can conflict.</p>
+<p><strong>How fast you need answers.</strong> Same day replies and 1 to 2 day turnaround mean someone is watching your store daily. That attention costs more than a queue checked once a day, and it is only worth paying for if your store changes often or sells every day.</p>
+<p><strong>What is quietly excluded.</strong> A low headline price sometimes excludes backups, checkout testing or the monthly report. The work still needs doing. It just lands back on you, or arrives later as an emergency bill.</p>
+<h2 id="what-should-be-included-at-this-price">What should be included at this price?</h2>
+<p>At $89 to $179 a month, a fair plan should name its Shopify maintenance requirements and monthly work in writing. Our <a href="/blog/what-is-included-in-shopify-maintenance-plan">guide to what is included in a Shopify maintenance plan</a> walks through each item, but the short list is this:</p>
+<table><thead><tr><th>Monthly task</th><th>Why it is in the plan</th></tr></thead><tbody>
+<tr><td>Theme and app updates, checked on a copy first</td><td>Updates applied straight to a live store can break layouts and checkout flows</td></tr>
+<tr><td>Backup check</td><td>A backup nobody verified is a hope, not a recovery plan</td></tr>
+<tr><td>Staff account and app permission review</td><td>Old freelancer access and over permissioned apps are the quiet security risk</td></tr>
+<tr><td>One full test order through checkout</td><td>Checkout can break without anyone touching it, and orders stop silently</td></tr>
+<tr><td>Small fixes and content changes</td><td>The banner, page and product touches a selling store needs every month</td></tr>
+<tr><td>Plain language monthly report</td><td>You see what was done, what was found, and what needs your decision</td></tr>
+</tbody></table>
+<p>New features, new page designs and redesigns are not maintenance. They are development work, quoted separately before anyone starts, so the monthly price stays predictable. A provider who folds unlimited development into a small monthly fee is either not doing it or planning to charge you later.</p>
+<h2 id="care-or-growth-which-plan-fits-your-store">Care or Growth, which plan fits your store?</h2>
+<p>Choose Care at $89 if your store sells steadily, changes a few times a month, and can wait 2 to 3 days for planned work. Most small stores live here comfortably.</p>
+<p>Choose Growth at $179 if you launch offers or collections often, run campaigns that need quick page changes, or simply cannot wait days for a fix during a busy selling week. The extra $90 buys 6 more changes a month and a faster queue, nothing more mysterious than that.</p>
+<p>If your store has known problems already, fix first and maintain second. A one time <a href="/services/shopify-store-audit">Shopify store audit</a> finds what has drifted, then a plan stops it drifting again. Paying monthly to maintain a store with serious known issues just polishes the problems.</p>
+<h2 id="how-to-compare-maintenance-quotes-fairly">How to compare maintenance quotes fairly</h2>
+<p>Ask every provider the same five questions, whether they are a solo developer or a Shopify maintenance agency, and compare the written answers, not the sales page.</p>
+<p>One, what exactly happens every month, task by task? Two, how many small changes are included, and what counts as small? Three, how fast do you reply, and how fast is work usually done? Four, what counts as urgent, and what happens then? Five, what is excluded, and how is excluded work quoted?</p>
+<p>A provider who answers all five in writing is selling you a service. A provider who answers with unlimited everything and guaranteed sales growth is selling you a disappointment scheduled for later. Maintenance protects the sales your traffic and products earn. It does not create traffic by itself.</p>
+<h2 id="faqs">Frequently asked questions</h2>
+<p><strong>How much does Shopify maintenance cost per month at NawazBuilds?</strong> Care is $89 per month with 4 small changes, a reply within 1 business day, and work usually done in 2 to 3 days. Growth is $179 per month with 10 small changes, a same day reply, and work usually done in 1 to 2 days.</p>
+<p><strong>Is Shopify maintenance worth paying for?</strong> Shopify maintenance and support services are worth paying for when your store sells steadily, your app count keeps growing, or one broken checkout day costs more than the plan. A brand new store with few apps and an owner happy in the dashboard can self maintain for a while, as long as the monthly checks actually happen.</p>
+<p><strong>Does the price include new features?</strong> Small fixes and small changes are included within your plan change count. New features, new sections and redesigns are quoted separately first, so there are no surprise invoices.</p>
+<p><strong>What counts as urgent?</strong> The store is down, checkout is broken, or payment is failing. Those jump the queue on both plans. Everything else follows your plan reply and turnaround times.</p>
+<p><strong>Can I start on Care and move to Growth later?</strong> Yes. Start with the change count your store really uses. If you regularly run out of changes or need faster turnaround, move up. If a quiet month shows you need less, move down.</p>
+<p>Still comparing? Read <a href="/blog/what-is-included-in-shopify-maintenance-plan">what is included in a Shopify maintenance plan</a>, check the <a href="/services/shopify-maintenance-services">maintenance services</a> task list, or <a href="/strategy-call">book a strategy call</a> and we will tell you honestly which plan fits, including if the honest answer is neither yet.</p>
+`
     }
 ];
