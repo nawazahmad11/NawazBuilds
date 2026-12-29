@@ -128,7 +128,36 @@ export default function ShopifyMaintenanceServices() {
                             See What Is Included
                         </a>
                     </div>
+                    <img src="/shopify-maintenance.webp" alt="Laptop showing a store health dashboard beside a maintenance checklist notebook" width={1200} height={675} className="w-full rounded-2xl border border-zinc-800 mt-12" loading="eager" />
                 </div>
+            </section>
+
+            {/* Cost, answer first */}
+            <section className="py-16 max-w-4xl mx-auto px-6">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">How much does Shopify maintenance cost?</h2>
+                <div className="space-y-5 text-zinc-400 leading-relaxed mb-10">
+                    <p>Our Shopify maintenance cost is simple. Maintenance Care is $89 per month and Maintenance Growth is $179 per month. Both plans include update checks, backup and security checks, checkout testing and a monthly health report. There is no long term contract on either plan, and you can cancel any month.</p>
+                    <p>If you are comparing a Shopify maintenance service, compare what is actually included each month, not only the monthly price. The table below shows the real difference between our two plans. Our guide on <a href="/blog/what-is-included-in-shopify-maintenance-plan" className="text-amber-500 hover:underline">what is included in a Shopify maintenance plan</a> explains each item in detail.</p>
+                </div>
+                <div className="overflow-x-auto rounded-2xl border border-zinc-800">
+                    <table className="w-full text-left text-sm">
+                        <thead>
+                            <tr className="bg-zinc-900/80 text-white">
+                                <th className="px-5 py-4 font-semibold">Plan detail</th>
+                                <th className="px-5 py-4 font-semibold">Maintenance Care, $89 per month</th>
+                                <th className="px-5 py-4 font-semibold">Maintenance Growth, $179 per month</th>
+                            </tr>
+                        </thead>
+                        <tbody className="text-zinc-300">
+                            <tr className="border-t border-zinc-800"><td className="px-5 py-4">Small changes included</td><td className="px-5 py-4">Up to 4 per month</td><td className="px-5 py-4">Up to 10 per month</td></tr>
+                            <tr className="border-t border-zinc-800"><td className="px-5 py-4">Reply time</td><td className="px-5 py-4">Within 1 business day</td><td className="px-5 py-4">Same business day</td></tr>
+                            <tr className="border-t border-zinc-800"><td className="px-5 py-4">Small change turnaround</td><td className="px-5 py-4">2 to 3 business days</td><td className="px-5 py-4">1 to 2 business days</td></tr>
+                            <tr className="border-t border-zinc-800"><td className="px-5 py-4">Urgent issues</td><td className="px-5 py-4">First in line the next business day</td><td className="px-5 py-4">Priority the same business day</td></tr>
+                            <tr className="border-t border-zinc-800"><td className="px-5 py-4">Monthly report</td><td className="px-5 py-4">Included</td><td className="px-5 py-4">Included, with a monthly call</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p className="text-zinc-500 leading-relaxed mt-6">Urgent means your store is down, checkout is not working, or payments are failing. New pages, new sections and new functionality are development work and are quoted separately before we build them, so there are no surprise bills. Full limits are on the <a href="/pricing" className="text-amber-500 hover:underline">pricing page</a>.</p>
             </section>
 
             {/* What is included */}
@@ -158,6 +187,16 @@ export default function ShopifyMaintenanceServices() {
                     <p>Most store problems build up quietly. An app updates itself and starts slowing your product pages. A theme change breaks a button on mobile only. Nobody notices until sales dip.</p>
                     <p>Regular checks catch these problems while they are still small. A store that gets monthly care also stays ready for change. New features, seasonal campaigns and platform updates land on a clean base instead of a pile of old patches.</p>
                     <p>Shopify itself keeps changing too. Checkout extensibility replaced the old checkout system, and tracking setups had to be rebuilt with web pixels and customer events. Stores under active care made that shift on time. Stores nobody touched found out late.</p>
+                </div>
+            </section>
+
+            {/* From my desk */}
+            <section className="py-16 max-w-4xl mx-auto px-6">
+                <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">From my desk</h2>
+                <div className="space-y-5 text-zinc-400 leading-relaxed">
+                    <p>I am Nawaz Ahmad, and I look after maintenance myself. The pattern I see most often is not a store that suddenly breaks. It is a store that slowly collects small problems. An app nobody uses anymore still loads on every page. A banner from a finished sale is still live. A product page works on desktop and quietly fails on mobile.</p>
+                    <p>None of those problems looks urgent on its own. Together they cost sales, and the owner usually finds them last. That is why our monthly check follows the same order every time, and why the report lists what we found even in a quiet month. You should never have to wonder whether anyone actually looked.</p>
+                    <p>If your store only needs one fix, I will tell you that honestly and point you to a one time audit instead. Maintenance only makes sense when the store is live, selling, and worth keeping healthy every month.</p>
                 </div>
             </section>
 
