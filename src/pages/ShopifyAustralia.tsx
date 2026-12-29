@@ -68,6 +68,13 @@ const ShopifyAustralia = () => (
         <h1 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight max-w-3xl mx-auto">
           Shopify Development Services in Australia
         </h1>
+        <img
+          src="/shopify-australia.webp"
+          alt="Shopify store dashboard with parcels and an Australia map for Australian brands"
+          width={1200}
+          height={675}
+          className="w-full rounded-3xl border border-white/10 object-cover"
+        />
         <p className="text-white/75 text-lg leading-relaxed max-w-3xl mx-auto">
           NawazBuilds designs, builds, migrates and maintains Shopify stores for
           brands selling in Australia, delivered remotely with published pricing.

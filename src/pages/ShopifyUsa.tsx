@@ -68,6 +68,13 @@ const ShopifyUsa = () => (
         <h1 className="text-5xl md:text-6xl font-black leading-[1.05] tracking-tight">
           Shopify Development Services in the USA
         </h1>
+        <img
+          src="/shopify-usa.webp"
+          alt="Shopify store dashboard with parcels and a United States map for USA brands"
+          width={1200}
+          height={675}
+          className="w-full rounded-3xl border border-white/10 object-cover"
+        />
         <p className="text-white/70 text-lg leading-relaxed">
           NawazBuilds designs, builds, migrates and maintains Shopify stores for
           brands selling in the United States, delivered remotely with published
